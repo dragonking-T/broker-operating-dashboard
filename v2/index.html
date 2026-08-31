@@ -757,26 +757,26 @@ function renderCompare(){
   const opexRat=d=>{const o=cmpOpex(d.row);return (o!=null&&d.row&&d.row.revenue)?o/d.row.revenue*100:null;};
   const percap=d=>d.eff&&d.eff.incomePerCapita!=null? d.eff.incomePerCapita*d.rate/1e4:null;
   const cols=[
-    {t:'营收',u:'亿'+CU,g:d=>d.row&&d.row.revenue,d1:1,better:'h'},
-    {t:'营收 YoY',u:'%',g:d=>cmpYoY(d,'revenue'),d1:1,better:'h',pct:1,grow:1},
-    {t:'营收3年CAGR',u:'%',g:d=>cagrOf(d,'revenue'),d1:1,better:'h',pct:1,grow:1},
-    {t:'净利',u:'亿'+CU,g:d=>d.row&&d.row.net,d1:1,better:'h'},
-    {t:'净利 YoY',u:'%',g:d=>cmpYoY(d,'net'),d1:1,better:'h',pct:1,grow:1},
-    {t:'净利率',u:'%',g:d=>d.row&&d.row.netMargin,d1:1,better:'h'},
-    {t:'经营利润率',u:'%',g:d=>d.row&&d.row.opMargin,d1:1,better:'h'},
-    {t:'成本收入比',u:'%',g:costInc,d1:1,better:'l'},
-    {t:'费用率',u:'%',g:opexRat,d1:1,better:'l'},
-    {t:'账户数',u:'万',g:d=>d.row&&d.row.funded,d1:1,better:'h'},
-    {t:'账户数 YoY',u:'%',g:d=>cmpYoY(d,'funded'),d1:1,better:'h',pct:1,grow:1},
-    {t:'客户资产',u:'十亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h'},
-    {t:'客户资产 YoY',u:'%',g:d=>cmpYoY(d,'assets'),d1:1,better:'h',pct:1,grow:1},
-    {t:'客户资产3年CAGR',u:'%',g:d=>cagrOf(d,'assets'),d1:1,better:'h',pct:1,grow:1},
-    {t:'ARPU',u:CU,g:arpuOf,d1:0,better:'h'},
-    {t:'户均资产',u:'万'+CU,g:aumPerOf,d1:1,better:'h'},
-    {t:'ROCA',u:'bps',g:d=>roca(d.row),d1:0,better:'h'},
-    {t:'EOCA',u:'bps',g:d=>eoca(d.row),d1:0,better:'l'},
-    {t:'PE',u:'x',g:d=>d.val.pe&&d.val.pe.current,d1:1,better:'l'},
-    {t:'人均营收',u:'万'+CU,g:percap,d1:0,better:'h'},
+    {t:'营收',u:'亿'+CU,g:d=>d.row&&d.row.revenue,d1:1,better:'h',tip:'含义：总营收（营业总收入）。\n来源：Futu OpenAPI 利润表。\n口径：已统一换算为当前显示币种。'},
+    {t:'营收 YoY',u:'%',g:d=>cmpYoY(d,'revenue'),d1:1,better:'h',pct:1,grow:1,tip:'含义：营收同比增速。\n计算：本年营收 / 上年营收 − 1。\n越高越好。'},
+    {t:'营收3年CAGR',u:'%',g:d=>cagrOf(d,'revenue'),d1:1,better:'h',pct:1,grow:1,tip:'含义：营收近3年复合年增长率，反映可持续增速。\n计算：(末期/起期)^(1/年数) − 1；起期数据不足则取3年窗口内最早可用年。\n比单年 YoY 更平滑。'},
+    {t:'净利',u:'亿'+CU,g:d=>d.row&&d.row.net,d1:1,better:'h',tip:'含义：净利润（GAAP）。\n来源：Futu OpenAPI 利润表。\n口径：当前显示币种。'},
+    {t:'净利 YoY',u:'%',g:d=>cmpYoY(d,'net'),d1:1,better:'h',pct:1,grow:1,tip:'含义：净利润同比增速。\n计算：本年净利 / 上年净利 − 1。'},
+    {t:'净利率',u:'%',g:d=>d.row&&d.row.netMargin,d1:1,better:'h',tip:'含义：净利率，最终盈利质量。\n计算：净利润 / 营收。\n越高越好。'},
+    {t:'经营利润率',u:'%',g:d=>d.row&&d.row.opMargin,d1:1,better:'h',tip:'含义：经营利润率，衡量主营经营杠杆。\n计算：经营利润(Operating Income) / 营收。'},
+    {t:'成本收入比',u:'%',g:costInc,d1:1,better:'l',tip:'含义：营业成本占营收比重（券商=佣金/利息/清算等直接成本）。\n计算：营业总成本 / 营收。\n越低越省，故低=最优(绿)。'},
+    {t:'费用率',u:'%',g:opexRat,d1:1,better:'l',tip:'含义：营业费用占营收比重（研发+销售+管理）。\n计算：营业费用 / 营收；营业费用≈毛利−经营利润（更稳健，兼容未拆分 R&D/销售的公司）。\n越低越好。'},
+    {t:'账户数',u:'万',g:d=>d.row&&d.row.funded,d1:1,better:'h',tip:'含义：有资产/入金账户数。\n口径：富途=Funded Accounts；同业口径各异（老虎=customers with deposits、盈透=customer accounts、Robinhood=Funded Customers、嘉信=active brokerage accounts）。\n单位：万户。'},
+    {t:'账户数 YoY',u:'%',g:d=>cmpYoY(d,'funded'),d1:1,better:'h',pct:1,grow:1,tip:'含义：账户数同比增速（获客动能）。\n计算：本年末账户数 / 上年末 − 1。'},
+    {t:'客户资产',u:'十亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h',tip:'含义：期末客户总资产(AUM)。\n口径：各公司披露口径不同（如嘉信含 RIA 托管/投顾资产），横比需注意。\n单位：十亿(当前币种)。'},
+    {t:'客户资产 YoY',u:'%',g:d=>cmpYoY(d,'assets'),d1:1,better:'h',pct:1,grow:1,tip:'含义：客户资产同比增速。\n计算：本年末 AUM / 上年末 − 1（含市值涨跌+净入金）。'},
+    {t:'客户资产3年CAGR',u:'%',g:d=>cagrOf(d,'assets'),d1:1,better:'h',pct:1,grow:1,tip:'含义：客户资产近3年复合年增长率。\n计算：(末期/起期)^(1/年数) − 1。\n看资产沉淀的可持续斜率。'},
+    {t:'ARPU',u:CU,g:arpuOf,d1:0,better:'h',tip:'含义：单客收入（客户变现能力）。\n计算：营收 / 账户数。\n恒等式：ARPU = ROCA × 户均资产。\n单位：当前币种/户。'},
+    {t:'户均资产',u:'万'+CU,g:aumPerOf,d1:1,better:'h',tip:'含义：户均客户资产（单客资产厚度）。\n计算：客户资产 / 账户数。\n注意：分子/分母口径需对应，嘉信含机构托管资产会摊高此值。\n单位：万(当前币种)/户。'},
+    {t:'ROCA',u:'bps',g:d=>roca(d.row),d1:0,better:'h',tip:'ROCA = Revenue On Client Assets，客户资产收入率。\n计算：营收 / 客户资产 × 10,000（bps）。\n衡量单位客户资产的创收能力；越高越好。币种无关。'},
+    {t:'EOCA',u:'bps',g:d=>eoca(d.row),d1:0,better:'l',tip:'EOCA = Expenses On Client Assets，客户资产费用率。\n计算：GAAP总费用 / 客户资产 × 10,000（bps）；GAAP总费用=营收−经营利润。\n单位资产耗费，越低越好，故低=最优(绿)。'},
+    {t:'PE',u:'x',g:d=>d.val.pe&&d.val.pe.current,d1:1,better:'l',tip:'含义：市盈率（当前）。\n来源：Futu OpenAPI 估值详情（近1年）。\n越低越便宜（需结合成长/ROCA判断）。'},
+    {t:'人均营收',u:'万'+CU,g:percap,d1:0,better:'h',tip:'含义：人效——人均创收。\n计算：营收 / 员工数。\n来源：Futu OpenAPI 经营效率；已换算为当前币种。\n单位：万(当前币种)/人。'},
   ];
   const vals=cols.map(c=>list.map(d=>{const v=c.g(d);return (typeof v==='number'&&isFinite(v))?v:null;}));
   const best=cols.map((c,ci)=>{const nn=vals[ci].filter(v=>v!=null);if(!nn.length)return null;return c.better==='h'?Math.max(...nn):Math.min(...nn);});
@@ -784,7 +784,8 @@ function renderCompare(){
   let html='<thead><tr><th>指标</th>'+list.map(d=>`<th>${d.name}</th>`).join('')+'</tr></thead><tbody>';
   cols.forEach((c,ci)=>{
     const isPct=c.u==='%'; const unitLabel=isPct?'':c.u; // 百分比列的%直接跟在每个数字后
-    html+=`<tr class="${c.grow?'grow-row':''}"><td><span class="metric-name">${c.grow?'▸ ':''}${c.t}${unitLabel?`<span class="unit">${unitLabel}</span>`:''}</span></td>`;
+    const tipIcon=c.tip?`<span class="info" data-tip="${escTip(c.tip)}">?</span>`:'';
+    html+=`<tr class="${c.grow?'grow-row':''}"><td><span class="metric-name">${c.grow?'▸ ':''}${c.t}${unitLabel?`<span class="unit">${unitLabel}</span>`:''}${tipIcon}</span></td>`;
     list.forEach((d,di)=>{const v=vals[ci][di];let cls='';if(v!=null&&list.length>1){if(v===best[ci])cls='num-pos';else if(v===worst[ci])cls='num-neg';}
       const txt=v==null?'<span class="muted">—</span>':(c.pct&&v>0?'+':'')+v.toLocaleString('zh-CN',{maximumFractionDigits:c.d1,minimumFractionDigits:c.d1})+(isPct?'%':'');
       html+=`<td class="${cls}">${txt}</td>`;});
