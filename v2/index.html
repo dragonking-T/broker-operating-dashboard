@@ -110,6 +110,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 .report-table .sub-row td:first-child{padding-left:28px;color:#b9c6dc;font-weight:600}
 .report-table .section-row td{background:rgba(245,166,35,.08)!important;color:#ffdca3;font-weight:900;border-top:1px solid rgba(245,166,35,.25)}
 .report-table .ratio-row td:first-child{color:#d9e3f3}
+.report-table .grow-row td{background:rgba(77,212,172,.06)!important}.report-table .grow-row td:first-child{background:#132a24!important;color:#8fe3c7}
 .report-table .metric-name{display:flex;align-items:center;gap:6px}.report-table .indent{display:inline-block;width:14px}.report-table .unit{color:var(--weak);font-weight:500;font-size:11px;margin-left:4px}
 
 /* Fix sticky first column bleed-through in financial report table */
@@ -370,11 +371,14 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
       <div class="section-title"><h2>成长与单位经济</h2></div>
       <div class="insight" id="cmpInsightGrowth"></div>
       <div class="grid2">
-        <div class="box"><h3>成长性对比（同比%）<span class="info" data-tip="营收 / 客户资产 / 账户数 的同比增速。">?</span></h3><div class="cnote">营收/AUM/账户数 YoY（%）。</div><div class="chart"><canvas id="cmpGrowth"></canvas></div></div>
-        <div class="box"><h3>单位经济：ARPU / 户均资产<span class="info" data-tip="ARPU=营收/账户数（当前币种）；户均资产=客户资产/账户数（万，当前币种）。双轴。">?</span></h3><div class="cnote">ARPU 与户均资产（当前币种）。</div><div class="chart"><canvas id="cmpUnit"></canvas></div></div>
+        <div class="box"><h3>成长性对比（同比 YoY %）<span class="info" data-tip="营收 / 净利 / 客户资产 / 账户数 的同比增速（对比年度 vs 上一年度）。">?</span></h3><div class="cnote">营收/净利/AUM/账户数 YoY（%），单年增速。</div><div class="chart"><canvas id="cmpGrowth"></canvas></div></div>
+        <div class="box"><h3>可持续增速：近3年 CAGR %<span class="info" data-tip="近3年复合年增长率(CAGR)=（末期/起期）^(1/年数)−1。相比单年 YoY 更能反映可持续的增长斜率，平滑单年波动。起期数据不足则用窗口内最早可用年。">?</span></h3><div class="cnote">营收/客户资产/账户数 近3年 CAGR（%），看可持续斜率。</div><div class="chart"><canvas id="cmpCagr"></canvas></div></div>
       </div>
       <div class="grid2">
+        <div class="box"><h3>单位经济：ARPU / 户均资产<span class="info" data-tip="ARPU=营收/账户数（当前币种）；户均资产=客户资产/账户数（万，当前币种）。双轴。">?</span></h3><div class="cnote">ARPU 与户均资产（当前币种）。</div><div class="chart"><canvas id="cmpUnit"></canvas></div></div>
         <div class="box"><h3>客户资产单位经济：ROCA / EOCA（bps）<span class="info" data-tip="ROCA=营收/客户资产×10^4；EOCA=GAAP总费用/客户资产×10^4。两者之差=单位资产净利差。币种无关。">?</span></h3><div class="cnote">单位客户资产的创收与费用（bps）。</div><div class="chart"><canvas id="cmpRoca"></canvas></div></div>
+      </div>
+      <div class="grid2">
         <div class="box"><h3>收入结构对比（100%）<span class="info" data-tip="佣金/利息/其他收入占比。HOOD/SCHW 等 OpenAPI 无券商式拆分的公司留空。">?</span></h3><div class="cnote">佣金/利息/其他占比。</div><div class="chart"><canvas id="cmpMix"></canvas></div></div>
       </div>
     </section>
@@ -467,6 +471,9 @@ const METRIC_TIPS={
  'Client Assets（AUM）':`含义：期末客户资产总量，是佣金、利息、财富管理和融资融券的底层资产池。
 计算：期末 Total Client Assets。
 口径：财报披露，单位按图表标注。`,
+ 'AUM per Funded Account':`含义：户均客户资产，衡量单客资产厚度/客户质量。
+计算：AUM per PC = Total Client Assets / Funded Accounts。
+口径：随顶部币种换算；与 ARPU 一起看——ARPU = ROCA × 户均资产。`,
  'Net New AUM':`含义：当期净增客户资产，用于观察资产沉淀增量。
 当前计算：本期 Total AUM - 上期 Total AUM，属于期末资产差分 proxy。
 注意：它包含市场涨跌、市值重估、客户净入金等影响，不等同于官方 Net Asset Inflow；若后续财报披露净入金，应单独替换。`,
@@ -588,13 +595,15 @@ function renderFinancialReportTable(){
  html+=row('经营指标',()=>'',{cls:'section-row'});
  html+=row('CAC',r=>fmtCell(metricVal(r,'cac'),0),{unit:CU+'/户'});
  html+=row('Total AUM',r=>fmtCell(r.assets),{unit:SB});
+ html+=row('户均资产 AUM/户',r=>fmtCell(assetsPer(r),1),{cls:'ratio-row',unit:'万'+CU});
  html+=row('Net New AUM proxy',r=>fmtCell(r.netNewAum),{unit:SB});
  html+=row('Funded Accounts',r=>fmtCell(r.funded),{unit:'万户'});
  html+='</tbody>';el.innerHTML=html;
 }
 function renderKpis(){const r=currentRow();const data=rows();const revenueYoy=growthFor('revenue').yoy;const fundedYoy=growthFor('funded').yoy;const arpuNow=arpu(r);const CU=cur();const guideLo=Math.round(2500*fxRate()),guideHi=Math.round(3000*fxRate());const items=[
  {k:'Funded Accounts（PC）',tip:'Funded Accounts（PC）',v:fmt(r.funded,' 万'),d:'口径：'+periodNote(r)+(r.netNew?' · 净新增 '+fmt(r.netNew,' 万'):''),cls:'blue',dcls:'up',...growthFor('funded')},
- {k:'Total AUM',tip:'Client Assets（AUM）',v:fmt(r.assets,' 十亿'+CU),d:'期末客户资产总量 · AUM/PC '+fmt(assetsPer(r),' 万'+CU+'/户'),cls:'blue',dcls:'up',...growthFor('assets')},
+ {k:'Total AUM',tip:'Client Assets（AUM）',v:fmt(r.assets,' 十亿'+CU),d:'期末客户资产总量',cls:'blue',dcls:'up',...growthFor('assets')},
+ {k:'户均资产',tip:'AUM per Funded Account',v:fmt(assetsPer(r),' 万'+CU),d:'客户资产 / 账户数（AUM per PC）',cls:'blue',dcls:'up',...growthFor('assetsPer')},
  {k:'Net New AUM',tip:'Net New AUM',v:metricVal(r,'netNewAum')==null?'待披露':fmt(metricVal(r,'netNewAum'),' 十亿'+CU),d:'本期 AUM 差分 proxy，非官方净入金',cls:metricVal(r,'netNewAum')>=0?'green':'down',dcls:'warn',...growthFor('netNewAum')},
  {k:'Revenue',tip:'Revenue',v:fmt(r.revenue,' 亿'+CU),d:'口径：'+periodNote(r),cls:'accent',dcls:revenueYoy==null?'warn':(revenueYoy>=0?'up':'down'),periodTag:periodTag(r),...growthFor('revenue')},
  {k:'Net Income',tip:'Net Income',v:fmt(r.net,' 亿'+CU),d:'净利率 '+fmt(r.netMargin,'%'),cls:r.netMargin<25?'down':'green',dcls:'up',...growthFor('net')},
@@ -736,6 +745,11 @@ function renderCompare(){
   if(sel && !sel.options.length){const ys=cmpYearsAll();sel.innerHTML=ys.map(y=>`<option value="${y}">${y}</option>`).join('');sel.value=ys.slice(-1)[0];}
   const CU=cur(); document.getElementById('cmpCurLabel').textContent=CU; document.getElementById('cmpCur2').textContent=CU;
   const {year,list}=cmpAssemble();
+  const yr=+year;
+  // 近 n 年 CAGR（起期不足则取窗口内最早可用年）
+  const cagrOf=(d,field,n=3)=>{const m={};(d.series||[]).forEach(r=>{if(/^\d{4}$/.test(r.p))m[+r.p]=r[field];});
+    const end=m[yr]; if(end==null||end<=0)return null; let sy=yr-n; while(sy<yr&&(m[sy]==null||m[sy]<=0))sy++;
+    const start=m[sy], ny=yr-sy; return (start==null||start<=0||ny<1)?null:(Math.pow(end/start,1/ny)-1)*100;};
   // ---- 计分表 ----
   const arpuOf=d=>d.row&&d.row.revenue&&d.row.funded? d.row.revenue*1e8/(d.row.funded*1e4):null;
   const aumPerOf=d=>d.row&&d.row.assets!=null&&d.row.funded? d.row.assets*10/d.row.funded:null;
@@ -744,14 +758,19 @@ function renderCompare(){
   const percap=d=>d.eff&&d.eff.incomePerCapita!=null? d.eff.incomePerCapita*d.rate/1e4:null;
   const cols=[
     {t:'营收',u:'亿'+CU,g:d=>d.row&&d.row.revenue,d1:1,better:'h'},
-    {t:'营收YoY',u:'%',g:d=>cmpYoY(d,'revenue'),d1:1,better:'h',pct:1},
+    {t:'营收 YoY',u:'%',g:d=>cmpYoY(d,'revenue'),d1:1,better:'h',pct:1,grow:1},
+    {t:'营收3年CAGR',u:'%',g:d=>cagrOf(d,'revenue'),d1:1,better:'h',pct:1,grow:1},
     {t:'净利',u:'亿'+CU,g:d=>d.row&&d.row.net,d1:1,better:'h'},
+    {t:'净利 YoY',u:'%',g:d=>cmpYoY(d,'net'),d1:1,better:'h',pct:1,grow:1},
     {t:'净利率',u:'%',g:d=>d.row&&d.row.netMargin,d1:1,better:'h'},
     {t:'经营利润率',u:'%',g:d=>d.row&&d.row.opMargin,d1:1,better:'h'},
     {t:'成本收入比',u:'%',g:costInc,d1:1,better:'l'},
     {t:'费用率',u:'%',g:opexRat,d1:1,better:'l'},
     {t:'账户数',u:'万',g:d=>d.row&&d.row.funded,d1:1,better:'h'},
+    {t:'账户数 YoY',u:'%',g:d=>cmpYoY(d,'funded'),d1:1,better:'h',pct:1,grow:1},
     {t:'客户资产',u:'十亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h'},
+    {t:'客户资产 YoY',u:'%',g:d=>cmpYoY(d,'assets'),d1:1,better:'h',pct:1,grow:1},
+    {t:'客户资产3年CAGR',u:'%',g:d=>cagrOf(d,'assets'),d1:1,better:'h',pct:1,grow:1},
     {t:'ARPU',u:CU,g:arpuOf,d1:0,better:'h'},
     {t:'户均资产',u:'万'+CU,g:aumPerOf,d1:1,better:'h'},
     {t:'ROCA',u:'bps',g:d=>roca(d.row),d1:0,better:'h'},
@@ -764,7 +783,7 @@ function renderCompare(){
   const worst=cols.map((c,ci)=>{const nn=vals[ci].filter(v=>v!=null);if(!nn.length)return null;return c.better==='h'?Math.min(...nn):Math.max(...nn);});
   let html='<thead><tr><th>指标</th>'+list.map(d=>`<th>${d.name}</th>`).join('')+'</tr></thead><tbody>';
   cols.forEach((c,ci)=>{
-    html+=`<tr><td><span class="metric-name">${c.t}<span class="unit">${c.u}</span></span></td>`;
+    html+=`<tr class="${c.grow?'grow-row':''}"><td><span class="metric-name">${c.grow?'▸ ':''}${c.t}<span class="unit">${c.u}</span></span></td>`;
     list.forEach((d,di)=>{const v=vals[ci][di];let cls='';if(v!=null&&list.length>1){if(v===best[ci])cls='num-pos';else if(v===worst[ci])cls='num-neg';}
       const txt=v==null?'<span class="muted">—</span>':(c.pct&&v>0?'+':'')+v.toLocaleString('zh-CN',{maximumFractionDigits:c.d1,minimumFractionDigits:c.d1});
       html+=`<td class="${cls}">${txt}</td>`;});
@@ -781,7 +800,8 @@ function renderCompare(){
   const rr=(f)=>arr(d=>d.row&&d.row.revenue&&d.row[f]!=null?d.row[f]/d.row.revenue*100:null);
   grouped('cmpCostMix',[ds('营业成本%',rr('cost'),C.red,'bar'),ds('研发%',rr('rd'),C.blue,'bar'),ds('销售%',rr('sell'),C.yellow,'bar'),ds('管理%',rr('admin'),C.purple,'bar')],'占营收%');
   grouped('cmpScale',[ds('营收(亿'+CU+')',arr(d=>d.row&&d.row.revenue),C.accent,'bar'),ds('净利(亿'+CU+')',arr(d=>d.row&&d.row.net),C.green,'bar')],'亿'+CU);
-  grouped('cmpGrowth',[ds('营收YoY%',arr(d=>cmpYoY(d,'revenue')),C.accent,'bar'),ds('客户资产YoY%',arr(d=>cmpYoY(d,'assets')),C.green,'bar'),ds('账户数YoY%',arr(d=>cmpYoY(d,'funded')),C.blue,'bar')],'%');
+  grouped('cmpGrowth',[ds('营收YoY%',arr(d=>cmpYoY(d,'revenue')),C.accent,'bar'),ds('净利YoY%',arr(d=>cmpYoY(d,'net')),C.red,'bar'),ds('客户资产YoY%',arr(d=>cmpYoY(d,'assets')),C.green,'bar'),ds('账户数YoY%',arr(d=>cmpYoY(d,'funded')),C.blue,'bar')],'%');
+  grouped('cmpCagr',[ds('营收3年CAGR%',arr(d=>cagrOf(d,'revenue')),C.accent,'bar'),ds('客户资产3年CAGR%',arr(d=>cagrOf(d,'assets')),C.green,'bar'),ds('账户数3年CAGR%',arr(d=>cagrOf(d,'funded')),C.blue,'bar')],'%');
   chart('cmpUnit',{type:'bar',data:{labels:names,datasets:[ds('ARPU('+CU+')',arr(arpuOf),C.green,'bar','y'),ds('户均资产(万'+CU+')',arr(aumPerOf),C.purple,'bar','y1')]},options:baseOpt(CU,'万'+CU)});
   grouped('cmpRoca',[ds('ROCA(bps)',arr(d=>roca(d.row)),C.accent,'bar'),ds('EOCA(bps)',arr(d=>eoca(d.row)),C.cyan,'bar')],'bps');
   // 收入结构 100% 堆叠
