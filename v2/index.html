@@ -682,7 +682,7 @@ function setupTooltips(){
  tip.className='tooltip-pop';
  document.body.appendChild(tip);
  }
- document.querySelectorAll('.info').forEach(el=>{
+ document.querySelectorAll('[data-tip]').forEach(el=>{
  if(el.dataset.tooltipBound==='1')return;
  el.dataset.tooltipBound='1';
  el.addEventListener('mouseenter',()=>{tip.textContent=el.getAttribute('data-tip')||'';tip.classList.add('show')});
@@ -784,8 +784,8 @@ function renderCompare(){
   let html='<thead><tr><th>指标</th>'+list.map(d=>`<th>${d.name}</th>`).join('')+'</tr></thead><tbody>';
   cols.forEach((c,ci)=>{
     const isPct=c.u==='%'; const unitLabel=isPct?'':c.u; // 百分比列的%直接跟在每个数字后
-    const tipIcon=c.tip?`<span class="info" data-tip="${escTip(c.tip)}">?</span>`:'';
-    html+=`<tr class="${c.grow?'grow-row':''}"><td><span class="metric-name">${c.grow?'▸ ':''}${c.t}${unitLabel?`<span class="unit">${unitLabel}</span>`:''}${tipIcon}</span></td>`;
+    const tipAttr=c.tip?` data-tip="${escTip(c.tip)}" style="cursor:help;border-bottom:1px dotted var(--weak)"`:'';
+    html+=`<tr class="${c.grow?'grow-row':''}"><td><span class="metric-name"><span${tipAttr}>${c.grow?'▸ ':''}${c.t}</span>${unitLabel?`<span class="unit">${unitLabel}</span>`:''}</span></td>`;
     list.forEach((d,di)=>{const v=vals[ci][di];let cls='';if(v!=null&&list.length>1){if(v===best[ci])cls='num-pos';else if(v===worst[ci])cls='num-neg';}
       const txt=v==null?'<span class="muted">—</span>':(c.pct&&v>0?'+':'')+v.toLocaleString('zh-CN',{maximumFractionDigits:c.d1,minimumFractionDigits:c.d1})+(isPct?'%':'');
       html+=`<td class="${cls}">${txt}</td>`;});
