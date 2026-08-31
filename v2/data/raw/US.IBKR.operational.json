@@ -1,0 +1,578 @@
+{
+ "meta": {
+  "ticker": "US.IBKR",
+  "source": "SEC EDGAR 8-K exhibit 99.1",
+  "unit_money": "million_USD",
+  "unit_accounts": "count",
+  "note": "funded_accounts=Customer accounts；client_assets=Customer equity（客户权益）。逐点带 source_url。"
+ },
+ "records": [
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 15200.0,
+   "assets_basis": "customer_equity",
+   "period": "2009Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119710000002/0001381197-10-000002.txt",
+   "filing_date": "2010-01-21"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 22100.0,
+   "assets_basis": "customer_equity",
+   "period": "2010Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000003/0001381197-11-000003.txt",
+   "filing_date": "2011-01-20"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 24800.0,
+   "assets_basis": "customer_equity",
+   "period": "2011Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000110465911021525/0001104659-11-021525.txt",
+   "filing_date": "2011-04-21"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 25700.0,
+   "assets_basis": "customer_equity",
+   "period": "2011Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000026/0001381197-11-000026.txt",
+   "filing_date": "2011-07-21"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 23300.0,
+   "assets_basis": "customer_equity",
+   "period": "2011Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000050/0001381197-11-000050.txt",
+   "filing_date": "2011-10-20"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 25100.0,
+   "assets_basis": "customer_equity",
+   "period": "2011Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000002/0001381197-12-000002.txt",
+   "filing_date": "2012-01-19"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 28900.0,
+   "assets_basis": "customer_equity",
+   "period": "2012Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000027/0001381197-12-000027.txt",
+   "filing_date": "2012-04-19"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 28600.0,
+   "assets_basis": "customer_equity",
+   "period": "2012Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000045/0001381197-12-000045.txt",
+   "filing_date": "2012-07-17"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 31500.0,
+   "assets_basis": "customer_equity",
+   "period": "2012Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000069/0001381197-12-000069.txt",
+   "filing_date": "2012-10-16"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 32900.0,
+   "assets_basis": "customer_equity",
+   "period": "2012Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000003/0001381197-13-000003.txt",
+   "filing_date": "2013-01-15"
+  },
+  {
+   "funded_accounts": 217000,
+   "client_assets_mn": 35600.0,
+   "assets_basis": "customer_equity",
+   "period": "2013Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000019/0001381197-13-000019.txt",
+   "filing_date": "2013-04-16"
+  },
+  {
+   "funded_accounts": 224000,
+   "client_assets_mn": 37400.0,
+   "assets_basis": "customer_equity",
+   "period": "2013Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000032/0001381197-13-000032.txt",
+   "filing_date": "2013-07-16"
+  },
+  {
+   "funded_accounts": 231000,
+   "client_assets_mn": 41400.0,
+   "assets_basis": "customer_equity",
+   "period": "2013Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000042/0001381197-13-000042.txt",
+   "filing_date": "2013-10-15"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 45700.0,
+   "assets_basis": "customer_equity",
+   "period": "2013Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000002/0001381197-14-000002.txt",
+   "filing_date": "2014-01-21"
+  },
+  {
+   "funded_accounts": 252000,
+   "client_assets_mn": 49000.0,
+   "assets_basis": "customer_equity",
+   "period": "2014Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000030/0001381197-14-000030.txt",
+   "filing_date": "2014-04-15"
+  },
+  {
+   "funded_accounts": 262000,
+   "client_assets_mn": 53900.0,
+   "assets_basis": "customer_equity",
+   "period": "2014Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000045/0001381197-14-000045.txt",
+   "filing_date": "2014-07-15"
+  },
+  {
+   "funded_accounts": 272000,
+   "client_assets_mn": 54900.0,
+   "assets_basis": "customer_equity",
+   "period": "2014Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000054/0001381197-14-000054.txt",
+   "filing_date": "2014-10-21"
+  },
+  {
+   "funded_accounts": 281000,
+   "client_assets_mn": 56700.0,
+   "assets_basis": "customer_equity",
+   "period": "2014Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000002/0001381197-15-000002.txt",
+   "filing_date": "2015-01-20"
+  },
+  {
+   "funded_accounts": 296000,
+   "client_assets_mn": 61200.0,
+   "assets_basis": "customer_equity",
+   "period": "2015Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000011/0001381197-15-000011.txt",
+   "filing_date": "2015-04-21"
+  },
+  {
+   "funded_accounts": 310000,
+   "client_assets_mn": 66000.0,
+   "assets_basis": "customer_equity",
+   "period": "2015Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000023/0001381197-15-000023.txt",
+   "filing_date": "2015-07-21"
+  },
+  {
+   "funded_accounts": 322000,
+   "client_assets_mn": 62100.0,
+   "assets_basis": "customer_equity",
+   "period": "2015Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000037/0001381197-15-000037.txt",
+   "filing_date": "2015-10-20"
+  },
+  {
+   "funded_accounts": 331000,
+   "client_assets_mn": 67400.0,
+   "assets_basis": "customer_equity",
+   "period": "2015Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000049/0001381197-16-000049.txt",
+   "filing_date": "2016-01-19"
+  },
+  {
+   "funded_accounts": 345000,
+   "client_assets_mn": 70100.0,
+   "assets_basis": "customer_equity",
+   "period": "2016Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000060/0001381197-16-000060.txt",
+   "filing_date": "2016-04-19"
+  },
+  {
+   "funded_accounts": 357000,
+   "client_assets_mn": 73700.0,
+   "assets_basis": "customer_equity",
+   "period": "2016Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000068/0001381197-16-000068.txt",
+   "filing_date": "2016-07-19"
+  },
+  {
+   "funded_accounts": 370000,
+   "client_assets_mn": 82700.0,
+   "assets_basis": "customer_equity",
+   "period": "2016Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000089/0001381197-16-000089.txt",
+   "filing_date": "2016-10-18"
+  },
+  {
+   "funded_accounts": 406000,
+   "client_assets_mn": 96800.0,
+   "assets_basis": "customer_equity",
+   "period": "2017Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119717000009/0001381197-17-000009.txt",
+   "filing_date": "2017-04-18"
+  },
+  {
+   "funded_accounts": 428000,
+   "client_assets_mn": 104800.0,
+   "assets_basis": "customer_equity",
+   "period": "2017Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000114036117028116/0001140361-17-028116.txt",
+   "filing_date": "2017-07-18"
+  },
+  {
+   "funded_accounts": 457000,
+   "client_assets_mn": 115700.0,
+   "assets_basis": "customer_equity",
+   "period": "2017Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119717000032/0001381197-17-000032.txt",
+   "filing_date": "2017-10-17"
+  },
+  {
+   "funded_accounts": 483000,
+   "client_assets_mn": 124800.0,
+   "assets_basis": "customer_equity",
+   "period": "2017Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000003/0001381197-18-000003.txt",
+   "filing_date": "2018-01-16"
+  },
+  {
+   "funded_accounts": 517000,
+   "client_assets_mn": 129200.0,
+   "assets_basis": "customer_equity",
+   "period": "2018Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000009/0001381197-18-000009.txt",
+   "filing_date": "2018-04-17"
+  },
+  {
+   "funded_accounts": 542000,
+   "client_assets_mn": 134700.0,
+   "assets_basis": "customer_equity",
+   "period": "2018Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000020/0001381197-18-000020.txt",
+   "filing_date": "2018-07-17"
+  },
+  {
+   "funded_accounts": 576000,
+   "client_assets_mn": 142500.0,
+   "assets_basis": "customer_equity",
+   "period": "2018Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000056/0001381197-18-000056.txt",
+   "filing_date": "2018-10-16"
+  },
+  {
+   "funded_accounts": 598000,
+   "client_assets_mn": 128400.0,
+   "assets_basis": "customer_equity",
+   "period": "2018Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000008/0001381197-19-000008.txt",
+   "filing_date": "2019-01-22"
+  },
+  {
+   "funded_accounts": 623000,
+   "client_assets_mn": 147600.0,
+   "assets_basis": "customer_equity",
+   "period": "2019Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000019/0001381197-19-000019.txt",
+   "filing_date": "2019-04-16"
+  },
+  {
+   "funded_accounts": 645000,
+   "client_assets_mn": 153100.0,
+   "assets_basis": "customer_equity",
+   "period": "2019Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000042/0001381197-19-000042.txt",
+   "filing_date": "2019-07-16"
+  },
+  {
+   "funded_accounts": 666000,
+   "client_assets_mn": 156600.0,
+   "assets_basis": "customer_equity",
+   "period": "2019Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000084/0001381197-19-000084.txt",
+   "filing_date": "2019-10-15"
+  },
+  {
+   "funded_accounts": 690000,
+   "client_assets_mn": 174100.0,
+   "assets_basis": "customer_equity",
+   "period": "2019Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000003/0001381197-20-000003.txt",
+   "filing_date": "2020-01-21"
+  },
+  {
+   "funded_accounts": 760000,
+   "client_assets_mn": 160700.0,
+   "assets_basis": "customer_equity",
+   "period": "2020Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000013/0001381197-20-000013.txt",
+   "filing_date": "2020-04-21"
+  },
+  {
+   "funded_accounts": 876000,
+   "client_assets_mn": 203200.0,
+   "assets_basis": "customer_equity",
+   "period": "2020Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000026/0001381197-20-000026.txt",
+   "filing_date": "2020-07-21"
+  },
+  {
+   "funded_accounts": 981000,
+   "client_assets_mn": 232700.0,
+   "assets_basis": "customer_equity",
+   "period": "2020Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000054/0001381197-20-000054.txt",
+   "filing_date": "2020-10-20"
+  },
+  {
+   "funded_accounts": 1070000,
+   "client_assets_mn": 288600.0,
+   "assets_basis": "customer_equity",
+   "period": "2020Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000004/0001381197-21-000004.txt",
+   "filing_date": "2021-01-19"
+  },
+  {
+   "funded_accounts": 1330000,
+   "client_assets_mn": 330600.0,
+   "assets_basis": "customer_equity",
+   "period": "2021Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000011/0001381197-21-000011.txt",
+   "filing_date": "2021-04-20"
+  },
+  {
+   "funded_accounts": 1410000,
+   "client_assets_mn": 363500.0,
+   "assets_basis": "customer_equity",
+   "period": "2021Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000024/0001381197-21-000024.txt",
+   "filing_date": "2021-07-20"
+  },
+  {
+   "funded_accounts": 1540000,
+   "client_assets_mn": 353800.0,
+   "assets_basis": "customer_equity",
+   "period": "2021Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000041/0001381197-21-000041.txt",
+   "filing_date": "2021-10-19"
+  },
+  {
+   "funded_accounts": 1680000,
+   "client_assets_mn": 373800.0,
+   "assets_basis": "customer_equity",
+   "period": "2021Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000006/0001381197-22-000006.txt",
+   "filing_date": "2022-01-18"
+  },
+  {
+   "funded_accounts": 1810000,
+   "client_assets_mn": 355900.0,
+   "assets_basis": "customer_equity",
+   "period": "2022Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000015/0001381197-22-000015.txt",
+   "filing_date": "2022-04-19"
+  },
+  {
+   "funded_accounts": 1920000,
+   "client_assets_mn": 294800.0,
+   "assets_basis": "customer_equity",
+   "period": "2022Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000027/0001381197-22-000027.txt",
+   "filing_date": "2022-07-19"
+  },
+  {
+   "funded_accounts": 2010000,
+   "client_assets_mn": 287100.0,
+   "assets_basis": "customer_equity",
+   "period": "2022Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000049/0001381197-22-000049.txt",
+   "filing_date": "2022-10-18"
+  },
+  {
+   "funded_accounts": 2090000,
+   "client_assets_mn": 306700.0,
+   "assets_basis": "customer_equity",
+   "period": "2022Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000008/0001381197-23-000008.txt",
+   "filing_date": "2023-01-17"
+  },
+  {
+   "funded_accounts": 2200000,
+   "client_assets_mn": 343100.0,
+   "assets_basis": "customer_equity",
+   "period": "2023Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000017/0001381197-23-000017.txt",
+   "filing_date": "2023-04-18"
+  },
+  {
+   "funded_accounts": 2290000,
+   "client_assets_mn": 365000.0,
+   "assets_basis": "customer_equity",
+   "period": "2023Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000045/0001381197-23-000045.txt",
+   "filing_date": "2023-07-18"
+  },
+  {
+   "funded_accounts": 2430000,
+   "client_assets_mn": 369800.0,
+   "assets_basis": "customer_equity",
+   "period": "2023Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000131/0001381197-23-000131.txt",
+   "filing_date": "2023-10-17"
+  },
+  {
+   "funded_accounts": 2560000,
+   "client_assets_mn": 426000.0,
+   "assets_basis": "customer_equity",
+   "period": "2023Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000050/0001381197-24-000050.txt",
+   "filing_date": "2024-01-16"
+  },
+  {
+   "funded_accounts": 2750000,
+   "client_assets_mn": 465900.0,
+   "assets_basis": "customer_equity",
+   "period": "2024Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000086/0001381197-24-000086.txt",
+   "filing_date": "2024-04-16"
+  },
+  {
+   "funded_accounts": 2920000,
+   "client_assets_mn": 497200.0,
+   "assets_basis": "customer_equity",
+   "period": "2024Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000110/0001381197-24-000110.txt",
+   "filing_date": "2024-07-16"
+  },
+  {
+   "funded_accounts": 3120000,
+   "client_assets_mn": 541500.0,
+   "assets_basis": "customer_equity",
+   "period": "2024Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000135/0001381197-24-000135.txt",
+   "filing_date": "2024-10-15"
+  },
+  {
+   "funded_accounts": 3340000,
+   "client_assets_mn": 568200.0,
+   "assets_basis": "customer_equity",
+   "period": "2024Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000027/0001381197-25-000027.txt",
+   "filing_date": "2025-01-21"
+  },
+  {
+   "funded_accounts": 3620000,
+   "client_assets_mn": 573500.0,
+   "assets_basis": "customer_equity",
+   "period": "2025Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000043/0001381197-25-000043.txt",
+   "filing_date": "2025-04-15"
+  },
+  {
+   "funded_accounts": 3870000,
+   "client_assets_mn": 664600.0,
+   "assets_basis": "customer_equity",
+   "period": "2025Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000078/0001381197-25-000078.txt",
+   "filing_date": "2025-07-17"
+  },
+  {
+   "funded_accounts": 4130000,
+   "client_assets_mn": 757500.0,
+   "assets_basis": "customer_equity",
+   "period": "2025Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000143/0001381197-25-000143.txt",
+   "filing_date": "2025-10-16"
+  },
+  {
+   "funded_accounts": 4400000,
+   "client_assets_mn": 779900.0,
+   "assets_basis": "customer_equity",
+   "period": "2025Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000119312526016540/0001193125-26-016540.txt",
+   "filing_date": "2026-01-20"
+  },
+  {
+   "funded_accounts": 4750000,
+   "client_assets_mn": 789400.0,
+   "assets_basis": "customer_equity",
+   "period": "2026Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000078/0001381197-26-000078.txt",
+   "filing_date": "2026-04-21"
+  },
+  {
+   "funded_accounts": 5190000,
+   "client_assets_mn": 930300.0,
+   "assets_basis": "customer_equity",
+   "period": "2026Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000118/0001381197-26-000118.txt",
+   "filing_date": "2026-07-21"
+  }
+ ]
+}

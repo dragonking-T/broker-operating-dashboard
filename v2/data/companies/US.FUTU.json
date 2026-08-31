@@ -1,0 +1,5616 @@
+{
+ "meta": {
+  "ticker": "US.FUTU",
+  "display": "富途控股",
+  "display_en": "Futu Holdings",
+  "industry": "broker",
+  "listing": "NASDAQ:FUTU",
+  "hk_listing": "09999.HK",
+  "currency": "HKD",
+  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T09:35:59+08:00",
+  "sources": [
+   "futu_openapi",
+   "local_financial_report_text"
+  ],
+  "has_operational": true,
+  "operational_source": "local_financial_report_text"
+ },
+ "annual": [
+  {
+   "p": "2016",
+   "revenue": 0.8701,
+   "cost": 0.4507,
+   "gp": 0.4195,
+   "op": -1.1066,
+   "net": -0.9847,
+   "rd": 0.6162,
+   "sell": 0.592,
+   "admin": 0.3179,
+   "epsBasic": -0.29,
+   "epsDiluted": -0.29,
+   "totalAssets": 45.1748,
+   "totalEquity": -1.9022,
+   "operatingCf": 13.9769,
+   "freeCf": 13.9365,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi"
+   },
+   "grossMargin": 48.21,
+   "opMargin": -127.18,
+   "netMargin": -113.17,
+   "mix": {
+    "comm": 85.615,
+    "int": 6.66,
+    "oth": 7.725
+   },
+   "commissionRevenue": 0.745,
+   "interestIncome": 0.058,
+   "otherIncome": 0.0672
+  },
+  {
+   "p": "2017",
+   "revenue": 3.1166,
+   "cost": 1.091,
+   "gp": 2.0256,
+   "op": 0.083,
+   "net": -0.081,
+   "rd": 0.9553,
+   "sell": 0.4145,
+   "admin": 0.5729,
+   "epsBasic": -0.14,
+   "epsDiluted": -0.14,
+   "totalAssets": 109.2388,
+   "totalEquity": -2.329,
+   "operatingCf": 18.5533,
+   "freeCf": 18.4792,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi"
+   },
+   "grossMargin": 64.99,
+   "opMargin": 2.66,
+   "netMargin": -2.6,
+   "mix": {
+    "comm": 59.333,
+    "int": 33.97,
+    "oth": 6.697
+   },
+   "commissionRevenue": 1.8492,
+   "interestIncome": 1.0587,
+   "otherIncome": 0.2087
+  },
+  {
+   "p": "2018",
+   "revenue": 8.1134,
+   "cost": 2.4959,
+   "gp": 5.6175,
+   "op": 2.0876,
+   "net": 1.3851,
+   "rd": 1.511,
+   "sell": 0.9806,
+   "admin": 1.0383,
+   "epsBasic": 1.25,
+   "epsDiluted": 1.25,
+   "totalAssets": 160.6293,
+   "totalEquity": -1.5019,
+   "operatingCf": 44.7017,
+   "freeCf": 44.5138,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi"
+   },
+   "grossMargin": 69.24,
+   "opMargin": 25.73,
+   "netMargin": 17.07,
+   "mix": {
+    "comm": 50.286,
+    "int": 44.443,
+    "oth": 5.271
+   },
+   "commissionRevenue": 4.0799,
+   "interestIncome": 3.6059,
+   "otherIncome": 0.4277
+  },
+  {
+   "p": "2019",
+   "revenue": 10.6156,
+   "cost": 2.817,
+   "gp": 7.7985,
+   "op": 1.8796,
+   "net": 1.6566,
+   "rd": 2.6235,
+   "sell": 1.647,
+   "admin": 1.6485,
+   "epsBasic": 1.38,
+   "epsDiluted": 1.25,
+   "totalAssets": 213.9992,
+   "totalEquity": 25.4855,
+   "operatingCf": 19.6943,
+   "freeCf": 18.5109,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 73.46,
+   "opMargin": 17.71,
+   "netMargin": 15.61,
+   "mix": {
+    "comm": 48.171,
+    "int": 43.794,
+    "oth": 8.034
+   },
+   "commissionRevenue": 5.1136,
+   "interestIncome": 4.649,
+   "otherIncome": 0.8529,
+   "funded": 19.8382,
+   "netNew": null,
+   "assets": 87.1,
+   "assetsBasis": null,
+   "trading": 0.8727,
+   "margin": 4.8,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2019 Unaudited Financial Results.txt"
+  },
+  {
+   "p": "2020",
+   "revenue": 33.1082,
+   "cost": 6.9595,
+   "gp": 26.1487,
+   "op": 14.6786,
+   "net": 13.2552,
+   "rd": 5.1328,
+   "sell": 3.8532,
+   "admin": 2.484,
+   "epsBasic": 10.23,
+   "epsDiluted": 10.1,
+   "totalAssets": 713.3777,
+   "totalEquity": 83.0769,
+   "operatingCf": 204.5672,
+   "freeCf": 204.1207,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 78.98,
+   "opMargin": 44.34,
+   "netMargin": 40.04,
+   "mix": {
+    "comm": 60.11,
+    "int": 29.166,
+    "oth": 10.724
+   },
+   "commissionRevenue": 19.9014,
+   "interestIncome": 9.6563,
+   "otherIncome": 3.5506,
+   "funded": 51.6721,
+   "netNew": 31.8339,
+   "assets": 285.2,
+   "assetsBasis": null,
+   "trading": 3.4636,
+   "margin": 19.5,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2020 Unaudited Financial Results.txt",
+   "netNewAum": 198.1,
+   "cac": 1210.0
+  },
+  {
+   "p": "2021",
+   "revenue": 71.1532,
+   "cost": 12.0606,
+   "gp": 59.0926,
+   "op": 31.8281,
+   "net": 28.1021,
+   "rd": 8.0533,
+   "sell": 13.9207,
+   "admin": 5.2905,
+   "epsBasic": 18.72,
+   "epsDiluted": 18.43,
+   "totalAssets": 1015.3851,
+   "totalEquity": 209.8556,
+   "operatingCf": 60.1197,
+   "freeCf": 59.4151,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 83.05,
+   "opMargin": 44.73,
+   "netMargin": 39.5,
+   "mix": {
+    "comm": 54.994,
+    "int": 35.391,
+    "oth": 9.614
+   },
+   "commissionRevenue": 39.1303,
+   "interestIncome": 25.182,
+   "otherIncome": 6.841,
+   "funded": 124.4222,
+   "netNew": 72.7501,
+   "assets": 407.8,
+   "assetsBasis": null,
+   "trading": 6.1,
+   "margin": 30.3,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2021 Unaudited Financial Results.txt",
+   "netNewAum": 122.6,
+   "cac": 1913.0
+  },
+  {
+   "p": "2022",
+   "revenue": 76.1403,
+   "cost": 9.9613,
+   "gp": 66.179,
+   "op": 35.689,
+   "net": 29.2689,
+   "rd": 12.2208,
+   "sell": 8.9577,
+   "admin": 9.3114,
+   "epsBasic": 20.55,
+   "epsDiluted": 20.34,
+   "totalAssets": 945.0283,
+   "totalEquity": 208.6178,
+   "operatingCf": 34.7493,
+   "freeCf": 33.8441,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 86.92,
+   "opMargin": 46.87,
+   "netMargin": 38.44,
+   "mix": {
+    "comm": 52.635,
+    "int": 42.216,
+    "oth": 5.149
+   },
+   "commissionRevenue": 40.0764,
+   "interestIncome": 32.1433,
+   "otherIncome": 3.9206,
+   "funded": 148.698,
+   "netNew": 24.2758,
+   "assets": 417.5,
+   "assetsBasis": null,
+   "trading": 4.9,
+   "margin": 26.6,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2022 Unaudited Financial Results.txt",
+   "netNewAum": 9.7,
+   "cac": 3690.0
+  },
+  {
+   "p": "2023",
+   "revenue": 100.0842,
+   "cost": 15.3623,
+   "gp": 84.7219,
+   "op": 50.0748,
+   "net": 42.7895,
+   "rd": 14.4089,
+   "sell": 7.1035,
+   "admin": 13.1346,
+   "epsBasic": 31.0,
+   "epsDiluted": 30.59,
+   "totalAssets": 971.3585,
+   "totalEquity": 245.7173,
+   "operatingCf": -63.374,
+   "freeCf": -64.1516,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 84.65,
+   "opMargin": 50.03,
+   "netMargin": 42.75,
+   "mix": {
+    "comm": 39.415,
+    "int": 55.318,
+    "oth": 5.268
+   },
+   "commissionRevenue": 39.4478,
+   "interestIncome": 55.3642,
+   "otherIncome": 5.2722,
+   "funded": 171.0106,
+   "netNew": 22.3126,
+   "assets": 485.6,
+   "assetsBasis": null,
+   "trading": 4.2,
+   "margin": 33.1,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2023 Unaudited Financial Results.txt",
+   "netNewAum": 68.1,
+   "cac": 3184.0
+  },
+  {
+   "p": "2024",
+   "revenue": 135.9013,
+   "cost": 24.4547,
+   "gp": 111.4465,
+   "op": 66.217,
+   "net": 54.3306,
+   "rd": 14.9362,
+   "sell": 14.0931,
+   "admin": 16.2002,
+   "epsBasic": 39.44,
+   "epsDiluted": 38.88,
+   "totalAssets": 1587.5693,
+   "totalEquity": 280.0446,
+   "operatingCf": 309.9632,
+   "freeCf": 308.288,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 82.01,
+   "opMargin": 48.72,
+   "netMargin": 39.98,
+   "mix": {
+    "comm": 44.479,
+    "int": 49.057,
+    "oth": 6.464
+   },
+   "commissionRevenue": 60.4475,
+   "interestIncome": 66.6686,
+   "otherIncome": 8.7851,
+   "funded": 241.1324,
+   "netNew": 70.1218,
+   "assets": 743.3,
+   "assetsBasis": null,
+   "trading": 7.75,
+   "margin": 50.9,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2024 Unaudited Financial Results.txt",
+   "netNewAum": 257.7,
+   "cac": 2010.0
+  },
+  {
+   "p": "2025",
+   "revenue": 228.469,
+   "cost": 29.4235,
+   "gp": 199.0454,
+   "op": 140.8061,
+   "net": 113.0191,
+   "rd": 19.0876,
+   "sell": 19.8049,
+   "admin": 19.3469,
+   "epsBasic": 81.36,
+   "epsDiluted": 80.24,
+   "totalAssets": 2284.3688,
+   "totalEquity": 403.2112,
+   "operatingCf": 407.8813,
+   "freeCf": 407.334,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 87.12,
+   "opMargin": 61.63,
+   "netMargin": 49.47,
+   "mix": {
+    "comm": 46.276,
+    "int": 45.702,
+    "oth": 8.021
+   },
+   "commissionRevenue": 105.7274,
+   "interestIncome": 104.4159,
+   "otherIncome": 18.3257,
+   "funded": 336.5414,
+   "netNew": 95.4,
+   "assets": 1230.0,
+   "assetsBasis": null,
+   "trading": 14.68,
+   "margin": 67.7,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2025 Unaudited Financial Results.txt",
+   "cac": 2076.0,
+   "netNewAum": 486.7
+  }
+ ],
+ "quarterly": [
+  {
+   "p": "17Q4",
+   "revenue": 1.333,
+   "cost": 0.4013,
+   "gp": 0.9317,
+   "op": 0.4061,
+   "net": 0.2989,
+   "rd": 0.2612,
+   "sell": 0.112,
+   "admin": 0.1523,
+   "epsBasic": null,
+   "epsDiluted": null,
+   "totalAssets": 109.2388,
+   "totalEquity": -2.329,
+   "operatingCf": 3.3482,
+   "freeCf": 3.341,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 69.89,
+   "opMargin": 30.47,
+   "netMargin": 22.42
+  },
+  {
+   "p": "18Q1",
+   "revenue": 1.7241,
+   "cost": 0.5233,
+   "gp": 1.2008,
+   "op": 0.5997,
+   "net": 0.4578,
+   "rd": 0.3081,
+   "sell": 0.1009,
+   "admin": 0.1921,
+   "epsBasic": 0.3,
+   "epsDiluted": 0.24,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": 7.3484,
+   "freeCf": 7.3484,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 69.65,
+   "opMargin": 34.78,
+   "netMargin": 26.55
+  },
+  {
+   "p": "18Q2",
+   "revenue": 1.8623,
+   "cost": 0.6041,
+   "gp": 1.2583,
+   "op": 0.3881,
+   "net": 0.2424,
+   "rd": 0.3486,
+   "sell": 0.2899,
+   "admin": 0.2317,
+   "epsBasic": 0.08,
+   "epsDiluted": 0.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -6.0296,
+   "freeCf": -6.0296,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 67.57,
+   "opMargin": 20.84,
+   "netMargin": 13.02
+  },
+  {
+   "p": "18Q3",
+   "revenue": 2.2553,
+   "cost": 0.726,
+   "gp": 1.5293,
+   "op": 0.4745,
+   "net": 0.3032,
+   "rd": 0.3999,
+   "sell": 0.3459,
+   "admin": 0.309,
+   "epsBasic": null,
+   "epsDiluted": null,
+   "totalAssets": 158.6714,
+   "totalEquity": 10.5326,
+   "operatingCf": 32.6392,
+   "freeCf": 32.6392,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 67.81,
+   "opMargin": 21.04,
+   "netMargin": 13.44
+  },
+  {
+   "p": "18Q4",
+   "revenue": 2.2718,
+   "cost": 0.6425,
+   "gp": 1.6292,
+   "op": 0.6253,
+   "net": 0.3817,
+   "rd": 0.4544,
+   "sell": 0.2439,
+   "admin": 0.3056,
+   "epsBasic": null,
+   "epsDiluted": null,
+   "totalAssets": 160.6293,
+   "totalEquity": -1.5019,
+   "operatingCf": 10.7436,
+   "freeCf": 10.5557,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 71.71,
+   "opMargin": 27.52,
+   "netMargin": 16.8
+  },
+  {
+   "p": "19Q1",
+   "revenue": 2.3645,
+   "cost": 0.6129,
+   "gp": 1.7516,
+   "op": 0.623,
+   "net": 0.4554,
+   "rd": 0.5343,
+   "sell": 0.319,
+   "admin": 0.2753,
+   "epsBasic": 0.34,
+   "epsDiluted": 0.29,
+   "totalAssets": 171.9249,
+   "totalEquity": 24.0999,
+   "operatingCf": -7.8113,
+   "freeCf": -7.8113,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 74.08,
+   "opMargin": 26.35,
+   "netMargin": 19.26,
+   "mix": {
+    "comm": 48.484,
+    "int": 45.622,
+    "oth": 5.894
+   },
+   "commissionRevenue": 1.1464,
+   "interestIncome": 1.0787,
+   "otherIncome": 0.1394,
+   "funded": 14.868,
+   "netNew": null,
+   "assets": 62.3,
+   "assetsBasis": null,
+   "trading": 0.2238,
+   "margin": 3.9,
+   "_opsrc": "Futu Announces First Quarter 2019 Unaudited Financial Results.txt"
+  },
+  {
+   "p": "19Q2",
+   "revenue": 2.5985,
+   "cost": 0.6378,
+   "gp": 1.9607,
+   "op": 0.5113,
+   "net": 0.5533,
+   "rd": 0.6371,
+   "sell": 0.4232,
+   "admin": 0.3891,
+   "epsBasic": 0.5,
+   "epsDiluted": 0.44,
+   "totalAssets": 168.8125,
+   "totalEquity": 24.6354,
+   "operatingCf": 3.0575,
+   "freeCf": 3.0575,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 75.46,
+   "opMargin": 19.68,
+   "netMargin": 21.29,
+   "mix": {
+    "comm": 47.081,
+    "int": 43.82,
+    "oth": 9.099
+   },
+   "commissionRevenue": 1.2234,
+   "interestIncome": 1.1387,
+   "otherIncome": 0.2364,
+   "funded": 16.4717,
+   "netNew": 1.6037,
+   "assets": 68.3,
+   "assetsBasis": null,
+   "trading": 0.2131,
+   "margin": 4.1,
+   "_opsrc": "Futu Announces Second Quarter 2019 Unaudited Financial Results.txt",
+   "netNewAum": 6.0,
+   "cac": 2639.0
+  },
+  {
+   "p": "19Q3",
+   "revenue": 2.5434,
+   "cost": 0.6981,
+   "gp": 1.8453,
+   "op": 0.3179,
+   "net": 0.2085,
+   "rd": 0.7089,
+   "sell": 0.3915,
+   "admin": 0.4271,
+   "epsBasic": 0.18,
+   "epsDiluted": 0.17,
+   "totalAssets": 173.0074,
+   "totalEquity": 24.9396,
+   "operatingCf": -7.1688,
+   "freeCf": -7.1688,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 72.55,
+   "opMargin": 12.5,
+   "netMargin": 8.2,
+   "mix": {
+    "comm": 48.279,
+    "int": 45.295,
+    "oth": 6.426
+   },
+   "commissionRevenue": 1.2279,
+   "interestIncome": 1.152,
+   "otherIncome": 0.1634,
+   "funded": 17.6762,
+   "netNew": 1.2045,
+   "assets": 72.3,
+   "assetsBasis": null,
+   "trading": 0.2109,
+   "margin": 4.6,
+   "_opsrc": "Futu Announces Third Quarter 2019 Unaudited Financial Results.txt",
+   "netNewAum": 4.0,
+   "cac": 3250.0
+  },
+  {
+   "p": "19Q4",
+   "revenue": 3.1091,
+   "cost": 0.8682,
+   "gp": 2.2409,
+   "op": 0.4273,
+   "net": 0.4394,
+   "rd": 0.7432,
+   "sell": 0.5134,
+   "admin": 0.5571,
+   "epsBasic": 0.35,
+   "epsDiluted": 0.35,
+   "totalAssets": 213.9992,
+   "totalEquity": 25.4855,
+   "operatingCf": 31.6169,
+   "freeCf": 30.4335,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 72.08,
+   "opMargin": 13.74,
+   "netMargin": 14.13,
+   "mix": {
+    "comm": 48.757,
+    "int": 41.156,
+    "oth": 10.087
+   },
+   "commissionRevenue": 1.5159,
+   "interestIncome": 1.2796,
+   "otherIncome": 0.3136,
+   "funded": 19.8382,
+   "netNew": 2.162,
+   "assets": 87.1,
+   "assetsBasis": null,
+   "trading": 0.2248,
+   "margin": 4.8,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2019 Unaudited Financial Results.txt",
+   "netNewAum": 14.8,
+   "cac": 2375.0
+  },
+  {
+   "p": "20Q1",
+   "revenue": 4.9064,
+   "cost": 1.1792,
+   "gp": 3.7272,
+   "op": 1.7626,
+   "net": 1.5485,
+   "rd": 0.8407,
+   "sell": 0.6527,
+   "admin": 0.4712,
+   "epsBasic": 1.23,
+   "epsDiluted": 1.22,
+   "totalAssets": 306.8542,
+   "totalEquity": 27.0543,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 75.97,
+   "opMargin": 35.92,
+   "netMargin": 31.56,
+   "mix": {
+    "comm": 60.976,
+    "int": 29.447,
+    "oth": 9.576
+   },
+   "commissionRevenue": 2.9918,
+   "interestIncome": 1.4448,
+   "otherIncome": 0.4699,
+   "funded": 23.8536,
+   "netNew": 4.0154,
+   "assets": 98.8,
+   "assetsBasis": null,
+   "trading": 0.5951,
+   "margin": 4.8,
+   "_opsrc": "Futu Announces First Quarter 2020 Unaudited Financial Results.txt",
+   "netNewAum": 11.7,
+   "cac": 1625.0
+  },
+  {
+   "p": "20Q2",
+   "revenue": 6.8756,
+   "cost": 1.538,
+   "gp": 5.3376,
+   "op": 2.6953,
+   "net": 2.3649,
+   "rd": 1.1727,
+   "sell": 0.9633,
+   "admin": 0.5064,
+   "epsBasic": 1.88,
+   "epsDiluted": 1.86,
+   "totalAssets": 429.6155,
+   "totalEquity": 29.5007,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 77.63,
+   "opMargin": 39.2,
+   "netMargin": 34.4,
+   "mix": {
+    "comm": 59.561,
+    "int": 30.23,
+    "oth": 10.209
+   },
+   "commissionRevenue": 4.0952,
+   "interestIncome": 2.0785,
+   "otherIncome": 0.7019,
+   "funded": 30.3102,
+   "netNew": 6.4566,
+   "assets": 142.4,
+   "assetsBasis": null,
+   "trading": 0.6439,
+   "margin": 7.5,
+   "_opsrc": "Futu Announces Second Quarter 2020 Unaudited Financial Results.txt",
+   "netNewAum": 43.6,
+   "cac": 1492.0
+  },
+  {
+   "p": "20Q3",
+   "revenue": 9.4617,
+   "cost": 1.8206,
+   "gp": 7.6411,
+   "op": 4.4134,
+   "net": 4.0172,
+   "rd": 1.4984,
+   "sell": 1.1119,
+   "admin": 0.6174,
+   "epsBasic": 3.09,
+   "epsDiluted": 3.04,
+   "totalAssets": 755.0809,
+   "totalEquity": 57.0192,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 80.76,
+   "opMargin": 46.64,
+   "netMargin": 42.46,
+   "mix": {
+    "comm": 59.514,
+    "int": 29.208,
+    "oth": 11.277
+   },
+   "commissionRevenue": 5.6311,
+   "interestIncome": 2.7636,
+   "otherIncome": 1.067,
+   "funded": 41.8089,
+   "netNew": 11.4987,
+   "assets": 200.9,
+   "assetsBasis": null,
+   "trading": 1.0147,
+   "margin": 12.6,
+   "_opsrc": "Futu Announces Third Quarter 2020 Unaudited Financial Results.txt",
+   "netNewAum": 58.5,
+   "cac": 967.0
+  },
+  {
+   "p": "20Q4",
+   "revenue": 11.8644,
+   "cost": 2.4217,
+   "gp": 9.4427,
+   "op": 5.8073,
+   "net": 5.3246,
+   "rd": 1.6211,
+   "sell": 1.1253,
+   "admin": 0.8891,
+   "epsBasic": 3.88,
+   "epsDiluted": 3.83,
+   "totalAssets": 713.3777,
+   "totalEquity": 83.0769,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 79.59,
+   "opMargin": 48.95,
+   "netMargin": 44.88,
+   "mix": {
+    "comm": 60.545,
+    "int": 28.399,
+    "oth": 11.056
+   },
+   "commissionRevenue": 7.1833,
+   "interestIncome": 3.3693,
+   "otherIncome": 1.3117,
+   "funded": 51.6721,
+   "netNew": 9.8632,
+   "assets": 285.2,
+   "assetsBasis": null,
+   "trading": 1.21,
+   "margin": 19.5,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2020 Unaudited Financial Results.txt",
+   "netNewAum": 84.3,
+   "cac": 1141.0
+  },
+  {
+   "p": "21Q1",
+   "revenue": 22.046,
+   "cost": 4.4316,
+   "gp": 17.6144,
+   "op": 12.7162,
+   "net": 11.623,
+   "rd": 1.3738,
+   "sell": 2.7461,
+   "admin": 0.7783,
+   "epsBasic": 8.17,
+   "epsDiluted": 8.02,
+   "totalAssets": 1125.9778,
+   "totalEquity": 94.868,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 79.9,
+   "opMargin": 57.68,
+   "netMargin": 52.72,
+   "mix": {
+    "comm": 60.099,
+    "int": 29.874,
+    "oth": 10.027
+   },
+   "commissionRevenue": 13.2494,
+   "interestIncome": 6.5861,
+   "otherIncome": 2.2106,
+   "funded": 78.9652,
+   "netNew": 27.2931,
+   "assets": 462.2,
+   "assetsBasis": null,
+   "trading": 2.2,
+   "margin": 27.4,
+   "_opsrc": "Futu Announces First Quarter 2021 Unaudited Financial Results.txt",
+   "netNewAum": 177.0,
+   "cac": 1006.0
+  },
+  {
+   "p": "21Q2",
+   "revenue": 15.7686,
+   "cost": 2.7883,
+   "gp": 12.9803,
+   "op": 6.5066,
+   "net": 5.3389,
+   "rd": 1.7341,
+   "sell": 3.7743,
+   "admin": 0.9654,
+   "epsBasic": 3.54,
+   "epsDiluted": 3.47,
+   "totalAssets": 1297.3536,
+   "totalEquity": 209.049,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 82.32,
+   "opMargin": 41.26,
+   "netMargin": 33.86,
+   "mix": {
+    "comm": 50.59,
+    "int": 38.706,
+    "oth": 10.704
+   },
+   "commissionRevenue": 7.9774,
+   "interestIncome": 6.1033,
+   "otherIncome": 1.6879,
+   "funded": 100.0795,
+   "netNew": 21.1143,
+   "assets": 503.2,
+   "assetsBasis": null,
+   "trading": 1.3,
+   "margin": 33.0,
+   "_opsrc": "Futu Announces Second Quarter 2021 Unaudited Financial Results.txt",
+   "netNewAum": 41.0,
+   "cac": 1788.0
+  },
+  {
+   "p": "21Q3",
+   "revenue": 17.3105,
+   "cost": 2.6722,
+   "gp": 14.6383,
+   "op": 7.0008,
+   "net": 6.1521,
+   "rd": 2.2391,
+   "sell": 4.0306,
+   "admin": 1.3678,
+   "epsBasic": 4.0,
+   "epsDiluted": 3.94,
+   "totalAssets": 1049.7905,
+   "totalEquity": 215.7578,
+   "operatingCf": 195.5651,
+   "freeCf": 195.2771,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 84.56,
+   "opMargin": 40.44,
+   "netMargin": 35.54,
+   "mix": {
+    "comm": 53.922,
+    "int": 36.49,
+    "oth": 9.588
+   },
+   "commissionRevenue": 9.3341,
+   "interestIncome": 6.3167,
+   "otherIncome": 1.6597,
+   "funded": 116.7204,
+   "netNew": 16.6409,
+   "assets": 423.9,
+   "assetsBasis": null,
+   "trading": 1.4,
+   "margin": 31.7,
+   "_opsrc": "Futu Announces Third Quarter 2021 Unaudited Financial Results.txt",
+   "netNewAum": -79.3,
+   "cac": 2422.0
+  },
+  {
+   "p": "21Q4",
+   "revenue": 16.0281,
+   "cost": 2.1685,
+   "gp": 13.8596,
+   "op": 5.6045,
+   "net": 4.9881,
+   "rd": 2.7063,
+   "sell": 3.3697,
+   "admin": 2.179,
+   "epsBasic": 3.26,
+   "epsDiluted": 3.22,
+   "totalAssets": 1015.3851,
+   "totalEquity": 209.8556,
+   "operatingCf": 8.0719,
+   "freeCf": 7.9415,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 86.47,
+   "opMargin": 34.97,
+   "netMargin": 31.12,
+   "mix": {
+    "comm": 53.465,
+    "int": 38.532,
+    "oth": 8.004
+   },
+   "commissionRevenue": 8.5694,
+   "interestIncome": 6.1759,
+   "otherIncome": 1.2828,
+   "funded": 124.4222,
+   "netNew": 7.7018,
+   "assets": 407.8,
+   "assetsBasis": null,
+   "trading": 1.2,
+   "margin": 30.3,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2021 Unaudited Financial Results.txt",
+   "netNewAum": -16.1,
+   "cac": 4375.0
+  },
+  {
+   "p": "22Q1",
+   "revenue": 16.41,
+   "cost": 2.2795,
+   "gp": 14.1305,
+   "op": 6.6471,
+   "net": 5.7184,
+   "rd": 2.8245,
+   "sell": 2.8815,
+   "admin": 1.7774,
+   "epsBasic": 3.88,
+   "epsDiluted": 3.85,
+   "totalAssets": 1051.91,
+   "totalEquity": 203.5253,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 86.11,
+   "opMargin": 40.51,
+   "netMargin": 34.85,
+   "mix": {
+    "comm": 58.956,
+    "int": 35.053,
+    "oth": 5.991
+   },
+   "commissionRevenue": 9.6747,
+   "interestIncome": 5.7522,
+   "otherIncome": 0.9832,
+   "funded": 132.6163,
+   "netNew": 8.1941,
+   "assets": 386.0,
+   "assetsBasis": null,
+   "trading": 1.3,
+   "margin": 25.5,
+   "_opsrc": "Futu Announces First Quarter 2022 Unaudited Financial Results.txt",
+   "netNewAum": -21.8,
+   "cac": 3517.0
+  },
+  {
+   "p": "22Q2",
+   "revenue": 17.4672,
+   "cost": 2.0789,
+   "gp": 15.3883,
+   "op": 8.1723,
+   "net": 6.4169,
+   "rd": 2.9173,
+   "sell": 2.1909,
+   "admin": 2.1079,
+   "epsBasic": 4.5,
+   "epsDiluted": 4.46,
+   "totalAssets": 1097.5828,
+   "totalEquity": 195.5282,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 88.1,
+   "opMargin": 46.79,
+   "netMargin": 36.74,
+   "mix": {
+    "comm": 59.184,
+    "int": 35.52,
+    "oth": 5.296
+   },
+   "commissionRevenue": 10.3378,
+   "interestIncome": 6.2044,
+   "otherIncome": 0.9251,
+   "funded": 138.7146,
+   "netNew": 6.0983,
+   "assets": 433.6,
+   "assetsBasis": null,
+   "trading": 1.3,
+   "margin": 28.9,
+   "_opsrc": "Futu Announces Second Quarter 2022 Unaudited Financial Results.txt",
+   "netNewAum": 47.6,
+   "cac": 3593.0
+  },
+  {
+   "p": "22Q3",
+   "revenue": 19.4558,
+   "cost": 2.1812,
+   "gp": 17.2747,
+   "op": 9.663,
+   "net": 7.5464,
+   "rd": 3.1344,
+   "sell": 2.3546,
+   "admin": 2.1227,
+   "epsBasic": 5.37,
+   "epsDiluted": 5.3,
+   "totalAssets": 980.2165,
+   "totalEquity": 201.8624,
+   "operatingCf": -119.4781,
+   "freeCf": -119.6063,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 88.79,
+   "opMargin": 49.67,
+   "netMargin": 38.79,
+   "mix": {
+    "comm": 49.23,
+    "int": 45.273,
+    "oth": 5.497
+   },
+   "commissionRevenue": 9.578,
+   "interestIncome": 8.8082,
+   "otherIncome": 1.0695,
+   "funded": 144.4955,
+   "netNew": 5.7809,
+   "assets": 369.6,
+   "assetsBasis": null,
+   "trading": 1.1,
+   "margin": 29.6,
+   "_opsrc": "Futu Announces Third Quarter 2022 Unaudited Financial Results (1).txt",
+   "netNewAum": -64.0,
+   "cac": 4073.0
+  },
+  {
+   "p": "22Q4",
+   "revenue": 22.8072,
+   "cost": 3.4217,
+   "gp": 19.3855,
+   "op": 11.2066,
+   "net": 9.5872,
+   "rd": 3.3446,
+   "sell": 1.5308,
+   "admin": 3.3034,
+   "epsBasic": 6.88,
+   "epsDiluted": 6.8,
+   "totalAssets": 945.0283,
+   "totalEquity": 208.6178,
+   "operatingCf": 13.0465,
+   "freeCf": 12.8961,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 85.0,
+   "opMargin": 49.14,
+   "netMargin": 42.04,
+   "mix": {
+    "comm": 45.976,
+    "int": 49.89,
+    "oth": 4.134
+   },
+   "commissionRevenue": 10.4859,
+   "interestIncome": 11.3784,
+   "otherIncome": 0.9428,
+   "funded": 148.698,
+   "netNew": 4.2025,
+   "assets": 417.5,
+   "assetsBasis": null,
+   "trading": 1.1,
+   "margin": 26.6,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2022 Unaudited Financial Results.txt",
+   "netNewAum": 47.9,
+   "cac": 3643.0
+  },
+  {
+   "p": "23Q1",
+   "revenue": 24.9985,
+   "cost": 2.9081,
+   "gp": 22.0904,
+   "op": 14.0497,
+   "net": 11.9184,
+   "rd": 3.549,
+   "sell": 1.4128,
+   "admin": 3.0789,
+   "epsBasic": 8.54,
+   "epsDiluted": 8.44,
+   "totalAssets": 1065.6861,
+   "totalEquity": 222.1071,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 88.37,
+   "opMargin": 56.2,
+   "netMargin": 47.68,
+   "mix": {
+    "comm": 43.175,
+    "int": 51.773,
+    "oth": 5.051
+   },
+   "commissionRevenue": 10.7931,
+   "interestIncome": 12.9426,
+   "otherIncome": 1.2628,
+   "funded": 152.8103,
+   "netNew": 4.1123,
+   "assets": 465.5,
+   "assetsBasis": null,
+   "trading": 1.2,
+   "margin": 34.5,
+   "_opsrc": "Futu Announces First Quarter 2023 Unaudited Financial Results.txt",
+   "netNewAum": 48.0,
+   "cac": 3436.0
+  },
+  {
+   "p": "23Q2",
+   "revenue": 24.8489,
+   "cost": 3.7453,
+   "gp": 21.1035,
+   "op": 12.5856,
+   "net": 11.1956,
+   "rd": 3.6335,
+   "sell": 1.7492,
+   "admin": 3.1352,
+   "epsBasic": 8.07,
+   "epsDiluted": 7.99,
+   "totalAssets": 1043.7838,
+   "totalEquity": 224.2047,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 84.93,
+   "opMargin": 50.65,
+   "netMargin": 45.05,
+   "mix": {
+    "comm": 38.336,
+    "int": 56.571,
+    "oth": 5.093
+   },
+   "commissionRevenue": 9.5261,
+   "interestIncome": 14.0572,
+   "otherIncome": 1.2656,
+   "funded": 158.6001,
+   "netNew": 5.7898,
+   "assets": 466.2,
+   "assetsBasis": null,
+   "trading": 1.0,
+   "margin": 34.0,
+   "_opsrc": "Futu Announces Second Quarter 2023 Unaudited Financial Results.txt",
+   "netNewAum": 0.7,
+   "cac": 3021.0
+  },
+  {
+   "p": "23Q3",
+   "revenue": 26.5041,
+   "cost": 4.374,
+   "gp": 22.1302,
+   "op": 13.2016,
+   "net": 10.9116,
+   "rd": 3.5951,
+   "sell": 2.1168,
+   "admin": 3.2166,
+   "epsBasic": 7.97,
+   "epsDiluted": 7.86,
+   "totalAssets": 966.3978,
+   "totalEquity": 235.3446,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 83.5,
+   "opMargin": 49.81,
+   "netMargin": 41.17,
+   "mix": {
+    "comm": 38.064,
+    "int": 56.765,
+    "oth": 5.171
+   },
+   "commissionRevenue": 10.0885,
+   "interestIncome": 15.045,
+   "otherIncome": 1.3706,
+   "funded": 165.0843,
+   "netNew": 6.4842,
+   "assets": 468.1,
+   "assetsBasis": null,
+   "trading": 1.1,
+   "margin": 32.4,
+   "_opsrc": "Futu Announces Third Quarter 2023 Unaudited Financial Results.txt",
+   "netNewAum": 1.9,
+   "cac": 3265.0
+  },
+  {
+   "p": "23Q4",
+   "revenue": 23.7326,
+   "cost": 4.3349,
+   "gp": 19.3977,
+   "op": 10.2378,
+   "net": 8.7639,
+   "rd": 3.6313,
+   "sell": 1.8246,
+   "admin": 3.704,
+   "epsBasic": 6.4,
+   "epsDiluted": 6.31,
+   "totalAssets": 971.3585,
+   "totalEquity": 245.7173,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 81.73,
+   "opMargin": 43.14,
+   "netMargin": 36.93,
+   "mix": {
+    "comm": 38.091,
+    "int": 56.123,
+    "oth": 5.786
+   },
+   "commissionRevenue": 9.04,
+   "interestIncome": 13.3194,
+   "otherIncome": 1.3732,
+   "funded": 171.0106,
+   "netNew": 5.9263,
+   "assets": 485.6,
+   "assetsBasis": null,
+   "trading": 0.9566,
+   "margin": 33.1,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2023 Unaudited Financial Results.txt",
+   "netNewAum": 17.5,
+   "cac": 3079.0
+  },
+  {
+   "p": "24Q1",
+   "revenue": 25.9246,
+   "cost": 4.7025,
+   "gp": 21.2221,
+   "op": 11.9273,
+   "net": 10.3513,
+   "rd": 3.3549,
+   "sell": 2.9266,
+   "admin": 3.0133,
+   "epsBasic": 7.53,
+   "epsDiluted": 7.46,
+   "totalAssets": 1073.3135,
+   "totalEquity": 256.6859,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 81.86,
+   "opMargin": 46.01,
+   "netMargin": 39.93,
+   "mix": {
+    "comm": 41.74,
+    "int": 52.235,
+    "oth": 6.025
+   },
+   "commissionRevenue": 10.8211,
+   "interestIncome": 13.5417,
+   "otherIncome": 1.5619,
+   "funded": 188.727,
+   "netNew": 17.7164,
+   "assets": 517.9,
+   "assetsBasis": null,
+   "trading": 1.3,
+   "margin": 37.6,
+   "_opsrc": "Futu Announces First Quarter 2024 Unaudited Financial Results.txt",
+   "netNewAum": 32.3,
+   "cac": 1652.0
+  },
+  {
+   "p": "24Q2",
+   "revenue": 31.2899,
+   "cost": 5.743,
+   "gp": 25.5469,
+   "op": 14.8031,
+   "net": 12.093,
+   "rd": 3.7394,
+   "sell": 3.3833,
+   "admin": 3.621,
+   "epsBasic": 8.79,
+   "epsDiluted": 8.66,
+   "totalAssets": 1208.8569,
+   "totalEquity": 268.9854,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 81.65,
+   "opMargin": 47.31,
+   "netMargin": 38.65,
+   "mix": {
+    "comm": 43.985,
+    "int": 50.868,
+    "oth": 5.146
+   },
+   "commissionRevenue": 13.763,
+   "interestIncome": 15.9165,
+   "otherIncome": 1.6103,
+   "funded": 204.2313,
+   "netNew": 15.5043,
+   "assets": 579.3,
+   "assetsBasis": null,
+   "trading": 1.62,
+   "margin": 43.8,
+   "_opsrc": "Futu Announces Second Quarter 2024 Unaudited Financial Results.txt",
+   "netNewAum": 61.4,
+   "cac": 2182.0
+  },
+  {
+   "p": "24Q3",
+   "revenue": 34.3613,
+   "cost": 6.2488,
+   "gp": 28.1125,
+   "op": 17.3131,
+   "net": 13.1917,
+   "rd": 3.8473,
+   "sell": 3.1432,
+   "admin": 3.809,
+   "epsBasic": 9.57,
+   "epsDiluted": 9.42,
+   "totalAssets": 1434.6202,
+   "totalEquity": 284.1822,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 81.81,
+   "opMargin": 50.39,
+   "netMargin": 38.39,
+   "mix": {
+    "comm": 44.495,
+    "int": 49.438,
+    "oth": 6.067
+   },
+   "commissionRevenue": 15.2891,
+   "interestIncome": 16.9876,
+   "otherIncome": 2.0846,
+   "funded": 219.6647,
+   "netNew": 15.4334,
+   "assets": 693.4,
+   "assetsBasis": null,
+   "trading": 1.9,
+   "margin": 40.6,
+   "_opsrc": "Futu Announces Third Quarter 2024 Unaudited Financial Results and Special Cash Dividend.txt",
+   "netNewAum": 114.1,
+   "cac": 2037.0
+  },
+  {
+   "p": "24Q4",
+   "revenue": 44.3255,
+   "cost": 7.7605,
+   "gp": 36.565,
+   "op": 22.1736,
+   "net": 18.6946,
+   "rd": 3.9946,
+   "sell": 4.64,
+   "admin": 5.7568,
+   "epsBasic": 13.54,
+   "epsDiluted": 13.35,
+   "totalAssets": 1587.5693,
+   "totalEquity": 280.0446,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 82.49,
+   "opMargin": 50.02,
+   "netMargin": 42.18,
+   "mix": {
+    "comm": 46.416,
+    "int": 45.623,
+    "oth": 7.96
+   },
+   "commissionRevenue": 20.5743,
+   "interestIncome": 20.2228,
+   "otherIncome": 3.5284,
+   "funded": 241.1324,
+   "netNew": 21.4677,
+   "assets": 743.3,
+   "assetsBasis": null,
+   "trading": 2.89,
+   "margin": 50.9,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2024 Unaudited Financial Results.txt",
+   "netNewAum": 49.9,
+   "cac": 2161.0
+  },
+  {
+   "p": "25Q1",
+   "revenue": 46.9464,
+   "cost": 7.4895,
+   "gp": 39.4568,
+   "op": 26.8526,
+   "net": 21.427,
+   "rd": 3.8598,
+   "sell": 4.592,
+   "admin": 4.1524,
+   "epsBasic": 15.44,
+   "epsDiluted": 15.28,
+   "totalAssets": 1806.3841,
+   "totalEquity": 302.9012,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 84.05,
+   "opMargin": 57.2,
+   "netMargin": 45.64,
+   "mix": {
+    "comm": 49.21,
+    "int": 44.103,
+    "oth": 6.687
+   },
+   "commissionRevenue": 23.1022,
+   "interestIncome": 20.7047,
+   "otherIncome": 3.1395,
+   "funded": 267.3119,
+   "netNew": 26.1795,
+   "assets": 829.8,
+   "assetsBasis": null,
+   "trading": 3.22,
+   "margin": 50.3,
+   "_opsrc": "Futu Announces First Quarter 2025 Unaudited Financial Results.txt",
+   "netNewAum": 86.5,
+   "cac": 1754.0
+  },
+  {
+   "p": "25Q2",
+   "revenue": 53.1089,
+   "cost": 6.7094,
+   "gp": 46.3995,
+   "op": 33.4398,
+   "net": 25.7256,
+   "rd": 4.4192,
+   "sell": 4.2913,
+   "admin": 4.2491,
+   "epsBasic": 18.48,
+   "epsDiluted": 18.24,
+   "totalAssets": 1983.9937,
+   "totalEquity": 332.7952,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 87.37,
+   "opMargin": 62.96,
+   "netMargin": 48.44,
+   "mix": {
+    "comm": 48.553,
+    "int": 43.084,
+    "oth": 8.363
+   },
+   "commissionRevenue": 25.786,
+   "interestIncome": 22.8816,
+   "otherIncome": 4.4413,
+   "funded": 287.7126,
+   "netNew": 20.4007,
+   "assets": 973.9,
+   "assetsBasis": null,
+   "trading": 3.59,
+   "margin": 51.4,
+   "_opsrc": "Futu Announces Second Quarter 2025 Unaudited Financial Results.txt",
+   "netNewAum": 144.1,
+   "cac": 2104.0
+  },
+  {
+   "p": "25Q3",
+   "revenue": 64.029,
+   "cost": 7.9368,
+   "gp": 56.0922,
+   "op": 39.0438,
+   "net": 32.172,
+   "rd": 5.7423,
+   "sell": 5.8556,
+   "admin": 5.4505,
+   "epsBasic": 23.2,
+   "epsDiluted": 22.8,
+   "totalAssets": 2433.7927,
+   "totalEquity": 367.9572,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 87.6,
+   "opMargin": 60.98,
+   "netMargin": 50.25,
+   "mix": {
+    "comm": 45.508,
+    "int": 47.557,
+    "oth": 6.935
+   },
+   "commissionRevenue": 29.1382,
+   "interestIncome": 30.4502,
+   "otherIncome": 4.4406,
+   "funded": 313.145,
+   "netNew": 25.4324,
+   "assets": 1240.0,
+   "assetsBasis": null,
+   "trading": 3.9,
+   "margin": 63.1,
+   "_opsrc": "Futu Announces Third Quarter 2025 Unaudited Financial Results.txt",
+   "netNewAum": 266.1,
+   "cac": 2302.0
+  },
+  {
+   "p": "25Q4",
+   "revenue": 64.3847,
+   "cost": 7.2878,
+   "gp": 57.0969,
+   "op": 41.4698,
+   "net": 33.6944,
+   "rd": 5.0662,
+   "sell": 5.0659,
+   "admin": 5.4949,
+   "epsBasic": 24.32,
+   "epsDiluted": 23.92,
+   "totalAssets": 2284.3688,
+   "totalEquity": 403.2112,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 88.68,
+   "opMargin": 64.41,
+   "netMargin": 52.33,
+   "mix": {
+    "comm": 43.024,
+    "int": 47.184,
+    "oth": 9.791
+   },
+   "commissionRevenue": 27.701,
+   "interestIncome": 30.3794,
+   "otherIncome": 6.3043,
+   "funded": 336.5414,
+   "netNew": 23.3964,
+   "assets": 1230.0,
+   "assetsBasis": null,
+   "trading": 3.98,
+   "margin": 67.7,
+   "_opsrc": "Futu Announces Fourth Quarter and Full Year 2025 Unaudited Financial Results.txt",
+   "netNewAum": -10.0,
+   "cac": 2165.0
+  },
+  {
+   "p": "26Q1",
+   "revenue": 58.5599,
+   "cost": 7.4928,
+   "gp": 51.0671,
+   "op": 35.3016,
+   "net": 8.3099,
+   "rd": 4.7888,
+   "sell": 5.5675,
+   "admin": 5.4092,
+   "epsBasic": 6.08,
+   "epsDiluted": 6.0,
+   "totalAssets": 2463.1667,
+   "totalEquity": 414.9007,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 87.2,
+   "opMargin": 60.28,
+   "netMargin": 14.19,
+   "mix": {
+    "comm": 45.106,
+    "int": 45.257,
+    "oth": 9.637
+   },
+   "commissionRevenue": 26.4143,
+   "interestIncome": 26.5023,
+   "otherIncome": 5.6432,
+   "funded": 359.0325,
+   "netNew": 22.4911,
+   "assets": 1220.0,
+   "assetsBasis": null,
+   "trading": 4.15,
+   "margin": 72.9,
+   "_opsrc": "Futu Announces First Quarter 2026 Unaudited Financial Results.txt",
+   "netNewAum": -10.0,
+   "cac": 2475.0
+  },
+  {
+   "p": "26Q2",
+   "revenue": 72.0021,
+   "cost": 9.8541,
+   "gp": 62.148,
+   "op": 44.6354,
+   "net": 36.4186,
+   "rd": 5.0102,
+   "sell": 6.5713,
+   "admin": 5.9311,
+   "epsBasic": 26.32,
+   "epsDiluted": 26.08,
+   "totalAssets": 2926.0761,
+   "totalEquity": 392.0447,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "pdf"
+   },
+   "grossMargin": 86.31,
+   "opMargin": 61.99,
+   "netMargin": 50.58,
+   "mix": {
+    "comm": 46.674,
+    "int": 43.384,
+    "oth": 9.941
+   },
+   "commissionRevenue": 33.6065,
+   "interestIncome": 31.2377,
+   "otherIncome": 7.1579,
+   "funded": 384.2667,
+   "netNew": 25.2342,
+   "assets": 1400.0,
+   "assetsBasis": null,
+   "trading": 6.42,
+   "margin": 95.1,
+   "_opsrc": "Futu Announces Second Quarter 2026 Unaudited Financial Results.txt",
+   "netNewAum": 180.0,
+   "cac": 2604.0
+  }
+ ],
+ "valuation": {
+  "pe": {
+   "current": 12.326,
+   "average": 16.888,
+   "minus1sd": 11.841,
+   "plus1sd": 21.935,
+   "percentile": 27.2,
+   "forward": 10.077,
+   "history": [
+    {
+     "d": null,
+     "v": 25.67,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.861,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.825,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.157,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.903,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.951,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.1,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.71,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.988,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.297,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.197,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.055,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.618,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.197,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.11,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.406,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.777,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.907,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.017,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.053,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.402,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.51,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.641,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.709,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.066,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.383,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.327,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.767,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.659,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.618,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.211,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.403,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.777,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.608,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.672,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.178,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.333,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.236,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.529,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.865,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.832,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.958,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.461,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.634,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.803,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.752,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.852,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.813,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.72,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.515,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.142,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.783,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.054,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.93,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.782,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.07,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.118,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.189,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.349,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.348,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.282,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.135,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.068,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.235,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.893,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.285,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.377,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.469,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.428,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.378,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.436,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.53,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.445,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.327,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.203,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.762,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.098,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.92,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.544,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.425,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.698,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.174,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.522,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.08,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.041,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.191,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.196,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.785,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.401,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.143,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.049,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.832,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.114,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.736,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.907,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.43,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.28,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.459,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.375,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.622,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.021,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.131,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.34,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.378,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.068,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.933,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.611,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.699,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.149,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.323,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.988,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.14,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.035,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.87,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.456,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.032,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.527,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.096,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.582,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.607,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.637,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.224,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.991,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.741,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.264,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.582,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.594,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.684,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.673,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.241,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.985,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.17,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.697,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.009,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.982,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.775,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.596,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.954,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.519,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.044,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.858,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.986,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.019,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.134,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.248,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.294,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.053,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.024,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.565,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.29,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.844,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.725,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.059,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.774,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.096,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.706,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.446,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.69,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.397,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.263,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.167,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.537,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.974,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.0,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.177,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.682,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.964,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.514,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.948,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.721,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.765,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.745,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.557,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.641,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.266,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.942,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.408,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.297,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.549,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.551,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.746,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.68,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.415,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.763,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.352,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.618,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.837,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.881,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.419,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.153,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.157,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.326,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.512,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.722,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.937,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.07,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.446,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.904,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.516,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.516,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.455,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.992,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.891,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.983,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.234,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.459,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.431,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.6,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.326,
+     "ind": null
+    }
+   ]
+  },
+  "pb": {
+   "current": 3.522,
+   "average": 4.326,
+   "minus1sd": 3.154,
+   "plus1sd": 5.498,
+   "percentile": 27.2,
+   "forward": null,
+   "history": [
+    {
+     "d": null,
+     "v": 6.093,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.138,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.148,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.159,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.174,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.957,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.109,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.102,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.931,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.767,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.743,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.709,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.843,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.506,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.485,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.792,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.88,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.674,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.7,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.709,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.791,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.457,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.58,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.682,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.611,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.864,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.712,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.299,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.203,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.166,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.14,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.368,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.509,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.554,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.406,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.603,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.856,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.163,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.487,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.227,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.534,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.894,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.161,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.084,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.124,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.112,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.898,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.442,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.009,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.93,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.57,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.799,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.097,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.001,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.039,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.041,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.073,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.04,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.001,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.077,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.09,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.109,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.152,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.151,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.134,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.094,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.81,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.855,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.764,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.868,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.893,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.906,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.893,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.908,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.933,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.879,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.303,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.379,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.358,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.261,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.351,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.304,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.47,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.172,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.245,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.105,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.07,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.931,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.814,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.803,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.843,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.001,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.899,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.831,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.748,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.557,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.456,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.501,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.641,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.705,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.601,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.382,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.426,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.617,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.278,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.556,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.423,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.446,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.3,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.346,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.293,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.263,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.563,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.874,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.823,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.037,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.989,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.919,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.778,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.657,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.808,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.693,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.628,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.558,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.704,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.797,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.822,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.818,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.206,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.185,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.237,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.384,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.471,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.522,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.464,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.406,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.356,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.176,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.331,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.334,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.202,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.15,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.185,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.227,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.258,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.551,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.925,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.788,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.712,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.866,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.833,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.647,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.567,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.372,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.378,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.355,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.431,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.985,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.799,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.744,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.72,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.567,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.555,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.463,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.43,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.436,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.479,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.548,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.602,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.578,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.578,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.667,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.612,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.622,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.618,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.572,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.592,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.501,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.666,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.619,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.551,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.588,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.57,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.57,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.618,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.602,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.537,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.622,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.765,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.83,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.64,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.782,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.717,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.718,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.759,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.804,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.856,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.908,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.788,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.908,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.9,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.79,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.807,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.921,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.897,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.919,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.496,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.274,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.552,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.601,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.522,
+     "ind": null
+    }
+   ]
+  },
+  "ps": {
+   "current": 5.286,
+   "average": 7.681,
+   "minus1sd": 5.416,
+   "plus1sd": 9.946,
+   "percentile": 25.6,
+   "forward": 5.311,
+   "history": [
+    {
+     "d": null,
+     "v": 11.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.369,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.78,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.368,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.385,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.407,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.007,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.949,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.644,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.597,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.768,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.155,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.119,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.688,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.854,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.475,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.523,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.542,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.691,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.076,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.302,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.493,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.362,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.546,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.777,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.601,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.527,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.476,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.893,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.153,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.24,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.969,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.333,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.015,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.362,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.96,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.478,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.049,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.76,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.872,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.15,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.292,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.875,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.035,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.219,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.73,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.624,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.998,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.398,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.91,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.744,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.827,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.885,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.904,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.012,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.01,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.912,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.413,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.333,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.517,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.556,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.598,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.55,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.577,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.628,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.594,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.545,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.416,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.382,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.215,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.377,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.294,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.587,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.066,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.196,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.95,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.886,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.644,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.439,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.418,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.492,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.496,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.775,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.598,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.481,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.441,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.999,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.91,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.267,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.086,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.7,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.659,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.962,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.114,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.667,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.521,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.777,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.556,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.639,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.55,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.488,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.98,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.478,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.734,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.033,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.908,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.658,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.439,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.686,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.691,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.699,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.507,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.394,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.274,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.688,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.694,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.738,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.728,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.501,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.412,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.372,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.465,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.729,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.915,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.927,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.022,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.727,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.412,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.693,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.459,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.427,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.443,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.502,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.559,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.074,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.959,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.946,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.718,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.86,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.468,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.328,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.983,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.955,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.315,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.178,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.296,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.799,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.762,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.707,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.665,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.402,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.381,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.224,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.167,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.178,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.252,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.371,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.463,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.578,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.392,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.422,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.423,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.482,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.492,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.414,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.449,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.293,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.352,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.495,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.304,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.44,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.409,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.41,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.548,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.464,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.353,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.745,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.857,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.531,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.55,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.774,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.663,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.666,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.735,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.814,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.901,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.992,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.048,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.788,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.98,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.818,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.817,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.792,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.82,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.015,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.973,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.01,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.784,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.246,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.331,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.404,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.286,
+     "ind": null
+    }
+   ]
+  }
+ },
+ "efficiency": [
+  {
+   "period": "2025/FY",
+   "employees": 3540,
+   "incomePerCapita": 6453925.9887,
+   "netProfitPerCapita": 3192629.096
+  },
+  {
+   "period": "2024/FY",
+   "employees": 3343,
+   "incomePerCapita": 4065248.2799,
+   "netProfitPerCapita": 1625203.7092
+  },
+  {
+   "period": "2023/FY",
+   "employees": 3213,
+   "incomePerCapita": 3114976.0348,
+   "netProfitPerCapita": 1331761.2822
+  },
+  {
+   "period": "2022/FY",
+   "employees": 2784,
+   "incomePerCapita": 2734923.4913,
+   "netProfitPerCapita": 1051326.5086
+  },
+  {
+   "period": "2021/FY",
+   "employees": 2318,
+   "incomePerCapita": 3069594.4779,
+   "netProfitPerCapita": 1212342.5366
+  },
+  {
+   "period": "2020/FY",
+   "employees": 1315,
+   "incomePerCapita": 2517735.3612,
+   "netProfitPerCapita": 1008002.2813
+  },
+  {
+   "period": "2019/FY",
+   "employees": 847,
+   "incomePerCapita": 1253311.6883,
+   "netProfitPerCapita": 195589.1381
+  },
+  {
+   "period": "2018/FY",
+   "employees": 585,
+   "incomePerCapita": 1386911.1111,
+   "netProfitPerCapita": 236772.6495
+  }
+ ]
+}

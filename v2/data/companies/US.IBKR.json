@@ -1,0 +1,7376 @@
+{
+ "meta": {
+  "ticker": "US.IBKR",
+  "display": "盈透证券",
+  "display_en": "Interactive Brokers",
+  "industry": "broker",
+  "listing": "NASDAQ:IBKR",
+  "hk_listing": null,
+  "currency": "USD",
+  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T09:35:59+08:00",
+  "sources": [
+   "futu_openapi",
+   "SEC EDGAR 8-K exhibit 99.1"
+  ],
+  "has_operational": true,
+  "operational_source": "SEC EDGAR 8-K exhibit 99.1"
+ },
+ "annual": [
+  {
+   "p": "2004",
+   "revenue": 6.1469,
+   "cost": 2.3162,
+   "gp": 3.8307,
+   "op": 3.5581,
+   "net": 2.7044,
+   "rd": null,
+   "sell": null,
+   "admin": 0.26,
+   "epsBasic": 0.622146,
+   "epsDiluted": 0.609449,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -1.7988,
+   "freeCf": -1.9392,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 62.32,
+   "opMargin": 57.88,
+   "netMargin": 44.0
+  },
+  {
+   "p": "2005",
+   "revenue": 10.4576,
+   "cost": 3.0515,
+   "gp": 7.4061,
+   "op": 7.2236,
+   "net": 5.3552,
+   "rd": null,
+   "sell": null,
+   "admin": 0.3425,
+   "epsBasic": 1.231947,
+   "epsDiluted": 1.206806,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -1.1052,
+   "freeCf": -1.2335,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 70.82,
+   "opMargin": 69.08,
+   "netMargin": 51.21
+  },
+  {
+   "p": "2006",
+   "revenue": 16.516,
+   "cost": 4.234,
+   "gp": 12.2821,
+   "op": 12.3973,
+   "net": 7.3417,
+   "rd": null,
+   "sell": null,
+   "admin": 0.4476,
+   "epsBasic": 4.567096,
+   "epsDiluted": 4.567096,
+   "totalAssets": 320.8052,
+   "totalEquity": 28.0192,
+   "operatingCf": -2.193,
+   "freeCf": -2.3165,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 74.36,
+   "opMargin": 75.06,
+   "netMargin": 44.45
+  },
+  {
+   "p": "2007",
+   "revenue": 19.3137,
+   "cost": 4.5453,
+   "gp": 14.7684,
+   "op": 14.839,
+   "net": 8.6874,
+   "rd": null,
+   "sell": null,
+   "admin": 0.5558,
+   "epsBasic": 0.3,
+   "epsDiluted": 0.29,
+   "totalAssets": 345.4209,
+   "totalEquity": 35.7382,
+   "operatingCf": -0.8967,
+   "freeCf": -1.1639,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 76.47,
+   "opMargin": 76.83,
+   "netMargin": 44.98,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.564
+  },
+  {
+   "p": "2008",
+   "revenue": 21.0069,
+   "cost": 4.8076,
+   "gp": 16.1993,
+   "op": 15.8789,
+   "net": 11.216,
+   "rd": null,
+   "sell": null,
+   "admin": 0.8196,
+   "epsBasic": 0.575,
+   "epsDiluted": 0.56,
+   "totalAssets": 283.5663,
+   "totalEquity": 44.0806,
+   "operatingCf": 20.9232,
+   "freeCf": 20.6563,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 77.11,
+   "opMargin": 75.59,
+   "netMargin": 53.39,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 18.5013
+  },
+  {
+   "p": "2009",
+   "revenue": 11.0851,
+   "cost": 4.5524,
+   "gp": 6.5327,
+   "op": 6.2121,
+   "net": 4.8415,
+   "rd": null,
+   "sell": null,
+   "admin": 0.6648,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.1975,
+   "totalAssets": 266.0555,
+   "totalEquity": 48.7713,
+   "operatingCf": 1.5065,
+   "freeCf": 1.3216,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 58.93,
+   "opMargin": 56.04,
+   "netMargin": 43.68,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.0034,
+   "funded": null,
+   "netNew": null,
+   "assets": 15.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119710000002/0001381197-10-000002.txt"
+  },
+  {
+   "p": "2010",
+   "revenue": 9.279,
+   "cost": 4.7617,
+   "gp": 4.5174,
+   "op": 4.0995,
+   "net": 2.7713,
+   "rd": null,
+   "sell": null,
+   "admin": 0.7119,
+   "epsBasic": -0.0575,
+   "epsDiluted": -0.0575,
+   "totalAssets": 285.0004,
+   "totalEquity": 42.9308,
+   "operatingCf": 16.9334,
+   "freeCf": 16.7524,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 48.68,
+   "opMargin": 44.18,
+   "netMargin": 29.87,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.2211,
+   "funded": null,
+   "netNew": null,
+   "assets": 22.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000003/0001381197-11-000003.txt",
+   "netNewAum": 6.9
+  },
+  {
+   "p": "2011",
+   "revenue": 14.0158,
+   "cost": 4.9766,
+   "gp": 9.0392,
+   "op": 8.524,
+   "net": 6.8718,
+   "rd": null,
+   "sell": null,
+   "admin": 0.825,
+   "epsBasic": 0.3475,
+   "epsDiluted": 0.3425,
+   "totalAssets": 304.0437,
+   "totalEquity": -4.5766,
+   "operatingCf": 9.9155,
+   "freeCf": 9.78,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 64.49,
+   "opMargin": 60.82,
+   "netMargin": 49.03,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.5831,
+   "funded": null,
+   "netNew": null,
+   "assets": 25.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000002/0001381197-12-000002.txt",
+   "netNewAum": 3.0
+  },
+  {
+   "p": "2012",
+   "revenue": 11.4891,
+   "cost": 4.9549,
+   "gp": 6.5341,
+   "op": 6.2218,
+   "net": 4.9699,
+   "rd": null,
+   "sell": null,
+   "admin": 0.6915,
+   "epsBasic": 0.2225,
+   "epsDiluted": 0.2225,
+   "totalAssets": 331.9956,
+   "totalEquity": 48.1315,
+   "operatingCf": 7.2546,
+   "freeCf": 7.0747,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 56.87,
+   "opMargin": 54.15,
+   "netMargin": 43.26,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.3052,
+   "funded": null,
+   "netNew": null,
+   "assets": 32.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000003/0001381197-13-000003.txt",
+   "netNewAum": 7.8
+  },
+  {
+   "p": "2013",
+   "revenue": 11.37,
+   "cost": 4.48,
+   "gp": 6.89,
+   "op": 6.63,
+   "net": 4.18,
+   "rd": null,
+   "sell": null,
+   "admin": 0.71,
+   "epsBasic": 0.185,
+   "epsDiluted": 0.1825,
+   "totalAssets": 378.707,
+   "totalEquity": 50.9213,
+   "operatingCf": 1.4,
+   "freeCf": 1.23,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 60.6,
+   "opMargin": 58.31,
+   "netMargin": 36.76,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.762,
+   "funded": null,
+   "netNew": null,
+   "assets": 45.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000002/0001381197-14-000002.txt",
+   "netNewAum": 12.8
+  },
+  {
+   "p": "2014",
+   "revenue": 12.26,
+   "cost": 4.17,
+   "gp": 8.09,
+   "op": 7.71,
+   "net": 4.59,
+   "rd": null,
+   "sell": null,
+   "admin": 0.78,
+   "epsBasic": 0.1975,
+   "epsDiluted": 0.1925,
+   "totalAssets": 433.85,
+   "totalEquity": 51.85,
+   "operatingCf": 4.17,
+   "freeCf": 3.98,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 65.99,
+   "opMargin": 62.89,
+   "netMargin": 37.44,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.433,
+   "funded": 28.1,
+   "netNew": null,
+   "assets": 56.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000002/0001381197-15-000002.txt",
+   "netNewAum": 11.0
+  },
+  {
+   "p": "2015",
+   "revenue": 13.78,
+   "cost": 4.58,
+   "gp": 9.2,
+   "op": 8.95,
+   "net": 4.15,
+   "rd": null,
+   "sell": null,
+   "admin": 0.83,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.195,
+   "totalAssets": 487.34,
+   "totalEquity": 53.44,
+   "operatingCf": 7.25,
+   "freeCf": 6.95,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.76,
+   "opMargin": 64.95,
+   "netMargin": 30.12,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.89,
+   "funded": 33.1,
+   "netNew": 5.0,
+   "assets": 67.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000049/0001381197-16-000049.txt",
+   "netNewAum": 10.7
+  },
+  {
+   "p": "2016",
+   "revenue": 13.81,
+   "cost": 4.86,
+   "gp": 8.95,
+   "op": 8.51,
+   "net": 6.99,
+   "rd": null,
+   "sell": null,
+   "admin": 0.92,
+   "epsBasic": 0.32,
+   "epsDiluted": 0.3125,
+   "totalAssets": 546.73,
+   "totalEquity": 58.2,
+   "operatingCf": 6.35,
+   "freeCf": 6.08,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 64.81,
+   "opMargin": 61.62,
+   "netMargin": 50.62,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.52
+  },
+  {
+   "p": "2017",
+   "revenue": 15.95,
+   "cost": 4.9,
+   "gp": 11.05,
+   "op": 11.65,
+   "net": 7.93,
+   "rd": null,
+   "sell": null,
+   "admin": 1.14,
+   "epsBasic": 0.2725,
+   "epsDiluted": 0.2675,
+   "totalAssets": 611.62,
+   "totalEquity": 64.33,
+   "operatingCf": 10.65,
+   "freeCf": 10.37,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 69.28,
+   "opMargin": 73.04,
+   "netMargin": 49.72,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.61,
+   "funded": 48.3,
+   "netNew": null,
+   "assets": 124.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000003/0001381197-18-000003.txt"
+  },
+  {
+   "p": "2018",
+   "revenue": 23.17,
+   "cost": 5.33,
+   "gp": 17.84,
+   "op": 16.82,
+   "net": 11.25,
+   "rd": null,
+   "sell": null,
+   "admin": 1.21,
+   "epsBasic": 0.575,
+   "epsDiluted": 0.57,
+   "totalAssets": 605.47,
+   "totalEquity": 71.56,
+   "operatingCf": 23.56,
+   "freeCf": 23.2,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.0,
+   "opMargin": 72.59,
+   "netMargin": 48.55,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 16.34,
+   "funded": 59.8,
+   "netNew": 11.5,
+   "assets": 128.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000008/0001381197-19-000008.txt",
+   "netNewAum": 3.6
+  },
+  {
+   "p": "2019",
+   "revenue": 25.73,
+   "cost": 5.39,
+   "gp": 20.34,
+   "op": 19.04,
+   "net": 10.89,
+   "rd": null,
+   "sell": null,
+   "admin": 1.37,
+   "epsBasic": 0.5275,
+   "epsDiluted": 0.525,
+   "totalAssets": 716.76,
+   "totalEquity": 79.4,
+   "operatingCf": 26.66,
+   "freeCf": 25.92,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 79.05,
+   "opMargin": 74.0,
+   "netMargin": 42.32,
+   "funded": 69.0,
+   "netNew": 9.2,
+   "assets": 174.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000003/0001381197-20-000003.txt",
+   "netNewAum": 45.7
+  },
+  {
+   "p": "2020",
+   "revenue": 24.2,
+   "cost": 6.18,
+   "gp": 18.02,
+   "op": 14.71,
+   "net": 11.79,
+   "rd": null,
+   "sell": null,
+   "admin": 2.62,
+   "epsBasic": 0.61,
+   "epsDiluted": 0.605,
+   "totalAssets": 956.79,
+   "totalEquity": 90.03,
+   "operatingCf": 80.68,
+   "freeCf": 80.18,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 74.46,
+   "opMargin": 60.79,
+   "netMargin": 48.72,
+   "funded": 107.0,
+   "netNew": 38.0,
+   "assets": 288.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000004/0001381197-21-000004.txt",
+   "netNewAum": 114.5
+  },
+  {
+   "p": "2021",
+   "revenue": 29.4,
+   "cost": 6.35,
+   "gp": 23.05,
+   "op": 20.16,
+   "net": 16.36,
+   "rd": null,
+   "sell": null,
+   "admin": 2.09,
+   "epsBasic": 0.8175,
+   "epsDiluted": 0.81,
+   "totalAssets": 1091.13,
+   "totalEquity": 102.22,
+   "operatingCf": 58.96,
+   "freeCf": 58.19,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 78.4,
+   "opMargin": 68.57,
+   "netMargin": 55.65,
+   "mix": {
+    "comm": 45.918,
+    "int": 46.667,
+    "oth": 7.415
+   },
+   "commissionRevenue": 13.5,
+   "interestIncome": 13.72,
+   "otherIncome": 2.18,
+   "funded": 168.0,
+   "netNew": 61.0,
+   "assets": 373.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000006/0001381197-22-000006.txt",
+   "netNewAum": 85.2
+  },
+  {
+   "p": "2022",
+   "revenue": 41.92,
+   "cost": 7.78,
+   "gp": 34.14,
+   "op": 31.26,
+   "net": 18.42,
+   "rd": null,
+   "sell": null,
+   "admin": 1.98,
+   "epsBasic": 0.945,
+   "epsDiluted": 0.9375,
+   "totalAssets": 1151.43,
+   "totalEquity": 116.15,
+   "operatingCf": 39.68,
+   "freeCf": 38.99,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.44,
+   "opMargin": 74.57,
+   "netMargin": 43.94,
+   "mix": {
+    "comm": 31.536,
+    "int": 64.074,
+    "oth": 4.389
+   },
+   "commissionRevenue": 13.22,
+   "interestIncome": 26.86,
+   "otherIncome": 1.84,
+   "funded": 209.0,
+   "netNew": 41.0,
+   "assets": 306.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000008/0001381197-23-000008.txt",
+   "netNewAum": -67.1
+  },
+  {
+   "p": "2023",
+   "revenue": 77.87,
+   "cost": 9.13,
+   "gp": 68.74,
+   "op": 65.23,
+   "net": 28.12,
+   "rd": null,
+   "sell": null,
+   "admin": 2.52,
+   "epsBasic": 1.43,
+   "epsDiluted": 1.42,
+   "totalAssets": 1282.51,
+   "totalEquity": 140.67,
+   "operatingCf": 45.44,
+   "freeCf": 44.95,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.28,
+   "opMargin": 83.77,
+   "netMargin": 36.11,
+   "mix": {
+    "comm": 17.465,
+    "int": 80.005,
+    "oth": 2.53
+   },
+   "commissionRevenue": 13.6,
+   "interestIncome": 62.3,
+   "otherIncome": 1.97,
+   "funded": 256.0,
+   "netNew": 47.0,
+   "assets": 426.0,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000050/0001381197-24-000050.txt",
+   "netNewAum": 119.3
+  },
+  {
+   "p": "2024",
+   "revenue": 93.16,
+   "cost": 10.21,
+   "gp": 82.95,
+   "op": 78.41,
+   "net": 34.07,
+   "rd": null,
+   "sell": null,
+   "admin": 3.53,
+   "epsBasic": 1.75,
+   "epsDiluted": 1.73,
+   "totalAssets": 1501.42,
+   "totalEquity": 165.97,
+   "operatingCf": 87.24,
+   "freeCf": 86.75,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.04,
+   "opMargin": 84.17,
+   "netMargin": 36.57,
+   "mix": {
+    "comm": 18.216,
+    "int": 78.778,
+    "oth": 3.005
+   },
+   "commissionRevenue": 16.97,
+   "interestIncome": 73.39,
+   "otherIncome": 2.8,
+   "funded": 334.0,
+   "netNew": 78.0,
+   "assets": 568.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000027/0001381197-25-000027.txt",
+   "netNewAum": 142.2
+  },
+  {
+   "p": "2025",
+   "revenue": 102.22,
+   "cost": 10.46,
+   "gp": 91.76,
+   "op": 87.89,
+   "net": 43.57,
+   "rd": null,
+   "sell": null,
+   "admin": 2.9,
+   "epsBasic": 2.23,
+   "epsDiluted": 2.22,
+   "totalAssets": 2032.4,
+   "totalEquity": 204.72,
+   "operatingCf": 158.11,
+   "freeCf": 157.44,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.77,
+   "opMargin": 85.98,
+   "netMargin": 42.62,
+   "mix": {
+    "comm": 21.023,
+    "int": 76.13,
+    "oth": 2.847
+   },
+   "commissionRevenue": 21.49,
+   "interestIncome": 77.82,
+   "otherIncome": 2.91,
+   "funded": 440.0,
+   "netNew": 106.0,
+   "assets": 779.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000119312526016540/0001193125-26-016540.txt",
+   "netNewAum": 211.7
+  }
+ ],
+ "quarterly": [
+  {
+   "p": "06Q1",
+   "revenue": 3.9681,
+   "cost": 1.0,
+   "gp": 2.9681,
+   "op": 2.836,
+   "net": 2.0617,
+   "rd": null,
+   "sell": null,
+   "admin": 0.0764,
+   "epsBasic": 0.474299,
+   "epsDiluted": 0.46462,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": 2.1185,
+   "freeCf": 2.0942,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 74.8,
+   "opMargin": 71.47,
+   "netMargin": 51.96
+  },
+  {
+   "p": "06Q2",
+   "revenue": 3.8248,
+   "cost": 1.0993,
+   "gp": 2.7255,
+   "op": 2.5612,
+   "net": 1.5785,
+   "rd": null,
+   "sell": null,
+   "admin": 0.103,
+   "epsBasic": 0.363138,
+   "epsDiluted": 0.355727,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -2.6675,
+   "freeCf": -2.6954,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 71.26,
+   "opMargin": 66.96,
+   "netMargin": 41.27
+  },
+  {
+   "p": "06Q3",
+   "revenue": 4.5564,
+   "cost": 1.05,
+   "gp": 3.5064,
+   "op": 3.3594,
+   "net": 2.1426,
+   "rd": null,
+   "sell": null,
+   "admin": 0.0962,
+   "epsBasic": 1.332843,
+   "epsDiluted": 1.332843,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": 1.0826,
+   "freeCf": 1.0521,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 76.96,
+   "opMargin": 73.73,
+   "netMargin": 47.02
+  },
+  {
+   "p": "06Q4",
+   "revenue": 4.1667,
+   "cost": 1.0847,
+   "gp": 3.082,
+   "op": 3.6407,
+   "net": 1.5588,
+   "rd": null,
+   "sell": null,
+   "admin": 0.172,
+   "epsBasic": 0.969706,
+   "epsDiluted": 0.969706,
+   "totalAssets": 320.8052,
+   "totalEquity": 28.0192,
+   "operatingCf": -2.7266,
+   "freeCf": -2.7674,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 73.97,
+   "opMargin": 87.38,
+   "netMargin": 37.41
+  },
+  {
+   "p": "07Q1",
+   "revenue": 4.3966,
+   "cost": 1.2291,
+   "gp": 3.1674,
+   "op": 2.9919,
+   "net": 1.842,
+   "rd": null,
+   "sell": null,
+   "admin": 0.116,
+   "epsBasic": 1.145841,
+   "epsDiluted": 1.145841,
+   "totalAssets": 322.4869,
+   "totalEquity": 29.6635,
+   "operatingCf": 2.1664,
+   "freeCf": 2.126,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 72.04,
+   "opMargin": 68.05,
+   "netMargin": 41.9
+  },
+  {
+   "p": "07Q2",
+   "revenue": 4.1567,
+   "cost": 1.1025,
+   "gp": 3.0542,
+   "op": 2.8559,
+   "net": 1.5915,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1336,
+   "epsBasic": 0.0425,
+   "epsDiluted": 0.0425,
+   "totalAssets": 335.4482,
+   "totalEquity": 30.3253,
+   "operatingCf": 1.8787,
+   "freeCf": 1.8395,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 73.48,
+   "opMargin": 68.71,
+   "netMargin": 38.29,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.9023
+  },
+  {
+   "p": "07Q3",
+   "revenue": 5.6626,
+   "cost": 1.1616,
+   "gp": 4.501,
+   "op": 4.2897,
+   "net": 2.8064,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1442,
+   "epsBasic": 0.1375,
+   "epsDiluted": 0.1325,
+   "totalAssets": 362.5092,
+   "totalEquity": 32.9854,
+   "operatingCf": -1.9899,
+   "freeCf": -2.0377,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 79.49,
+   "opMargin": 75.75,
+   "netMargin": 49.56,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 4.411
+  },
+  {
+   "p": "07Q4",
+   "revenue": 5.0977,
+   "cost": 1.0519,
+   "gp": 4.0458,
+   "op": 4.7014,
+   "net": 2.4476,
+   "rd": null,
+   "sell": null,
+   "admin": 0.162,
+   "epsBasic": 0.11777,
+   "epsDiluted": 0.11777,
+   "totalAssets": 345.4209,
+   "totalEquity": 35.7382,
+   "operatingCf": -2.952,
+   "freeCf": -3.0916,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 79.37,
+   "opMargin": 92.23,
+   "netMargin": 48.01,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.9728
+  },
+  {
+   "p": "08Q1",
+   "revenue": 6.1081,
+   "cost": 1.2853,
+   "gp": 4.8227,
+   "op": 4.5631,
+   "net": 3.4061,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1744,
+   "epsBasic": 0.17,
+   "epsDiluted": 0.165,
+   "totalAssets": 331.9062,
+   "totalEquity": 40.1573,
+   "operatingCf": 7.2808,
+   "freeCf": 7.2381,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 78.96,
+   "opMargin": 74.71,
+   "netMargin": 55.76,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 5.3148
+  },
+  {
+   "p": "08Q2",
+   "revenue": 4.8018,
+   "cost": 1.1247,
+   "gp": 3.6771,
+   "op": 3.4417,
+   "net": 2.3081,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1492,
+   "epsBasic": 0.1125,
+   "epsDiluted": 0.11,
+   "totalAssets": 297.9385,
+   "totalEquity": 40.2863,
+   "operatingCf": 6.2272,
+   "freeCf": 6.1885,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 76.58,
+   "opMargin": 71.68,
+   "netMargin": 48.07,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.9611
+  },
+  {
+   "p": "08Q3",
+   "revenue": 5.6068,
+   "cost": 1.2246,
+   "gp": 4.3822,
+   "op": 4.1108,
+   "net": 3.1507,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1664,
+   "epsBasic": 0.1675,
+   "epsDiluted": 0.1625,
+   "totalAssets": 293.5168,
+   "totalEquity": 41.3962,
+   "operatingCf": -5.5061,
+   "freeCf": -5.5371,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 78.16,
+   "opMargin": 73.32,
+   "netMargin": 56.19
+  },
+  {
+   "p": "08Q4",
+   "revenue": 4.4902,
+   "cost": 1.1729,
+   "gp": 3.3172,
+   "op": 3.7633,
+   "net": 2.3511,
+   "rd": null,
+   "sell": null,
+   "admin": 0.3296,
+   "epsBasic": 0.125,
+   "epsDiluted": 0.1225,
+   "totalAssets": 283.5663,
+   "totalEquity": 44.0806,
+   "operatingCf": 12.9214,
+   "freeCf": 12.7668,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 73.88,
+   "opMargin": 83.81,
+   "netMargin": 52.36
+  },
+  {
+   "p": "09Q1",
+   "revenue": 2.9104,
+   "cost": 1.0396,
+   "gp": 1.8707,
+   "op": 1.6164,
+   "net": 1.5512,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1587,
+   "epsBasic": 0.0775,
+   "epsDiluted": 0.075,
+   "totalAssets": 251.3583,
+   "totalEquity": 44.3481,
+   "operatingCf": 0.5668,
+   "freeCf": 0.5169,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 64.28,
+   "opMargin": 55.54,
+   "netMargin": 53.3,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.9634
+  },
+  {
+   "p": "09Q2",
+   "revenue": 3.4737,
+   "cost": 1.1324,
+   "gp": 2.3412,
+   "op": 2.0737,
+   "net": 1.6692,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1681,
+   "epsBasic": 0.0775,
+   "epsDiluted": 0.0775,
+   "totalAssets": 264.4366,
+   "totalEquity": 46.3828,
+   "operatingCf": 3.2276,
+   "freeCf": 3.1501,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 67.4,
+   "opMargin": 59.7,
+   "netMargin": 48.05,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.321
+  },
+  {
+   "p": "09Q3",
+   "revenue": 2.7362,
+   "cost": 1.1244,
+   "gp": 1.6118,
+   "op": 1.3539,
+   "net": 1.201,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1578,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.05,
+   "totalAssets": 288.4547,
+   "totalEquity": 48.2253,
+   "operatingCf": -0.9929,
+   "freeCf": -1.0392,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 58.91,
+   "opMargin": 49.48,
+   "netMargin": 43.89,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.7149
+  },
+  {
+   "p": "09Q4",
+   "revenue": 1.9649,
+   "cost": 1.2559,
+   "gp": 0.709,
+   "op": 1.168,
+   "net": 0.4201,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1802,
+   "epsBasic": 0.015,
+   "epsDiluted": 0.015,
+   "totalAssets": 266.0555,
+   "totalEquity": 48.7713,
+   "operatingCf": -1.295,
+   "freeCf": -1.3062,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 36.08,
+   "opMargin": 59.44,
+   "netMargin": 21.38,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.0041,
+   "funded": null,
+   "netNew": null,
+   "assets": 15.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119710000002/0001381197-10-000002.txt"
+  },
+  {
+   "p": "10Q1",
+   "revenue": 2.0896,
+   "cost": 1.2015,
+   "gp": 0.8881,
+   "op": 0.633,
+   "net": 0.5969,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1631,
+   "epsBasic": 0.0225,
+   "epsDiluted": 0.0225,
+   "totalAssets": 293.6221,
+   "totalEquity": 48.8256,
+   "operatingCf": -0.2424,
+   "freeCf": -0.2838,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 42.5,
+   "opMargin": 30.29,
+   "netMargin": 28.57,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.1057
+  },
+  {
+   "p": "10Q2",
+   "revenue": 2.2613,
+   "cost": 1.2506,
+   "gp": 1.0107,
+   "op": 0.7207,
+   "net": 0.6477,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1985,
+   "epsBasic": 0.0225,
+   "epsDiluted": 0.0225,
+   "totalAssets": 274.8168,
+   "totalEquity": 48.435,
+   "operatingCf": 5.9102,
+   "freeCf": 5.8427,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 44.7,
+   "opMargin": 31.87,
+   "netMargin": 28.64,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.2614
+  },
+  {
+   "p": "10Q3",
+   "revenue": 3.0117,
+   "cost": 1.1152,
+   "gp": 1.8965,
+   "op": 1.6395,
+   "net": 1.4872,
+   "rd": null,
+   "sell": null,
+   "admin": 0.165,
+   "epsBasic": 0.065,
+   "epsDiluted": 0.065,
+   "totalAssets": 296.6043,
+   "totalEquity": 51.149,
+   "operatingCf": 2.0655,
+   "freeCf": 2.0292,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 62.97,
+   "opMargin": 54.44,
+   "netMargin": 49.38,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.9914
+  },
+  {
+   "p": "10Q4",
+   "revenue": 1.9165,
+   "cost": 1.1944,
+   "gp": 0.7221,
+   "op": 1.1063,
+   "net": 0.0396,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1853,
+   "epsBasic": -0.1675,
+   "epsDiluted": -0.1675,
+   "totalAssets": 285.0004,
+   "totalEquity": 42.9308,
+   "operatingCf": 9.2001,
+   "freeCf": 9.1642,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 37.68,
+   "opMargin": 57.73,
+   "netMargin": 2.07,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 1.8626,
+   "funded": null,
+   "netNew": null,
+   "assets": 22.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000003/0001381197-11-000003.txt"
+  },
+  {
+   "p": "11Q1",
+   "revenue": 3.682,
+   "cost": 1.186,
+   "gp": 2.496,
+   "op": 2.2228,
+   "net": 2.0324,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1807,
+   "epsBasic": 0.0975,
+   "epsDiluted": 0.0975,
+   "totalAssets": 300.546,
+   "totalEquity": 44.408,
+   "operatingCf": -0.3674,
+   "freeCf": -0.399,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 67.79,
+   "opMargin": 60.37,
+   "netMargin": 55.2,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.6789,
+   "funded": null,
+   "netNew": null,
+   "assets": 24.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000110465911021525/0001104659-11-021525.txt",
+   "netNewAum": 2.7
+  },
+  {
+   "p": "11Q2",
+   "revenue": 3.064,
+   "cost": 1.1872,
+   "gp": 1.8768,
+   "op": 1.586,
+   "net": 1.3665,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2001,
+   "epsBasic": 0.055,
+   "epsDiluted": 0.055,
+   "totalAssets": 306.4026,
+   "totalEquity": 45.8554,
+   "operatingCf": 4.5294,
+   "freeCf": 4.4912,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 61.25,
+   "opMargin": 51.76,
+   "netMargin": 44.6,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.9694,
+   "funded": null,
+   "netNew": null,
+   "assets": 25.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000026/0001381197-11-000026.txt",
+   "netNewAum": 0.9
+  },
+  {
+   "p": "11Q3",
+   "revenue": 3.9814,
+   "cost": 1.3824,
+   "gp": 2.599,
+   "op": 2.3037,
+   "net": 2.0249,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2055,
+   "epsBasic": 0.12,
+   "epsDiluted": 0.12,
+   "totalAssets": 331.5112,
+   "totalEquity": 46.3327,
+   "operatingCf": 2.5818,
+   "freeCf": 2.555,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 65.28,
+   "opMargin": 57.86,
+   "netMargin": 50.86,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.8553,
+   "funded": null,
+   "netNew": null,
+   "assets": 23.3,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000050/0001381197-11-000050.txt",
+   "netNewAum": -2.4
+  },
+  {
+   "p": "11Q4",
+   "revenue": 3.2884,
+   "cost": 1.221,
+   "gp": 2.0675,
+   "op": 2.4114,
+   "net": 1.448,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2387,
+   "epsBasic": 0.075,
+   "epsDiluted": 0.075,
+   "totalAssets": 304.0437,
+   "totalEquity": -4.5766,
+   "operatingCf": 3.1716,
+   "freeCf": 3.1329,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 62.87,
+   "opMargin": 73.33,
+   "netMargin": 44.03,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.0796,
+   "funded": null,
+   "netNew": null,
+   "assets": 25.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000002/0001381197-12-000002.txt",
+   "netNewAum": 1.8
+  },
+  {
+   "p": "12Q1",
+   "revenue": 3.0474,
+   "cost": 1.2735,
+   "gp": 1.7739,
+   "op": 1.505,
+   "net": 1.4094,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1696,
+   "epsBasic": 0.0675,
+   "epsDiluted": 0.0675,
+   "totalAssets": 326.964,
+   "totalEquity": 49.6519,
+   "operatingCf": -0.5393,
+   "freeCf": -0.5911,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 58.21,
+   "opMargin": 49.39,
+   "netMargin": 46.25,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.0392,
+   "funded": null,
+   "netNew": null,
+   "assets": 28.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000027/0001381197-12-000027.txt",
+   "netNewAum": 3.8
+  },
+  {
+   "p": "12Q2",
+   "revenue": 2.617,
+   "cost": 1.2597,
+   "gp": 1.3573,
+   "op": 1.0932,
+   "net": 0.9753,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1645,
+   "epsBasic": 0.0425,
+   "epsDiluted": 0.0425,
+   "totalAssets": 323.8371,
+   "totalEquity": 49.9667,
+   "operatingCf": 5.7349,
+   "freeCf": 5.6894,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 51.86,
+   "opMargin": 41.77,
+   "netMargin": 37.27,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.6089,
+   "funded": null,
+   "netNew": null,
+   "assets": 28.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000045/0001381197-12-000045.txt",
+   "netNewAum": -0.3
+  },
+  {
+   "p": "12Q3",
+   "revenue": 3.1569,
+   "cost": 1.1932,
+   "gp": 1.9637,
+   "op": 1.6971,
+   "net": 1.5787,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1761,
+   "epsBasic": 0.065,
+   "epsDiluted": 0.065,
+   "totalAssets": 338.617,
+   "totalEquity": 51.5484,
+   "operatingCf": -3.0784,
+   "freeCf": -3.1208,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 62.2,
+   "opMargin": 53.76,
+   "netMargin": 50.01,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.186,
+   "funded": null,
+   "netNew": null,
+   "assets": 31.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000069/0001381197-12-000069.txt",
+   "netNewAum": 2.9
+  },
+  {
+   "p": "12Q4",
+   "revenue": 2.6677,
+   "cost": 1.2285,
+   "gp": 1.4392,
+   "op": 1.9265,
+   "net": 1.0064,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1812,
+   "epsBasic": 0.0475,
+   "epsDiluted": 0.0475,
+   "totalAssets": 331.9956,
+   "totalEquity": 48.1315,
+   "operatingCf": 5.1375,
+   "freeCf": 5.0972,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 53.95,
+   "opMargin": 72.22,
+   "netMargin": 37.73,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.4711,
+   "funded": null,
+   "netNew": null,
+   "assets": 32.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000003/0001381197-13-000003.txt",
+   "netNewAum": 1.4
+  },
+  {
+   "p": "13Q1",
+   "revenue": 2.0903,
+   "cost": 1.0586,
+   "gp": 1.0318,
+   "op": 0.7518,
+   "net": 0.7529,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1792,
+   "epsBasic": 0.035,
+   "epsDiluted": 0.035,
+   "totalAssets": 351.441,
+   "totalEquity": 48.2593,
+   "operatingCf": -2.0891,
+   "freeCf": -2.1261,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 49.36,
+   "opMargin": 35.97,
+   "netMargin": 36.02,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.161,
+   "funded": 21.7,
+   "netNew": null,
+   "assets": 35.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000019/0001381197-13-000019.txt",
+   "netNewAum": 2.7
+  },
+  {
+   "p": "13Q2",
+   "revenue": 2.7327,
+   "cost": 1.2274,
+   "gp": 1.5052,
+   "op": 1.2324,
+   "net": 1.2004,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1804,
+   "epsBasic": 0.0525,
+   "epsDiluted": 0.0525,
+   "totalAssets": 350.5655,
+   "totalEquity": 48.9513,
+   "operatingCf": 0.366,
+   "freeCf": 0.3235,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 55.08,
+   "opMargin": 45.1,
+   "netMargin": 43.93,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.839,
+   "funded": 22.4,
+   "netNew": 0.7,
+   "assets": 37.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000032/0001381197-13-000032.txt",
+   "netNewAum": 1.8
+  },
+  {
+   "p": "13Q3",
+   "revenue": 3.1762,
+   "cost": 1.0026,
+   "gp": 2.1736,
+   "op": 1.8775,
+   "net": 1.8597,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2023,
+   "epsBasic": 0.0825,
+   "epsDiluted": 0.08,
+   "totalAssets": 362.7704,
+   "totalEquity": 50.7288,
+   "operatingCf": 0.448,
+   "freeCf": 0.4074,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 68.43,
+   "opMargin": 59.11,
+   "netMargin": 58.55,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.263,
+   "funded": 23.1,
+   "netNew": 0.7,
+   "assets": 41.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000042/0001381197-13-000042.txt",
+   "netNewAum": 4.0
+  },
+  {
+   "p": "13Q4",
+   "revenue": 3.3708,
+   "cost": 1.1914,
+   "gp": 2.1794,
+   "op": 2.7683,
+   "net": 0.3671,
+   "rd": null,
+   "sell": null,
+   "admin": 0.1482,
+   "epsBasic": 0.0175,
+   "epsDiluted": 0.0175,
+   "totalAssets": 378.707,
+   "totalEquity": 50.9213,
+   "operatingCf": 2.6751,
+   "freeCf": 2.6252,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 64.66,
+   "opMargin": 82.13,
+   "netMargin": 10.89,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.499,
+   "funded": null,
+   "netNew": null,
+   "assets": 45.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000002/0001381197-14-000002.txt",
+   "netNewAum": 4.3
+  },
+  {
+   "p": "14Q1",
+   "revenue": 3.29,
+   "cost": 1.08,
+   "gp": 2.21,
+   "op": 2.11,
+   "net": 2.01,
+   "rd": null,
+   "sell": null,
+   "admin": 0.18,
+   "epsBasic": 0.0875,
+   "epsDiluted": 0.085,
+   "totalAssets": 389.8038,
+   "totalEquity": 52.4421,
+   "operatingCf": -2.59,
+   "freeCf": -2.64,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 67.17,
+   "opMargin": 64.13,
+   "netMargin": 61.09,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.549,
+   "funded": 25.2,
+   "netNew": null,
+   "assets": 49.0,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000030/0001381197-14-000030.txt",
+   "netNewAum": 3.3
+  },
+  {
+   "p": "14Q2",
+   "revenue": 2.84,
+   "cost": 1.05,
+   "gp": 1.79,
+   "op": 1.69,
+   "net": 1.61,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2,
+   "epsBasic": 0.0675,
+   "epsDiluted": 0.065,
+   "totalAssets": 401.555,
+   "totalEquity": 52.7559,
+   "operatingCf": 0.55,
+   "freeCf": 0.5,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 63.03,
+   "opMargin": 59.51,
+   "netMargin": 56.69,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.093,
+   "funded": 26.2,
+   "netNew": 1.0,
+   "assets": 53.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000045/0001381197-14-000045.txt",
+   "netNewAum": 4.9
+  },
+  {
+   "p": "14Q3",
+   "revenue": 2.98,
+   "cost": 1.01,
+   "gp": 1.97,
+   "op": 1.91,
+   "net": 0.31,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2,
+   "epsBasic": 0.015,
+   "epsDiluted": 0.0125,
+   "totalAssets": 416.0821,
+   "totalEquity": 51.9263,
+   "operatingCf": 2.43,
+   "freeCf": 2.39,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.11,
+   "opMargin": 64.09,
+   "netMargin": 10.4,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 1.71,
+   "funded": 27.2,
+   "netNew": 1.0,
+   "assets": 54.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000054/0001381197-14-000054.txt",
+   "netNewAum": 1.0
+  },
+  {
+   "p": "14Q4",
+   "revenue": 3.15,
+   "cost": 1.03,
+   "gp": 2.12,
+   "op": 2.0,
+   "net": 0.66,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": 433.85,
+   "totalEquity": 51.85,
+   "operatingCf": 3.78,
+   "freeCf": 3.73,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 67.3,
+   "opMargin": 63.49,
+   "netMargin": 20.95,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.081,
+   "funded": 28.1,
+   "netNew": 0.9,
+   "assets": 56.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000002/0001381197-15-000002.txt",
+   "netNewAum": 1.8
+  },
+  {
+   "p": "15Q1",
+   "revenue": 3.19,
+   "cost": 1.12,
+   "gp": 2.07,
+   "op": 1.98,
+   "net": -1.09,
+   "rd": null,
+   "sell": null,
+   "admin": 0.22,
+   "epsBasic": -0.055,
+   "epsDiluted": -0.055,
+   "totalAssets": 432.94,
+   "totalEquity": 50.38,
+   "operatingCf": -2.2,
+   "freeCf": -2.26,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 64.89,
+   "opMargin": 62.07,
+   "netMargin": -34.17,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 1.72,
+   "funded": 29.6,
+   "netNew": 1.5,
+   "assets": 61.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000011/0001381197-15-000011.txt",
+   "netNewAum": 4.5
+  },
+  {
+   "p": "15Q2",
+   "revenue": 3.5,
+   "cost": 1.17,
+   "gp": 2.33,
+   "op": 2.29,
+   "net": 2.21,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2,
+   "epsBasic": 0.095,
+   "epsDiluted": 0.0925,
+   "totalAssets": 451.59,
+   "totalEquity": 52.34,
+   "operatingCf": 1.21,
+   "freeCf": 1.07,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.57,
+   "opMargin": 65.43,
+   "netMargin": 63.14,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.87,
+   "funded": 31.0,
+   "netNew": 1.4,
+   "assets": 66.0,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000023/0001381197-15-000023.txt",
+   "netNewAum": 4.8
+  },
+  {
+   "p": "15Q3",
+   "revenue": 3.76,
+   "cost": 1.19,
+   "gp": 2.57,
+   "op": 2.53,
+   "net": 1.82,
+   "rd": null,
+   "sell": null,
+   "admin": 0.19,
+   "epsBasic": 0.0875,
+   "epsDiluted": 0.0875,
+   "totalAssets": 472.26,
+   "totalEquity": 52.82,
+   "operatingCf": 7.26,
+   "freeCf": 7.23,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 68.35,
+   "opMargin": 67.29,
+   "netMargin": 48.4,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 3.59,
+   "funded": 32.2,
+   "netNew": 1.2,
+   "assets": 62.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000037/0001381197-15-000037.txt",
+   "netNewAum": -3.9
+  },
+  {
+   "p": "15Q4",
+   "revenue": 3.33,
+   "cost": 1.1,
+   "gp": 2.23,
+   "op": 2.15,
+   "net": 1.21,
+   "rd": null,
+   "sell": null,
+   "admin": 0.22,
+   "epsBasic": 0.065,
+   "epsDiluted": 0.0625,
+   "totalAssets": 487.34,
+   "totalEquity": 53.44,
+   "operatingCf": 0.98,
+   "freeCf": 0.91,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.97,
+   "opMargin": 64.56,
+   "netMargin": 36.34,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 2.71,
+   "funded": 33.1,
+   "netNew": 0.9,
+   "assets": 67.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000049/0001381197-16-000049.txt",
+   "netNewAum": 5.3
+  },
+  {
+   "p": "16Q1",
+   "revenue": 3.63,
+   "cost": 1.2,
+   "gp": 2.43,
+   "op": 2.36,
+   "net": 3.1,
+   "rd": null,
+   "sell": null,
+   "admin": 0.2,
+   "epsBasic": 0.13,
+   "epsDiluted": 0.1275,
+   "totalAssets": 501.86,
+   "totalEquity": 56.63,
+   "operatingCf": 1.22,
+   "freeCf": 1.15,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.94,
+   "opMargin": 65.01,
+   "netMargin": 85.4,
+   "funded": 34.5,
+   "netNew": 1.4,
+   "assets": 70.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000060/0001381197-16-000060.txt",
+   "netNewAum": 2.7
+  },
+  {
+   "p": "16Q2",
+   "revenue": 3.3,
+   "cost": 1.17,
+   "gp": 2.13,
+   "op": 2.01,
+   "net": 2.0,
+   "rd": null,
+   "sell": null,
+   "admin": 0.23,
+   "epsBasic": 0.1025,
+   "epsDiluted": 0.1,
+   "totalAssets": 518.29,
+   "totalEquity": 56.92,
+   "operatingCf": -1.1,
+   "freeCf": -1.17,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 64.55,
+   "opMargin": 60.91,
+   "netMargin": 60.61,
+   "funded": 35.7,
+   "netNew": 1.2,
+   "assets": 73.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000068/0001381197-16-000068.txt",
+   "netNewAum": 3.6
+  },
+  {
+   "p": "16Q3",
+   "revenue": 3.39,
+   "cost": 1.2,
+   "gp": 2.19,
+   "op": 2.06,
+   "net": 1.68,
+   "rd": null,
+   "sell": null,
+   "admin": 0.26,
+   "epsBasic": 0.075,
+   "epsDiluted": 0.075,
+   "totalAssets": 550.64,
+   "totalEquity": 58.7,
+   "operatingCf": 1.02,
+   "freeCf": 0.95,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 64.6,
+   "opMargin": 60.77,
+   "netMargin": 49.56,
+   "funded": 37.0,
+   "netNew": 1.3,
+   "assets": 82.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000089/0001381197-16-000089.txt",
+   "netNewAum": 9.0
+  },
+  {
+   "p": "16Q4",
+   "revenue": 3.49,
+   "cost": 1.29,
+   "gp": 2.2,
+   "op": 2.08,
+   "net": 0.21,
+   "rd": null,
+   "sell": null,
+   "admin": 0.23,
+   "epsBasic": 0.0175,
+   "epsDiluted": 0.0175,
+   "totalAssets": 546.73,
+   "totalEquity": 58.2,
+   "operatingCf": 5.21,
+   "freeCf": 5.15,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 63.04,
+   "opMargin": 59.6,
+   "netMargin": 6.02
+  },
+  {
+   "p": "17Q1",
+   "revenue": 3.33,
+   "cost": 1.23,
+   "gp": 2.1,
+   "op": 1.98,
+   "net": 1.95,
+   "rd": null,
+   "sell": null,
+   "admin": 0.24,
+   "epsBasic": 0.0875,
+   "epsDiluted": 0.085,
+   "totalAssets": 562.57,
+   "totalEquity": 60.1,
+   "operatingCf": 7.79,
+   "freeCf": 7.73,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 63.06,
+   "opMargin": 59.46,
+   "netMargin": 58.56,
+   "funded": 40.6,
+   "netNew": null,
+   "assets": 96.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119717000009/0001381197-17-000009.txt"
+  },
+  {
+   "p": "17Q2",
+   "revenue": 3.79,
+   "cost": 1.29,
+   "gp": 2.5,
+   "op": 2.27,
+   "net": 1.87,
+   "rd": null,
+   "sell": null,
+   "admin": 0.43,
+   "epsBasic": 0.0825,
+   "epsDiluted": 0.08,
+   "totalAssets": 575.97,
+   "totalEquity": 61.91,
+   "operatingCf": 8.07,
+   "freeCf": 8.03,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 65.96,
+   "opMargin": 59.89,
+   "netMargin": 49.34,
+   "funded": 42.8,
+   "netNew": 2.2,
+   "assets": 104.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000114036117028116/0001140361-17-028116.txt",
+   "netNewAum": 8.0
+  },
+  {
+   "p": "17Q3",
+   "revenue": 4.17,
+   "cost": 1.25,
+   "gp": 2.92,
+   "op": 2.98,
+   "net": 2.47,
+   "rd": null,
+   "sell": null,
+   "admin": 0.22,
+   "epsBasic": 0.11,
+   "epsDiluted": 0.1075,
+   "totalAssets": 598.43,
+   "totalEquity": 63.12,
+   "operatingCf": 7.09,
+   "freeCf": 7.03,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 70.02,
+   "opMargin": 71.46,
+   "netMargin": 59.23,
+   "funded": 45.7,
+   "netNew": 2.9,
+   "assets": 115.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119717000032/0001381197-17-000032.txt",
+   "netNewAum": 10.9
+  },
+  {
+   "p": "17Q4",
+   "revenue": 4.66,
+   "cost": 1.13,
+   "gp": 3.53,
+   "op": 4.42,
+   "net": 1.64,
+   "rd": null,
+   "sell": null,
+   "admin": 0.25,
+   "epsBasic": -0.005,
+   "epsDiluted": -0.005,
+   "totalAssets": 611.62,
+   "totalEquity": 64.33,
+   "operatingCf": -12.3,
+   "freeCf": -12.42,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.75,
+   "opMargin": 94.85,
+   "netMargin": 35.19,
+   "funded": 48.3,
+   "netNew": 2.6,
+   "assets": 124.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000003/0001381197-18-000003.txt",
+   "netNewAum": 9.1
+  },
+  {
+   "p": "18Q1",
+   "revenue": 5.44,
+   "cost": 1.43,
+   "gp": 4.01,
+   "op": 3.97,
+   "net": 3.19,
+   "rd": null,
+   "sell": null,
+   "admin": 0.29,
+   "epsBasic": 0.16,
+   "epsDiluted": 0.1575,
+   "totalAssets": 590.93,
+   "totalEquity": 67.06,
+   "operatingCf": 12.01,
+   "freeCf": 11.93,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 73.71,
+   "opMargin": 72.98,
+   "netMargin": 58.64,
+   "funded": 51.7,
+   "netNew": 3.4,
+   "assets": 129.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000009/0001381197-18-000009.txt",
+   "netNewAum": 4.4
+  },
+  {
+   "p": "18Q2",
+   "revenue": 5.3,
+   "cost": 1.34,
+   "gp": 3.96,
+   "op": 3.91,
+   "net": 2.58,
+   "rd": null,
+   "sell": null,
+   "admin": 0.29,
+   "epsBasic": 0.1425,
+   "epsDiluted": 0.1425,
+   "totalAssets": 603.03,
+   "totalEquity": 67.0,
+   "operatingCf": 9.31,
+   "freeCf": 9.24,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 74.72,
+   "opMargin": 73.77,
+   "netMargin": 48.68,
+   "funded": 54.2,
+   "netNew": 2.5,
+   "assets": 134.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000020/0001381197-18-000020.txt",
+   "netNewAum": 5.5
+  },
+  {
+   "p": "18Q3",
+   "revenue": 5.37,
+   "cost": 1.2,
+   "gp": 4.17,
+   "op": 4.14,
+   "net": 2.58,
+   "rd": null,
+   "sell": null,
+   "admin": 0.32,
+   "epsBasic": 0.13,
+   "epsDiluted": 0.1275,
+   "totalAssets": 620.62,
+   "totalEquity": 69.03,
+   "operatingCf": 6.32,
+   "freeCf": 6.24,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.65,
+   "opMargin": 77.09,
+   "netMargin": 48.04,
+   "funded": 57.6,
+   "netNew": 3.4,
+   "assets": 142.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000056/0001381197-18-000056.txt",
+   "netNewAum": 7.8
+  },
+  {
+   "p": "18Q4",
+   "revenue": 7.06,
+   "cost": 1.36,
+   "gp": 5.7,
+   "op": 4.8,
+   "net": 2.9,
+   "rd": null,
+   "sell": null,
+   "admin": 0.31,
+   "epsBasic": 0.145,
+   "epsDiluted": 0.1425,
+   "totalAssets": 605.47,
+   "totalEquity": 71.56,
+   "operatingCf": -4.08,
+   "freeCf": -4.21,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 80.74,
+   "opMargin": 67.99,
+   "netMargin": 41.08,
+   "funded": 59.8,
+   "netNew": 2.2,
+   "assets": 128.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000008/0001381197-19-000008.txt",
+   "netNewAum": -14.1
+  },
+  {
+   "p": "19Q1",
+   "revenue": 6.16,
+   "cost": 1.32,
+   "gp": 4.84,
+   "op": 5.63,
+   "net": 3.24,
+   "rd": null,
+   "sell": null,
+   "admin": 0.3,
+   "epsBasic": 0.1625,
+   "epsDiluted": 0.16,
+   "totalAssets": 635.26,
+   "totalEquity": 74.26,
+   "operatingCf": 6.03,
+   "freeCf": 5.77,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 78.57,
+   "opMargin": 91.4,
+   "netMargin": 52.6,
+   "funded": 62.3,
+   "netNew": 2.5,
+   "assets": 147.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000019/0001381197-19-000019.txt",
+   "netNewAum": 19.2
+  },
+  {
+   "p": "19Q2",
+   "revenue": 6.45,
+   "cost": 1.38,
+   "gp": 5.07,
+   "op": 4.07,
+   "net": 2.1,
+   "rd": null,
+   "sell": null,
+   "admin": 0.32,
+   "epsBasic": 0.1075,
+   "epsDiluted": 0.1075,
+   "totalAssets": 660.34,
+   "totalEquity": 76.2,
+   "operatingCf": 14.42,
+   "freeCf": 14.23,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 78.6,
+   "opMargin": 63.1,
+   "netMargin": 32.56,
+   "funded": 64.5,
+   "netNew": 2.2,
+   "assets": 153.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000042/0001381197-19-000042.txt",
+   "netNewAum": 5.5
+  },
+  {
+   "p": "19Q3",
+   "revenue": 6.9,
+   "cost": 1.35,
+   "gp": 5.55,
+   "op": 5.03,
+   "net": 2.61,
+   "rd": null,
+   "sell": null,
+   "admin": 0.37,
+   "epsBasic": 0.115,
+   "epsDiluted": 0.1125,
+   "totalAssets": 678.04,
+   "totalEquity": 76.53,
+   "operatingCf": 1.33,
+   "freeCf": 1.16,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 80.43,
+   "opMargin": 72.9,
+   "netMargin": 37.83,
+   "funded": 66.6,
+   "netNew": 2.1,
+   "assets": 156.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000084/0001381197-19-000084.txt",
+   "netNewAum": 3.5
+  },
+  {
+   "p": "19Q4",
+   "revenue": 6.22,
+   "cost": 1.34,
+   "gp": 4.88,
+   "op": 4.3,
+   "net": 2.94,
+   "rd": null,
+   "sell": null,
+   "admin": 0.38,
+   "epsBasic": 0.145,
+   "epsDiluted": 0.1425,
+   "totalAssets": 716.76,
+   "totalEquity": 79.4,
+   "operatingCf": 4.88,
+   "freeCf": 4.76,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 78.46,
+   "opMargin": 69.13,
+   "netMargin": 47.27,
+   "funded": 69.0,
+   "netNew": 2.4,
+   "assets": 174.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000003/0001381197-20-000003.txt",
+   "netNewAum": 17.5
+  },
+  {
+   "p": "20Q1",
+   "revenue": 6.76,
+   "cost": 1.57,
+   "gp": 5.19,
+   "op": 4.77,
+   "net": 2.9,
+   "rd": null,
+   "sell": null,
+   "admin": 0.43,
+   "epsBasic": 0.15,
+   "epsDiluted": 0.15,
+   "totalAssets": 758.49,
+   "totalEquity": 81.47,
+   "operatingCf": 52.03,
+   "freeCf": 51.91,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 76.78,
+   "opMargin": 70.56,
+   "netMargin": 42.9,
+   "funded": 76.0,
+   "netNew": 7.0,
+   "assets": 160.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000013/0001381197-20-000013.txt",
+   "netNewAum": -13.4
+  },
+  {
+   "p": "20Q2",
+   "revenue": 5.6,
+   "cost": 1.58,
+   "gp": 4.02,
+   "op": 2.58,
+   "net": 2.07,
+   "rd": null,
+   "sell": null,
+   "admin": 1.39,
+   "epsBasic": 0.1025,
+   "epsDiluted": 0.1,
+   "totalAssets": 839.65,
+   "totalEquity": 82.54,
+   "operatingCf": -15.57,
+   "freeCf": -15.67,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 71.79,
+   "opMargin": 46.07,
+   "netMargin": 36.96,
+   "funded": 87.6,
+   "netNew": 11.6,
+   "assets": 203.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000026/0001381197-20-000026.txt",
+   "netNewAum": 42.5
+  },
+  {
+   "p": "20Q3",
+   "revenue": 5.64,
+   "cost": 1.51,
+   "gp": 4.13,
+   "op": 3.55,
+   "net": 3.02,
+   "rd": null,
+   "sell": null,
+   "admin": 0.43,
+   "epsBasic": 0.1475,
+   "epsDiluted": 0.145,
+   "totalAssets": 846.98,
+   "totalEquity": 85.46,
+   "operatingCf": -1.74,
+   "freeCf": -1.83,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 73.23,
+   "opMargin": 62.94,
+   "netMargin": 53.55,
+   "funded": 98.1,
+   "netNew": 10.5,
+   "assets": 232.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000054/0001381197-20-000054.txt",
+   "netNewAum": 29.5
+  },
+  {
+   "p": "20Q4",
+   "revenue": 6.2,
+   "cost": 1.52,
+   "gp": 4.68,
+   "op": 3.82,
+   "net": 3.8,
+   "rd": null,
+   "sell": null,
+   "admin": 0.37,
+   "epsBasic": 0.205,
+   "epsDiluted": 0.2025,
+   "totalAssets": 956.79,
+   "totalEquity": 90.03,
+   "operatingCf": 45.96,
+   "freeCf": 45.77,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.48,
+   "opMargin": 61.61,
+   "netMargin": 61.29,
+   "funded": 107.0,
+   "netNew": 8.9,
+   "assets": 288.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000004/0001381197-21-000004.txt",
+   "netNewAum": 55.9
+  },
+  {
+   "p": "21Q1",
+   "revenue": 8.58,
+   "cost": 1.65,
+   "gp": 6.93,
+   "op": 6.08,
+   "net": 5.86,
+   "rd": null,
+   "sell": null,
+   "admin": 0.67,
+   "epsBasic": 0.295,
+   "epsDiluted": 0.29,
+   "totalAssets": 1037.64,
+   "totalEquity": 94.37,
+   "operatingCf": 37.34,
+   "freeCf": 37.13,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 80.77,
+   "opMargin": 70.86,
+   "netMargin": 68.3,
+   "funded": 133.0,
+   "netNew": 26.0,
+   "assets": 330.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000011/0001381197-21-000011.txt",
+   "netNewAum": 42.0
+  },
+  {
+   "p": "21Q2",
+   "revenue": 6.69,
+   "cost": 1.5,
+   "gp": 5.19,
+   "op": 4.57,
+   "net": 5.06,
+   "rd": null,
+   "sell": null,
+   "admin": 0.43,
+   "epsBasic": 1.01,
+   "epsDiluted": 1.0,
+   "totalAssets": 1043.31,
+   "totalEquity": 99.28,
+   "operatingCf": 13.24,
+   "freeCf": 13.07,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.58,
+   "opMargin": 68.31,
+   "netMargin": 75.64,
+   "funded": 141.0,
+   "netNew": 8.0,
+   "assets": 363.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000024/0001381197-21-000024.txt",
+   "netNewAum": 32.9
+  },
+  {
+   "p": "21Q3",
+   "revenue": 6.85,
+   "cost": 1.59,
+   "gp": 5.26,
+   "op": 2.88,
+   "net": 2.06,
+   "rd": null,
+   "sell": null,
+   "admin": 0.52,
+   "epsBasic": 0.11,
+   "epsDiluted": 0.1075,
+   "totalAssets": 1062.82,
+   "totalEquity": 100.11,
+   "operatingCf": 12.13,
+   "freeCf": 12.0,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 76.79,
+   "opMargin": 42.04,
+   "netMargin": 30.07,
+   "funded": 154.0,
+   "netNew": 13.0,
+   "assets": 353.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000041/0001381197-21-000041.txt",
+   "netNewAum": -9.7
+  },
+  {
+   "p": "21Q4",
+   "revenue": 7.28,
+   "cost": 1.61,
+   "gp": 5.67,
+   "op": 4.16,
+   "net": 3.38,
+   "rd": null,
+   "sell": null,
+   "admin": 0.47,
+   "epsBasic": 0.17,
+   "epsDiluted": 0.1675,
+   "totalAssets": 1091.13,
+   "totalEquity": 102.22,
+   "operatingCf": -3.75,
+   "freeCf": -4.01,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.88,
+   "opMargin": 57.14,
+   "netMargin": 46.43,
+   "mix": {
+    "comm": 185.44,
+    "int": 188.462,
+    "oth": -273.901
+   },
+   "commissionRevenue": 13.5,
+   "interestIncome": 13.72,
+   "otherIncome": -19.94,
+   "funded": 168.0,
+   "netNew": 14.0,
+   "assets": 373.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000006/0001381197-22-000006.txt",
+   "netNewAum": 20.0
+  },
+  {
+   "p": "22Q1",
+   "revenue": 7.34,
+   "cost": 1.82,
+   "gp": 5.52,
+   "op": 4.86,
+   "net": 3.66,
+   "rd": null,
+   "sell": null,
+   "admin": 0.46,
+   "epsBasic": 0.185,
+   "epsDiluted": 0.185,
+   "totalAssets": 1144.23,
+   "totalEquity": 104.82,
+   "operatingCf": 21.25,
+   "freeCf": 21.06,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.2,
+   "opMargin": 66.21,
+   "netMargin": 49.86,
+   "mix": {
+    "comm": 54.108,
+    "int": 43.721,
+    "oth": 2.17
+   },
+   "commissionRevenue": 3.49,
+   "interestIncome": 2.82,
+   "otherIncome": 0.14,
+   "funded": 181.0,
+   "netNew": 13.0,
+   "assets": 355.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000015/0001381197-22-000015.txt",
+   "netNewAum": -17.9
+  },
+  {
+   "p": "22Q2",
+   "revenue": 8.25,
+   "cost": 1.89,
+   "gp": 6.36,
+   "op": 5.62,
+   "net": 3.6,
+   "rd": null,
+   "sell": null,
+   "admin": 0.51,
+   "epsBasic": 0.1825,
+   "epsDiluted": 0.18,
+   "totalAssets": 1133.86,
+   "totalEquity": 106.02,
+   "operatingCf": -5.41,
+   "freeCf": -5.54,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.09,
+   "opMargin": 68.12,
+   "netMargin": 43.64,
+   "mix": {
+    "comm": 49.085,
+    "int": 53.049,
+    "oth": -2.134
+   },
+   "commissionRevenue": 3.22,
+   "interestIncome": 3.48,
+   "otherIncome": -0.14,
+   "funded": 192.0,
+   "netNew": 11.0,
+   "assets": 294.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000027/0001381197-22-000027.txt",
+   "netNewAum": -61.1
+  },
+  {
+   "p": "22Q3",
+   "revenue": 11.48,
+   "cost": 1.98,
+   "gp": 9.5,
+   "op": 8.82,
+   "net": 4.83,
+   "rd": null,
+   "sell": null,
+   "admin": 0.45,
+   "epsBasic": 0.245,
+   "epsDiluted": 0.2425,
+   "totalAssets": 1146.83,
+   "totalEquity": 109.0,
+   "operatingCf": 24.14,
+   "freeCf": 23.96,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 82.75,
+   "opMargin": 76.83,
+   "netMargin": 42.07,
+   "mix": {
+    "comm": 40.506,
+    "int": 59.873,
+    "oth": -0.38
+   },
+   "commissionRevenue": 3.2,
+   "interestIncome": 4.73,
+   "otherIncome": -0.03,
+   "funded": 201.0,
+   "netNew": 9.0,
+   "assets": 287.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000049/0001381197-22-000049.txt",
+   "netNewAum": -7.7
+  },
+  {
+   "p": "22Q4",
+   "revenue": 14.85,
+   "cost": 2.09,
+   "gp": 12.76,
+   "op": 11.98,
+   "net": 6.33,
+   "rd": null,
+   "sell": null,
+   "admin": 0.56,
+   "epsBasic": 0.33,
+   "epsDiluted": 0.3275,
+   "totalAssets": 1151.43,
+   "totalEquity": 116.15,
+   "operatingCf": -0.3,
+   "freeCf": -0.49,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 85.93,
+   "opMargin": 80.67,
+   "netMargin": 42.63,
+   "mix": {
+    "comm": 15.754,
+    "int": 75.345,
+    "oth": 8.9
+   },
+   "commissionRevenue": 3.31,
+   "interestIncome": 15.83,
+   "otherIncome": 1.87,
+   "funded": 209.0,
+   "netNew": 8.0,
+   "assets": 306.7,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000008/0001381197-23-000008.txt",
+   "netNewAum": 19.6
+  },
+  {
+   "p": "23Q1",
+   "revenue": 17.47,
+   "cost": 2.23,
+   "gp": 15.24,
+   "op": 14.55,
+   "net": 7.0,
+   "rd": null,
+   "sell": null,
+   "admin": 0.45,
+   "epsBasic": 0.36,
+   "epsDiluted": 0.355,
+   "totalAssets": 1194.69,
+   "totalEquity": 122.33,
+   "operatingCf": -9.23,
+   "freeCf": -9.4,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 87.24,
+   "opMargin": 83.29,
+   "netMargin": 40.07,
+   "mix": {
+    "comm": 33.807,
+    "int": 60.322,
+    "oth": 5.871
+   },
+   "commissionRevenue": 3.57,
+   "interestIncome": 6.37,
+   "otherIncome": 0.62,
+   "funded": 220.0,
+   "netNew": 11.0,
+   "assets": 343.1,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000017/0001381197-23-000017.txt",
+   "netNewAum": 36.4
+  },
+  {
+   "p": "23Q2",
+   "revenue": 19.14,
+   "cost": 2.29,
+   "gp": 16.85,
+   "op": 15.65,
+   "net": 6.01,
+   "rd": null,
+   "sell": null,
+   "admin": 0.95,
+   "epsBasic": 0.3025,
+   "epsDiluted": 0.3,
+   "totalAssets": 1205.93,
+   "totalEquity": 126.57,
+   "operatingCf": 21.19,
+   "freeCf": 21.04,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.04,
+   "opMargin": 81.77,
+   "netMargin": 31.4,
+   "mix": {
+    "comm": 16.823,
+    "int": 80.721,
+    "oth": 2.455
+   },
+   "commissionRevenue": 3.22,
+   "interestIncome": 15.45,
+   "otherIncome": 0.47,
+   "funded": 229.0,
+   "netNew": 9.0,
+   "assets": 365.0,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000045/0001381197-23-000045.txt",
+   "netNewAum": 21.9
+  },
+  {
+   "p": "23Q3",
+   "revenue": 20.28,
+   "cost": 2.25,
+   "gp": 18.03,
+   "op": 17.23,
+   "net": 7.72,
+   "rd": null,
+   "sell": null,
+   "admin": 0.55,
+   "epsBasic": 0.3925,
+   "epsDiluted": 0.39,
+   "totalAssets": 1206.36,
+   "totalEquity": 132.64,
+   "operatingCf": 9.79,
+   "freeCf": 9.71,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.91,
+   "opMargin": 84.96,
+   "netMargin": 38.07,
+   "mix": {
+    "comm": 16.42,
+    "int": 81.016,
+    "oth": 2.564
+   },
+   "commissionRevenue": 3.33,
+   "interestIncome": 16.43,
+   "otherIncome": 0.52,
+   "funded": 243.0,
+   "netNew": 14.0,
+   "assets": 369.8,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000131/0001381197-23-000131.txt",
+   "netNewAum": 4.8
+  },
+  {
+   "p": "23Q4",
+   "revenue": 20.98,
+   "cost": 2.36,
+   "gp": 18.62,
+   "op": 17.8,
+   "net": 7.39,
+   "rd": null,
+   "sell": null,
+   "admin": 0.57,
+   "epsBasic": 0.3725,
+   "epsDiluted": 0.37,
+   "totalAssets": 1282.51,
+   "totalEquity": 140.67,
+   "operatingCf": 23.69,
+   "freeCf": 23.6,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.75,
+   "opMargin": 84.84,
+   "netMargin": 35.22,
+   "mix": {
+    "comm": 16.587,
+    "int": 80.791,
+    "oth": 2.621
+   },
+   "commissionRevenue": 3.48,
+   "interestIncome": 16.95,
+   "otherIncome": 0.55,
+   "funded": 256.0,
+   "netNew": 13.0,
+   "assets": 426.0,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000050/0001381197-24-000050.txt",
+   "netNewAum": 56.2
+  },
+  {
+   "p": "24Q1",
+   "revenue": 21.98,
+   "cost": 2.46,
+   "gp": 19.52,
+   "op": 18.66,
+   "net": 7.95,
+   "rd": null,
+   "sell": null,
+   "admin": 0.6,
+   "epsBasic": 0.4075,
+   "epsDiluted": 0.4025,
+   "totalAssets": 1322.38,
+   "totalEquity": 146.59,
+   "operatingCf": 16.83,
+   "freeCf": 16.71,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.81,
+   "opMargin": 84.9,
+   "netMargin": 36.17,
+   "mix": {
+    "comm": 31.505,
+    "int": 62.095,
+    "oth": 6.4
+   },
+   "commissionRevenue": 3.79,
+   "interestIncome": 7.47,
+   "otherIncome": 0.77,
+   "funded": 275.0,
+   "netNew": 19.0,
+   "assets": 465.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000086/0001381197-24-000086.txt",
+   "netNewAum": 39.9
+  },
+  {
+   "p": "24Q2",
+   "revenue": 23.02,
+   "cost": 2.61,
+   "gp": 20.41,
+   "op": 19.54,
+   "net": 8.09,
+   "rd": null,
+   "sell": null,
+   "admin": 0.62,
+   "epsBasic": 0.42,
+   "epsDiluted": 0.41,
+   "totalAssets": 1366.48,
+   "totalEquity": 151.84,
+   "operatingCf": 16.21,
+   "freeCf": 16.1,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.66,
+   "opMargin": 84.88,
+   "netMargin": 35.14,
+   "mix": {
+    "comm": 17.637,
+    "int": 79.409,
+    "oth": 2.954
+   },
+   "commissionRevenue": 4.06,
+   "interestIncome": 18.28,
+   "otherIncome": 0.68,
+   "funded": 292.0,
+   "netNew": 17.0,
+   "assets": 497.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000110/0001381197-24-000110.txt",
+   "netNewAum": 31.3
+  },
+  {
+   "p": "24Q3",
+   "revenue": 23.95,
+   "cost": 2.61,
+   "gp": 21.34,
+   "op": 19.46,
+   "net": 8.34,
+   "rd": null,
+   "sell": null,
+   "admin": 1.62,
+   "epsBasic": 0.42,
+   "epsDiluted": 0.42,
+   "totalAssets": 1485.26,
+   "totalEquity": 160.05,
+   "operatingCf": 35.82,
+   "freeCf": 35.71,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.1,
+   "opMargin": 81.25,
+   "netMargin": 34.82,
+   "mix": {
+    "comm": 18.163,
+    "int": 78.831,
+    "oth": 3.006
+   },
+   "commissionRevenue": 4.35,
+   "interestIncome": 18.88,
+   "otherIncome": 0.72,
+   "funded": 312.0,
+   "netNew": 20.0,
+   "assets": 541.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000135/0001381197-24-000135.txt",
+   "netNewAum": 44.3
+  },
+  {
+   "p": "24Q4",
+   "revenue": 24.21,
+   "cost": 2.53,
+   "gp": 21.68,
+   "op": 20.75,
+   "net": 9.69,
+   "rd": null,
+   "sell": null,
+   "admin": 0.69,
+   "epsBasic": 0.5,
+   "epsDiluted": 0.4975,
+   "totalAssets": 1501.42,
+   "totalEquity": 165.97,
+   "operatingCf": 18.38,
+   "freeCf": 18.23,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.55,
+   "opMargin": 85.71,
+   "netMargin": 40.02,
+   "mix": {
+    "comm": 19.703,
+    "int": 76.952,
+    "oth": 3.345
+   },
+   "commissionRevenue": 4.77,
+   "interestIncome": 18.63,
+   "otherIncome": 0.81,
+   "funded": 334.0,
+   "netNew": 22.0,
+   "assets": 568.2,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000027/0001381197-25-000027.txt",
+   "netNewAum": 26.7
+  },
+  {
+   "p": "25Q1",
+   "revenue": 23.1,
+   "cost": 2.75,
+   "gp": 20.35,
+   "op": 19.39,
+   "net": 9.64,
+   "rd": null,
+   "sell": null,
+   "admin": 0.72,
+   "epsBasic": 0.49,
+   "epsDiluted": 0.48,
+   "totalAssets": 1576.7,
+   "totalEquity": 174.83,
+   "operatingCf": 25.84,
+   "freeCf": 25.68,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.1,
+   "opMargin": 83.94,
+   "netMargin": 41.73,
+   "mix": {
+    "comm": 22.251,
+    "int": 74.372,
+    "oth": 3.377
+   },
+   "commissionRevenue": 5.14,
+   "interestIncome": 17.18,
+   "otherIncome": 0.78,
+   "funded": 362.0,
+   "netNew": 28.0,
+   "assets": 573.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000043/0001381197-25-000043.txt",
+   "netNewAum": 5.3
+  },
+  {
+   "p": "25Q2",
+   "revenue": 24.69,
+   "cost": 2.79,
+   "gp": 21.9,
+   "op": 20.94,
+   "net": 10.06,
+   "rd": null,
+   "sell": null,
+   "admin": 0.72,
+   "epsBasic": 0.51,
+   "epsDiluted": 0.51,
+   "totalAssets": 1814.75,
+   "totalEquity": 185.18,
+   "operatingCf": 71.39,
+   "freeCf": 71.25,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 88.7,
+   "opMargin": 84.81,
+   "netMargin": 40.75,
+   "mix": {
+    "comm": 20.899,
+    "int": 76.59,
+    "oth": 2.511
+   },
+   "commissionRevenue": 5.16,
+   "interestIncome": 18.91,
+   "otherIncome": 0.62,
+   "funded": 387.0,
+   "netNew": 25.0,
+   "assets": 664.6,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000078/0001381197-25-000078.txt",
+   "netNewAum": 91.1
+  },
+  {
+   "p": "25Q3",
+   "revenue": 27.04,
+   "cost": 2.48,
+   "gp": 24.56,
+   "op": 23.59,
+   "net": 11.86,
+   "rd": null,
+   "sell": null,
+   "admin": 0.73,
+   "epsBasic": 0.59,
+   "epsDiluted": 0.59,
+   "totalAssets": 2002.22,
+   "totalEquity": 194.8,
+   "operatingCf": 44.79,
+   "freeCf": 44.64,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 90.83,
+   "opMargin": 87.24,
+   "netMargin": 43.86,
+   "mix": {
+    "comm": 19.859,
+    "int": 77.7,
+    "oth": 2.441
+   },
+   "commissionRevenue": 5.37,
+   "interestIncome": 21.01,
+   "otherIncome": 0.66,
+   "funded": 413.0,
+   "netNew": 26.0,
+   "assets": 757.5,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000143/0001381197-25-000143.txt",
+   "netNewAum": 92.9
+  },
+  {
+   "p": "25Q4",
+   "revenue": 27.39,
+   "cost": 2.44,
+   "gp": 24.95,
+   "op": 23.97,
+   "net": 12.01,
+   "rd": null,
+   "sell": null,
+   "admin": 0.73,
+   "epsBasic": 0.64,
+   "epsDiluted": 0.63,
+   "totalAssets": 2032.4,
+   "totalEquity": 204.72,
+   "operatingCf": 16.09,
+   "freeCf": 15.87,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 91.09,
+   "opMargin": 87.51,
+   "netMargin": 43.85,
+   "mix": {
+    "comm": 21.249,
+    "int": 75.648,
+    "oth": 3.103
+   },
+   "commissionRevenue": 5.82,
+   "interestIncome": 20.72,
+   "otherIncome": 0.85,
+   "funded": 440.0,
+   "netNew": 27.0,
+   "assets": 779.9,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000119312526016540/0001193125-26-016540.txt",
+   "netNewAum": 22.4
+  },
+  {
+   "p": "26Q1",
+   "revenue": 26.46,
+   "cost": 2.73,
+   "gp": 23.73,
+   "op": 22.66,
+   "net": 11.71,
+   "rd": null,
+   "sell": null,
+   "admin": 0.8,
+   "epsBasic": 0.6,
+   "epsDiluted": 0.59,
+   "totalAssets": 2187.49,
+   "totalEquity": 212.6,
+   "operatingCf": 36.11,
+   "freeCf": 35.85,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.68,
+   "opMargin": 85.64,
+   "netMargin": 44.26,
+   "mix": {
+    "comm": 23.167,
+    "int": 73.583,
+    "oth": 3.25
+   },
+   "commissionRevenue": 6.13,
+   "interestIncome": 19.47,
+   "otherIncome": 0.86,
+   "funded": 475.0,
+   "netNew": 35.0,
+   "assets": 789.4,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000078/0001381197-26-000078.txt",
+   "netNewAum": 9.5
+  },
+  {
+   "p": "26Q2",
+   "revenue": 29.96,
+   "cost": 3.24,
+   "gp": 26.72,
+   "op": 25.66,
+   "net": 13.38,
+   "rd": null,
+   "sell": null,
+   "admin": 0.79,
+   "epsBasic": 0.7,
+   "epsDiluted": 0.69,
+   "totalAssets": 2473.09,
+   "totalEquity": 222.5,
+   "operatingCf": 62.16,
+   "freeCf": 61.98,
+   "_src": {
+    "income": "openapi",
+    "mix": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 89.19,
+   "opMargin": 85.65,
+   "netMargin": 44.66,
+   "mix": {
+    "comm": 22.463,
+    "int": 74.633,
+    "oth": 2.904
+   },
+   "commissionRevenue": 6.73,
+   "interestIncome": 22.36,
+   "otherIncome": 0.87,
+   "funded": 519.0,
+   "netNew": 44.0,
+   "assets": 930.3,
+   "assetsBasis": "customer_equity",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000118/0001381197-26-000118.txt",
+   "netNewAum": 140.9
+  }
+ ],
+ "valuation": {
+  "pe": {
+   "current": 38.313,
+   "average": 34.598,
+   "minus1sd": 31.401,
+   "plus1sd": 37.795,
+   "percentile": 86.0,
+   "forward": 33.018,
+   "history": [
+    {
+     "d": null,
+     "v": 32.723,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.596,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.622,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.796,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.629,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.128,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.707,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.865,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.301,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.491,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.728,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.849,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.132,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.764,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.432,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.158,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.763,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.172,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.177,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.161,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.302,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.992,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.598,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.461,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.881,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.18,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.282,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.076,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.466,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.682,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.053,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.948,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.29,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.968,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.244,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.402,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.521,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.048,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.941,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.253,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.1,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.548,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.699,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.027,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.312,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.069,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.852,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.588,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.52,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.143,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.696,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.45,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.115,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.472,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.964,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.675,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.336,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.813,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.114,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.746,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.161,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.866,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.945,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.328,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.419,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.361,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.998,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.739,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.818,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.828,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.915,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.355,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.022,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.43,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.413,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.844,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.148,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.052,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.418,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.542,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.388,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.211,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.144,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.779,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.945,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.941,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.0,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.986,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.081,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.729,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.905,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.752,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.081,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.301,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.599,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.324,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.774,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.391,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.909,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.738,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.328,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.511,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.225,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.396,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.175,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.585,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.261,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.148,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.653,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.045,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.4,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.855,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.806,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.144,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.756,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.833,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.558,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.783,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.936,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.211,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.513,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.909,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.68,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.572,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.4,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.076,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.581,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.729,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.896,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.754,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.806,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.599,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.171,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.523,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.575,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.884,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.3,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.068,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.12,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.072,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.012,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.356,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.927,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.231,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.442,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.304,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.888,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.961,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.961,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.978,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.575,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.669,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.326,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.064,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.077,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.403,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.223,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.051,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.66,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.124,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.974,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.811,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.957,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.811,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.201,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.553,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.643,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.824,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.553,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.549,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.854,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.356,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.021,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.197,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.197,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.587,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.892,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.381,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.034,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.806,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.575,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.854,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.347,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.523,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.709,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.7,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.322,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.209,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.127,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.995,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.886,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.17,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.214,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.134,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.853,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.626,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.373,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.277,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.531,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.432,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.936,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.654,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.25,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.924,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.964,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.313,
+     "ind": null
+    }
+   ]
+  },
+  "pb": {
+   "current": 7.409,
+   "average": 6.314,
+   "minus1sd": 5.7,
+   "plus1sd": 6.928,
+   "percentile": 93.2,
+   "forward": null,
+   "history": [
+    {
+     "d": null,
+     "v": 5.713,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.865,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.87,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.9,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.522,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.609,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.71,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.738,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.814,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.847,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.714,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.735,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.722,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.959,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.969,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.894,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.069,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.315,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.316,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.512,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.458,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.389,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.613,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.666,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.334,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.366,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.404,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.979,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.779,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.841,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.782,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.861,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.999,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.063,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.99,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.037,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.978,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.139,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.168,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.235,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.082,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.141,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.193,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.17,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.329,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.847,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.759,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.53,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.518,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.631,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.369,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.324,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.445,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.509,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.598,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.542,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.546,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.665,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.752,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.74,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.718,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.761,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.595,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.483,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.447,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.604,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.738,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.753,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.754,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.77,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.699,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.669,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.609,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.863,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.242,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.356,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.119,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.146,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.174,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.223,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.426,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.398,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.938,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.294,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.411,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.442,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.265,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.25,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.098,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.77,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.512,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.41,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.34,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.207,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.086,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.219,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.144,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.177,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.191,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.952,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.764,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.743,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.539,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.605,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.682,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.56,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.499,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.673,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.702,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.687,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.624,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.439,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.636,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.493,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.706,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.334,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.292,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.572,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.642,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.628,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.701,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.659,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.008,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.916,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.406,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.621,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.595,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.352,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.232,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.056,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.113,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.182,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.147,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.343,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.419,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.52,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.695,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.944,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.679,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.733,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.772,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.747,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.041,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.869,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.656,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.683,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.686,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.488,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.611,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.456,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.629,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.937,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.074,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.076,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.951,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.944,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.732,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.967,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.886,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.813,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.243,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.398,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.426,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.584,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.657,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.722,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.553,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.401,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.351,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.035,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.942,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.437,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.656,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.543,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.449,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.599,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.504,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.626,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.769,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.355,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.221,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.312,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.531,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.055,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.923,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.962,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.859,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.827,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.639,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.621,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.687,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.772,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.564,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.74,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.957,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.889,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.033,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.015,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.064,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.238,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.949,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.948,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.895,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.203,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.14,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.445,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.409,
+     "ind": null
+    }
+   ]
+  },
+  "ps": {
+   "current": 3.946,
+   "average": 5.137,
+   "minus1sd": 1.666,
+   "plus1sd": 8.608,
+   "percentile": 73.6,
+   "forward": 5.434,
+   "history": [
+    {
+     "d": null,
+     "v": 11.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.329,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.387,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.657,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.02,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.074,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.221,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.028,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.068,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.501,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.52,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.377,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.602,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.419,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.509,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.713,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.188,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.184,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.569,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.464,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.331,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.285,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.764,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.865,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.225,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.493,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.287,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.76,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.488,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.373,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.528,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.799,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.926,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.782,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.875,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.758,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.542,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.132,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.265,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.08,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.181,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.136,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.45,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.014,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.969,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.851,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.903,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.768,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.745,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.807,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.84,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.886,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.923,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.857,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.859,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.921,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.965,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.9,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.959,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.948,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.998,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.884,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.827,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.835,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.808,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.83,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.889,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.958,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.975,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.938,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.891,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.023,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.277,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.168,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.183,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.174,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.298,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.115,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.302,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.363,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.38,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.282,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.288,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.287,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.296,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.262,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.279,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.264,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.199,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.027,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.249,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.416,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.363,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.326,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.183,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.256,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.193,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.263,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.223,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.241,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.133,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.248,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.101,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.123,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.024,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.965,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.906,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.981,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.885,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.991,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.95,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.854,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.957,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.885,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.798,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.923,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.96,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.953,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.991,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 2.969,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.152,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.135,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.104,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.249,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.361,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.46,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.562,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.542,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.296,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.203,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.233,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.274,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.27,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.252,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.355,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.395,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.449,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.541,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.673,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.533,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.562,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.582,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.569,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.591,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.724,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.67,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.633,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.521,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.537,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.432,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.497,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.415,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.506,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.669,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.743,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.677,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.673,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.685,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.642,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.604,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.748,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.831,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.913,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.05,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.995,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.915,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.888,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.721,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.672,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.934,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.853,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.05,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.99,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.019,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.947,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.034,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.11,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.868,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.794,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.757,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.687,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.686,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.708,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.653,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.466,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.636,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.526,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.607,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.496,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.589,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.705,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.669,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.746,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.736,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.762,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.855,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.701,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.7,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.672,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.836,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.803,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.965,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.946,
+     "ind": null
+    }
+   ]
+  }
+ },
+ "efficiency": [
+  {
+   "period": "2025/FY",
+   "employees": 3182,
+   "incomePerCapita": 3212445.0031,
+   "netProfitPerCapita": 1369264.6134
+  },
+  {
+   "period": "2024/FY",
+   "employees": 2998,
+   "incomePerCapita": 3107404.9366,
+   "netProfitPerCapita": 1136424.2828
+  },
+  {
+   "period": "2023/FY",
+   "employees": 2932,
+   "incomePerCapita": 2655866.3028,
+   "netProfitPerCapita": 959072.3055
+  },
+  {
+   "period": "2022/FY",
+   "employees": 2820,
+   "incomePerCapita": 1486524.8226,
+   "netProfitPerCapita": 653191.4893
+  },
+  {
+   "period": "2021/FY",
+   "employees": 2571,
+   "incomePerCapita": 1143523.9206,
+   "netProfitPerCapita": 636328.2769
+  },
+  {
+   "period": "2020/FY",
+   "employees": 2033,
+   "incomePerCapita": 1190359.0752,
+   "netProfitPerCapita": 579931.1362
+  },
+  {
+   "period": "2019/FY",
+   "employees": 1643,
+   "incomePerCapita": 1566037.7358,
+   "netProfitPerCapita": 662811.9293
+  },
+  {
+   "period": "2018/FY",
+   "employees": 1413,
+   "incomePerCapita": 1639773.5314,
+   "netProfitPerCapita": 796178.3439
+  },
+  {
+   "period": "2017/FY",
+   "employees": 1228,
+   "incomePerCapita": 1298859.9348,
+   "netProfitPerCapita": 645765.4723
+  },
+  {
+   "period": "2016/FY",
+   "employees": 1204,
+   "incomePerCapita": 1147009.9667,
+   "netProfitPerCapita": 580564.784
+  },
+  {
+   "period": "2015/FY",
+   "employees": 1087,
+   "incomePerCapita": 1267709.2916,
+   "netProfitPerCapita": 381784.7286
+  },
+  {
+   "period": "2014/FY",
+   "employees": 960,
+   "incomePerCapita": 1277083.3333,
+   "netProfitPerCapita": 478125.0
+  },
+  {
+   "period": "2013/FY",
+   "employees": 880,
+   "incomePerCapita": 1292045.4545,
+   "netProfitPerCapita": 475000.0
+  },
+  {
+   "period": "2012/FY",
+   "employees": 891,
+   "incomePerCapita": 1289456.7901,
+   "netProfitPerCapita": 557784.5117
+  },
+  {
+   "period": "2011/FY",
+   "employees": 874,
+   "incomePerCapita": 1603640.7322,
+   "netProfitPerCapita": 786245.9954
+  },
+  {
+   "period": "2010/FY",
+   "employees": 857,
+   "incomePerCapita": 1082733.9556,
+   "netProfitPerCapita": 323376.8961
+  },
+  {
+   "period": "2009/FY",
+   "employees": 801,
+   "incomePerCapita": 1373707.8651,
+   "netProfitPerCapita": 604425.7178
+  },
+  {
+   "period": "2008/FY",
+   "employees": 750,
+   "incomePerCapita": 2466845.3333,
+   "netProfitPerCapita": 1495468.0
+  },
+  {
+   "period": "2007/FY",
+   "employees": 675,
+   "incomePerCapita": 2175054.8148,
+   "netProfitPerCapita": 1287026.6666
+  },
+  {
+   "period": "2006/FY",
+   "employees": 532,
+   "incomePerCapita": 2354152.2556,
+   "netProfitPerCapita": 1380016.9172
+  }
+ ]
+}

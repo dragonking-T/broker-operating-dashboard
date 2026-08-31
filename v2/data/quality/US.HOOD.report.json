@@ -1,0 +1,35 @@
+{
+ "ticker": "US.HOOD",
+ "generated_at": "2026-08-31T09:35:59+08:00",
+ "checks": [
+  {
+   "period": "annual:2021",
+   "issues": [
+    "净利率异常: -203%"
+   ]
+  },
+  {
+   "period": "quarterly:21Q1",
+   "issues": [
+    "净利率异常: -277%"
+   ]
+  },
+  {
+   "period": "quarterly:21Q3",
+   "issues": [
+    "净利率异常: -361%"
+   ]
+  }
+ ],
+ "summary": {
+  "annual_periods": 7,
+  "quarterly_periods": 26,
+  "confidence": {
+   "verified": 33,
+   "single_source": 30,
+   "conflict": 0,
+   "missing": 0
+  },
+  "reconciliation_issues": 3
+ }
+}

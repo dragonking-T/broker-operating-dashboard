@@ -1,0 +1,275 @@
+{
+ "meta": {
+  "ticker": "US.HOOD",
+  "source": "SEC EDGAR 8-K exhibit 99.1 + S-1",
+  "unit_money": "million_USD",
+  "unit_accounts": "count",
+  "note": "funded_accounts=Funded Customers；client_assets=AUC(至2024)/Total Platform Assets(2025起，assets_basis标注)；net_new_aum=官方Net Deposits。逐点带 source_url。"
+ },
+ "records": [
+  {
+   "period": "2019Q4",
+   "period_type": "quarter",
+   "funded_accounts": 5100000,
+   "client_assets_mn": 14135.6,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": null,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm",
+   "filing_date": "2021-07"
+  },
+  {
+   "period": "2020Q2",
+   "period_type": "quarter",
+   "funded_accounts": 7200000,
+   "client_assets_mn": 19220.1,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": null,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm",
+   "filing_date": "2021-07"
+  },
+  {
+   "period": "2020Q4",
+   "period_type": "quarter",
+   "funded_accounts": 12500000,
+   "client_assets_mn": 62978.5,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": null,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm",
+   "filing_date": "2021-07"
+  },
+  {
+   "funded_accounts": 22500000,
+   "client_assets_mn": 102000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": null,
+   "period": "2021Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000028/0001783879-21-000028.txt",
+   "filing_date": "2021-08-18"
+  },
+  {
+   "funded_accounts": 22400000,
+   "client_assets_mn": 95000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": 65.0,
+   "period": "2021Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000050/0001783879-21-000050.txt",
+   "filing_date": "2021-10-26"
+  },
+  {
+   "funded_accounts": 22700000,
+   "client_assets_mn": 98000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": 64.0,
+   "period": "2021Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000022/0001783879-22-000022.txt",
+   "filing_date": "2022-01-27"
+  },
+  {
+   "funded_accounts": 22800000,
+   "client_assets_mn": 93100.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": null,
+   "arpu_usd": 53.0,
+   "period": "2022Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000088/0001783879-22-000088.txt",
+   "filing_date": "2022-04-28"
+  },
+  {
+   "funded_accounts": 22900000,
+   "client_assets_mn": 64200.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 5200.0,
+   "arpu_usd": 56.0,
+   "period": "2022Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000162/0001783879-22-000162.txt",
+   "filing_date": "2022-08-02"
+  },
+  {
+   "funded_accounts": 22900000,
+   "client_assets_mn": 64600.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 2700.0,
+   "arpu_usd": 63.0,
+   "period": "2022Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000229/0001783879-22-000229.txt",
+   "filing_date": "2022-11-02"
+  },
+  {
+   "funded_accounts": 23000000,
+   "client_assets_mn": 62000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 4800.0,
+   "arpu_usd": 66.0,
+   "period": "2022Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000162828023002760/0001628280-23-002760.txt",
+   "filing_date": "2023-02-08"
+  },
+  {
+   "funded_accounts": 23100000,
+   "client_assets_mn": 78000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 4400.0,
+   "arpu_usd": 77.0,
+   "period": "2023Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000116/0001783879-23-000116.txt",
+   "filing_date": "2023-05-10"
+  },
+  {
+   "funded_accounts": 23200000,
+   "client_assets_mn": 89000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 4100.0,
+   "arpu_usd": 84.0,
+   "period": "2023Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000173/0001783879-23-000173.txt",
+   "filing_date": "2023-08-02"
+  },
+  {
+   "funded_accounts": 23300000,
+   "client_assets_mn": 87000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 4000.0,
+   "arpu_usd": 80.0,
+   "period": "2023Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000267/0001783879-23-000267.txt",
+   "filing_date": "2023-11-07"
+  },
+  {
+   "funded_accounts": 23400000,
+   "client_assets_mn": 102600.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 4600.0,
+   "arpu_usd": 81.0,
+   "period": "2023Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000047/0001783879-24-000047.txt",
+   "filing_date": "2024-02-13"
+  },
+  {
+   "funded_accounts": 23900000,
+   "client_assets_mn": 129600.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 11200.0,
+   "arpu_usd": 104.0,
+   "period": "2024Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000144/0001783879-24-000144.txt",
+   "filing_date": "2024-05-08"
+  },
+  {
+   "funded_accounts": 24200000,
+   "client_assets_mn": 139700.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 13200.0,
+   "arpu_usd": 113.0,
+   "period": "2024Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000231/0001783879-24-000231.txt",
+   "filing_date": "2024-08-07"
+  },
+  {
+   "funded_accounts": 24300000,
+   "client_assets_mn": 152200.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 10000.0,
+   "arpu_usd": 105.0,
+   "period": "2024Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000295/0001783879-24-000295.txt",
+   "filing_date": "2024-10-30"
+  },
+  {
+   "funded_accounts": 25200000,
+   "client_assets_mn": 193000.0,
+   "assets_basis": "auc",
+   "net_new_aum_mn": 16100.0,
+   "arpu_usd": 164.0,
+   "period": "2024Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000045/0001783879-25-000045.txt",
+   "filing_date": "2025-02-12"
+  },
+  {
+   "funded_accounts": 25800000,
+   "client_assets_mn": 221000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 18000.0,
+   "arpu_usd": 145.0,
+   "period": "2025Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000144/0001783879-25-000144.txt",
+   "filing_date": "2025-04-30"
+  },
+  {
+   "funded_accounts": 26500000,
+   "client_assets_mn": 279000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 13800.0,
+   "arpu_usd": 151.0,
+   "period": "2025Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000250/0001783879-25-000250.txt",
+   "filing_date": "2025-07-30"
+  },
+  {
+   "funded_accounts": 26800000,
+   "client_assets_mn": 333000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 20400.0,
+   "arpu_usd": 191.0,
+   "period": "2025Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000309/0001783879-25-000309.txt",
+   "filing_date": "2025-11-05"
+  },
+  {
+   "funded_accounts": 27000000,
+   "client_assets_mn": 324000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 15900.0,
+   "arpu_usd": 191.0,
+   "period": "2025Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000013/0001783879-26-000013.txt",
+   "filing_date": "2026-02-10"
+  },
+  {
+   "funded_accounts": 27400000,
+   "client_assets_mn": 307000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 18000.0,
+   "arpu_usd": 157.0,
+   "period": "2026Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000061/0001783879-26-000061.txt",
+   "filing_date": "2026-04-28"
+  },
+  {
+   "funded_accounts": 28400000,
+   "client_assets_mn": 369000.0,
+   "assets_basis": "total_platform_assets",
+   "net_new_aum_mn": 21700.0,
+   "arpu_usd": 187.0,
+   "period": "2026Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000113/0001783879-26-000113.txt",
+   "filing_date": "2026-07-29"
+  }
+ ]
+}

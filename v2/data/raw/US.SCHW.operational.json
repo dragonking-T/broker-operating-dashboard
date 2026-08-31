@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "ticker": "US.SCHW",
+  "source": "SEC EDGAR 8-K exhibit 99.1",
+  "unit_money": "million_USD",
+  "unit_accounts": "count",
+  "note": "funded_accounts=Active brokerage accounts（活跃经纪账户）；client_assets=Total client assets；net_new_aum=Core net new assets。逐点带 source_url。"
+ },
+ "records": [
+  {
+   "funded_accounts": 32265000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2021Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000057/0000316709-21-000057.txt",
+   "filing_date": "2021-07-16"
+  },
+  {
+   "funded_accounts": 32675000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2021Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000072/0000316709-21-000072.txt",
+   "filing_date": "2021-10-15"
+  },
+  {
+   "funded_accounts": 33165000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2021Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt",
+   "filing_date": "2022-01-18"
+  },
+  {
+   "funded_accounts": 33896000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2022Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000025/0000316709-22-000025.txt",
+   "filing_date": "2022-07-18"
+  },
+  {
+   "funded_accounts": null,
+   "client_assets_mn": 6600000.0,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2022Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000032/0000316709-22-000032.txt",
+   "filing_date": "2022-10-17"
+  },
+  {
+   "funded_accounts": 34120000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2023Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000022/0000316709-23-000022.txt",
+   "filing_date": "2023-04-17"
+  },
+  {
+   "funded_accounts": 34382000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2023Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000033/0000316709-23-000033.txt",
+   "filing_date": "2023-07-18"
+  },
+  {
+   "funded_accounts": 34838000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2023Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000011/0000316709-24-000011.txt",
+   "filing_date": "2024-01-17"
+  },
+  {
+   "funded_accounts": 35612000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2024Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000056/0000316709-24-000056.txt",
+   "filing_date": "2024-07-16"
+  },
+  {
+   "funded_accounts": 35982000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2024Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000066/0000316709-24-000066.txt",
+   "filing_date": "2024-10-15"
+  },
+  {
+   "funded_accounts": 36456000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2024Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/0000316709-25-000005.txt",
+   "filing_date": "2025-01-21"
+  },
+  {
+   "funded_accounts": 37011000,
+   "client_assets_mn": null,
+   "net_new_aum_mn": 137700.0,
+   "assets_basis": "total_client_assets",
+   "period": "2025Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000019/0000316709-25-000019.txt",
+   "filing_date": "2025-04-17"
+  },
+  {
+   "funded_accounts": 37476000,
+   "client_assets_mn": 10760000.0,
+   "net_new_aum_mn": 80300.0,
+   "assets_basis": "total_client_assets",
+   "period": "2025Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000033/0000316709-25-000033.txt",
+   "filing_date": "2025-07-18"
+  },
+  {
+   "funded_accounts": 37963000,
+   "client_assets_mn": 11590000.0,
+   "net_new_aum_mn": 137500.0,
+   "assets_basis": "total_client_assets",
+   "period": "2025Q3",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000046/0000316709-25-000046.txt",
+   "filing_date": "2025-10-16"
+  },
+  {
+   "funded_accounts": 38506000,
+   "client_assets_mn": 11900000.0,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2025Q4",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt",
+   "filing_date": "2026-01-21"
+  },
+  {
+   "funded_accounts": 39099000,
+   "client_assets_mn": 11770000.0,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2026Q1",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000016/0000316709-26-000016.txt",
+   "filing_date": "2026-04-16"
+  },
+  {
+   "funded_accounts": 39802000,
+   "client_assets_mn": 13080000.0,
+   "net_new_aum_mn": null,
+   "assets_basis": "total_client_assets",
+   "period": "2026Q2",
+   "period_type": "quarter",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000027/0000316709-26-000027.txt",
+   "filing_date": "2026-07-21"
+  }
+ ]
+}

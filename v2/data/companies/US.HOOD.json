@@ -1,0 +1,4907 @@
+{
+ "meta": {
+  "ticker": "US.HOOD",
+  "display": "Robinhood",
+  "display_en": "Robinhood Markets",
+  "industry": "broker",
+  "listing": "NASDAQ:HOOD",
+  "hk_listing": null,
+  "currency": "USD",
+  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T09:35:59+08:00",
+  "sources": [
+   "futu_openapi",
+   "SEC EDGAR 8-K exhibit 99.1 + S-1"
+  ],
+  "has_operational": true,
+  "operational_source": "SEC EDGAR 8-K exhibit 99.1 + S-1"
+ },
+ "annual": [
+  {
+   "p": "2019",
+   "revenue": 2.7753,
+   "cost": 0.932,
+   "gp": 1.8433,
+   "op": -1.0693,
+   "net": -1.0657,
+   "rd": 0.9493,
+   "sell": 1.2195,
+   "admin": 0.5211,
+   "epsBasic": -0.147144,
+   "epsDiluted": -0.147144,
+   "totalAssets": 39.444,
+   "totalEquity": -0.9705,
+   "operatingCf": 12.6008,
+   "freeCf": 12.4763,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 66.42,
+   "opMargin": -38.53,
+   "netMargin": -38.4,
+   "funded": 510.0,
+   "netNew": null,
+   "assets": 14.136,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm"
+  },
+  {
+   "p": "2020",
+   "revenue": 9.58,
+   "cost": 2.37,
+   "gp": 7.21,
+   "op": 0.13,
+   "net": 0.07,
+   "rd": 2.15,
+   "sell": 1.78,
+   "admin": 2.16,
+   "epsBasic": 0.004142,
+   "epsDiluted": 0.004142,
+   "totalAssets": 109.8847,
+   "totalEquity": -0.5532,
+   "operatingCf": 18.76,
+   "freeCf": 18.44,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.26,
+   "opMargin": 1.36,
+   "netMargin": 0.73,
+   "funded": 1250.0,
+   "netNew": 740.0,
+   "assets": 62.978,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm",
+   "netNewAum": 48.842,
+   "cac": 24.0
+  },
+  {
+   "p": "2021",
+   "revenue": 18.15,
+   "cost": 5.09,
+   "gp": 13.06,
+   "op": -16.41,
+   "net": -36.87,
+   "rd": 12.34,
+   "sell": 2.38,
+   "admin": 12.52,
+   "epsBasic": -7.49,
+   "epsDiluted": -7.49,
+   "totalAssets": 197.69,
+   "totalEquity": 72.93,
+   "operatingCf": -8.85,
+   "freeCf": -9.68,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 71.96,
+   "opMargin": -90.41,
+   "netMargin": -203.14,
+   "funded": 2270.0,
+   "netNew": 1020.0,
+   "assets": 98.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000022/0001783879-22-000022.txt",
+   "netNewAum": 35.022,
+   "cac": 23.0
+  },
+  {
+   "p": "2022",
+   "revenue": 13.58,
+   "cost": 5.88,
+   "gp": 7.7,
+   "op": -9.66,
+   "net": -10.28,
+   "rd": 8.78,
+   "sell": 0.73,
+   "admin": 6.52,
+   "epsBasic": -1.17,
+   "epsDiluted": -1.17,
+   "totalAssets": 233.37,
+   "totalEquity": 69.56,
+   "operatingCf": -8.52,
+   "freeCf": -9.09,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 56.7,
+   "opMargin": -71.13,
+   "netMargin": -75.7,
+   "funded": 2300.0,
+   "netNew": 30.0,
+   "assets": 62.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.8,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828023002760/0001628280-23-002760.txt",
+   "cac": 243.0
+  },
+  {
+   "p": "2023",
+   "revenue": 18.65,
+   "cost": 1.46,
+   "gp": 17.19,
+   "op": -5.36,
+   "net": -5.41,
+   "rd": 8.05,
+   "sell": 1.22,
+   "admin": 11.69,
+   "epsBasic": -0.61,
+   "epsDiluted": -0.61,
+   "totalAssets": 176.24,
+   "totalEquity": 66.96,
+   "operatingCf": 11.81,
+   "freeCf": 11.6,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 92.17,
+   "opMargin": -28.74,
+   "netMargin": -29.01,
+   "funded": 2340.0,
+   "netNew": 40.0,
+   "assets": 102.6,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 17.1,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000047/0001783879-24-000047.txt",
+   "cac": 305.0
+  },
+  {
+   "p": "2024",
+   "revenue": 29.51,
+   "cost": 6.07,
+   "gp": 23.44,
+   "op": 10.54,
+   "net": 14.11,
+   "rd": 8.18,
+   "sell": 2.31,
+   "admin": 1.32,
+   "epsBasic": 1.6,
+   "epsDiluted": 1.56,
+   "totalAssets": 261.87,
+   "totalEquity": 79.72,
+   "operatingCf": -1.57,
+   "freeCf": -2.07,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 79.43,
+   "opMargin": 35.72,
+   "netMargin": 47.81,
+   "funded": 2520.0,
+   "netNew": 180.0,
+   "assets": 193.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 50.5,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000045/0001783879-25-000045.txt",
+   "cac": 128.0
+  },
+  {
+   "p": "2025",
+   "revenue": 44.73,
+   "cost": 7.45,
+   "gp": 37.28,
+   "op": 20.94,
+   "net": 18.83,
+   "rd": 8.97,
+   "sell": 3.49,
+   "admin": 2.27,
+   "epsBasic": 2.12,
+   "epsDiluted": 2.05,
+   "totalAssets": 381.37,
+   "totalEquity": 91.51,
+   "operatingCf": 16.38,
+   "freeCf": 15.84,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 83.34,
+   "opMargin": 46.81,
+   "netMargin": 42.1,
+   "funded": 2700.0,
+   "netNew": 180.0,
+   "assets": 324.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 68.1,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000013/0001783879-26-000013.txt",
+   "cac": 194.0
+  }
+ ],
+ "quarterly": [
+  {
+   "p": "20Q1",
+   "revenue": 1.2755,
+   "cost": 0.4386,
+   "gp": 0.8369,
+   "op": -0.52,
+   "net": -0.525,
+   "rd": 0.3321,
+   "sell": 0.6992,
+   "admin": 0.1696,
+   "epsBasic": -0.072491,
+   "epsDiluted": -0.072491,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": 21.447,
+   "freeCf": 21.3626,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 65.61,
+   "opMargin": -40.77,
+   "netMargin": -41.16
+  },
+  {
+   "p": "20Q2",
+   "revenue": 2.4421,
+   "cost": 0.5525,
+   "gp": 1.8896,
+   "op": 0.5803,
+   "net": 0.5758,
+   "rd": 0.4497,
+   "sell": 0.426,
+   "admin": 0.2006,
+   "epsBasic": 0.031457,
+   "epsDiluted": 0.031457,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -0.8153,
+   "freeCf": -0.8936,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 77.38,
+   "opMargin": 23.76,
+   "netMargin": 23.58,
+   "funded": 720.0,
+   "netNew": null,
+   "assets": 19.22,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm"
+  },
+  {
+   "p": "20Q3",
+   "revenue": 2.6953,
+   "cost": 0.6362,
+   "gp": 2.0591,
+   "op": 0.5471,
+   "net": -0.1066,
+   "rd": 0.5549,
+   "sell": 0.363,
+   "admin": 0.2715,
+   "epsBasic": -0.01472,
+   "epsDiluted": -0.01472,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": -5.3361,
+   "freeCf": -5.4064,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 76.4,
+   "opMargin": 20.3,
+   "netMargin": -3.96
+  },
+  {
+   "p": "20Q4",
+   "revenue": 3.1671,
+   "cost": 0.747,
+   "gp": 2.4201,
+   "op": -0.4729,
+   "net": 0.1258,
+   "rd": 0.8133,
+   "sell": 0.2998,
+   "admin": 1.5059,
+   "epsBasic": 0.011845,
+   "epsDiluted": 0.011845,
+   "totalAssets": 109.8847,
+   "totalEquity": -0.5532,
+   "operatingCf": 3.4645,
+   "freeCf": 3.3774,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 76.41,
+   "opMargin": -14.93,
+   "netMargin": 3.97,
+   "funded": 1250.0,
+   "netNew": null,
+   "assets": 62.978,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828021013318/robinhoods-1.htm"
+  },
+  {
+   "p": "21Q1",
+   "revenue": 5.22,
+   "cost": 0.97,
+   "gp": 4.25,
+   "op": 0.58,
+   "net": -14.45,
+   "rd": 1.17,
+   "sell": 1.02,
+   "admin": 1.03,
+   "epsBasic": -1.995163,
+   "epsDiluted": -1.995163,
+   "totalAssets": 151.0449,
+   "totalEquity": -14.8519,
+   "operatingCf": -18.82,
+   "freeCf": -18.93,
+   "_src": {
+    "income": "openapi"
+   },
+   "grossMargin": 81.42,
+   "opMargin": 11.11,
+   "netMargin": -276.82
+  },
+  {
+   "p": "21Q2",
+   "revenue": 5.65,
+   "cost": 1.21,
+   "gp": 4.44,
+   "op": 0.64,
+   "net": -5.02,
+   "rd": 1.56,
+   "sell": 0.85,
+   "admin": 0.68,
+   "epsBasic": -0.600712,
+   "epsDiluted": -0.600712,
+   "totalAssets": 180.8858,
+   "totalEquity": -19.8476,
+   "operatingCf": 22.81,
+   "freeCf": 22.64,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 78.58,
+   "opMargin": 11.33,
+   "netMargin": -88.85,
+   "funded": 2250.0,
+   "netNew": null,
+   "assets": 102.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000028/0001783879-21-000028.txt"
+  },
+  {
+   "p": "21Q3",
+   "revenue": 3.65,
+   "cost": 1.39,
+   "gp": 2.26,
+   "op": -13.43,
+   "net": -13.17,
+   "rd": 6.79,
+   "sell": 0.35,
+   "admin": 7.95,
+   "epsBasic": -2.06,
+   "epsDiluted": -2.06,
+   "totalAssets": 193.1737,
+   "totalEquity": 73.8458,
+   "operatingCf": -10.09,
+   "freeCf": -10.4,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 61.92,
+   "opMargin": -367.95,
+   "netMargin": -360.82,
+   "funded": 2240.0,
+   "netNew": -10.0,
+   "assets": 95.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000050/0001783879-21-000050.txt",
+   "netNewAum": -7.0
+  },
+  {
+   "p": "21Q4",
+   "revenue": 3.63,
+   "cost": 1.45,
+   "gp": 2.18,
+   "op": -4.83,
+   "net": -4.23,
+   "rd": 2.82,
+   "sell": 0.23,
+   "admin": 3.49,
+   "epsBasic": -0.49,
+   "epsDiluted": -0.49,
+   "totalAssets": 197.69,
+   "totalEquity": 72.93,
+   "operatingCf": -2.75,
+   "freeCf": -2.99,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 60.06,
+   "opMargin": -133.06,
+   "netMargin": -116.53,
+   "funded": 2270.0,
+   "netNew": 30.0,
+   "assets": 98.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000022/0001783879-22-000022.txt",
+   "netNewAum": 3.0,
+   "cac": 77.0
+  },
+  {
+   "p": "22Q1",
+   "revenue": 2.99,
+   "cost": 1.46,
+   "gp": 1.53,
+   "op": -3.79,
+   "net": -3.92,
+   "rd": 2.68,
+   "sell": 0.18,
+   "admin": 2.02,
+   "epsBasic": -0.45,
+   "epsDiluted": -0.45,
+   "totalAssets": 188.72,
+   "totalEquity": 71.31,
+   "operatingCf": 4.37,
+   "freeCf": 4.16,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 51.17,
+   "opMargin": -126.76,
+   "netMargin": -131.1,
+   "funded": 2280.0,
+   "netNew": 10.0,
+   "assets": 93.1,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000088/0001783879-22-000088.txt",
+   "netNewAum": -4.9,
+   "cac": 180.0
+  },
+  {
+   "p": "22Q2",
+   "revenue": 3.18,
+   "cost": 1.42,
+   "gp": 1.76,
+   "op": -2.92,
+   "net": -2.95,
+   "rd": 2.45,
+   "sell": 0.18,
+   "admin": 1.62,
+   "epsBasic": -0.34,
+   "epsDiluted": -0.34,
+   "totalAssets": 245.48,
+   "totalEquity": 70.17,
+   "operatingCf": -12.63,
+   "freeCf": -12.75,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 55.35,
+   "opMargin": -91.82,
+   "netMargin": -92.77,
+   "funded": 2290.0,
+   "netNew": 10.0,
+   "assets": 64.2,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 5.2,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000162/0001783879-22-000162.txt",
+   "cac": 180.0
+  },
+  {
+   "p": "22Q3",
+   "revenue": 3.61,
+   "cost": 1.37,
+   "gp": 2.24,
+   "op": -1.27,
+   "net": -1.75,
+   "rd": 1.85,
+   "sell": 0.13,
+   "admin": 1.26,
+   "epsBasic": -0.2,
+   "epsDiluted": -0.2,
+   "totalAssets": 246.01,
+   "totalEquity": 69.54,
+   "operatingCf": -2.07,
+   "freeCf": -2.21,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 62.05,
+   "opMargin": -35.18,
+   "netMargin": -48.48,
+   "funded": 2290.0,
+   "netNew": 0.0,
+   "assets": 64.6,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 2.7,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387922000229/0001783879-22-000229.txt"
+  },
+  {
+   "p": "22Q4",
+   "revenue": 3.8,
+   "cost": 1.63,
+   "gp": 2.17,
+   "op": -1.56,
+   "net": -1.66,
+   "rd": 1.8,
+   "sell": 0.24,
+   "admin": 1.5,
+   "epsBasic": -0.19,
+   "epsDiluted": -0.19,
+   "totalAssets": 233.37,
+   "totalEquity": 69.56,
+   "operatingCf": 1.81,
+   "freeCf": 1.71,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 57.11,
+   "opMargin": -41.05,
+   "netMargin": -43.68,
+   "funded": 2300.0,
+   "netNew": 10.0,
+   "assets": 62.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.8,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000162828023002760/0001628280-23-002760.txt",
+   "cac": 240.0
+  },
+  {
+   "p": "23Q1",
+   "revenue": 4.41,
+   "cost": 1.14,
+   "gp": 3.27,
+   "op": -5.01,
+   "net": -5.11,
+   "rd": 1.99,
+   "sell": 0.2,
+   "admin": 5.9,
+   "epsBasic": -0.57,
+   "epsDiluted": -0.57,
+   "totalAssets": 277.85,
+   "totalEquity": 70.46,
+   "operatingCf": 8.28,
+   "freeCf": 8.23,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 74.15,
+   "opMargin": -113.61,
+   "netMargin": -115.87,
+   "funded": 2310.0,
+   "netNew": 10.0,
+   "assets": 78.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.4,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000116/0001783879-23-000116.txt",
+   "cac": 200.0
+  },
+  {
+   "p": "23Q2",
+   "revenue": 4.86,
+   "cost": 1.22,
+   "gp": 3.64,
+   "op": 0.2,
+   "net": 0.25,
+   "rd": 2.07,
+   "sell": 0.18,
+   "admin": 1.05,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": 286.6,
+   "totalEquity": 71.87,
+   "operatingCf": 3.7,
+   "freeCf": 3.66,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 74.9,
+   "opMargin": 4.12,
+   "netMargin": 5.14,
+   "funded": 2320.0,
+   "netNew": 10.0,
+   "assets": 89.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.1,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000173/0001783879-23-000173.txt",
+   "cac": 180.0
+  },
+  {
+   "p": "23Q3",
+   "revenue": 4.67,
+   "cost": 1.13,
+   "gp": 3.54,
+   "op": -0.73,
+   "net": -0.85,
+   "rd": 2.02,
+   "sell": 0.22,
+   "admin": 1.82,
+   "epsBasic": -0.09,
+   "epsDiluted": -0.09,
+   "totalAssets": 263.18,
+   "totalEquity": 65.74,
+   "operatingCf": -9.77,
+   "freeCf": -9.83,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.8,
+   "opMargin": -15.63,
+   "netMargin": -18.2,
+   "funded": 2330.0,
+   "netNew": 10.0,
+   "assets": 87.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.0,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000267/0001783879-23-000267.txt",
+   "cac": 220.0
+  },
+  {
+   "p": "23Q4",
+   "revenue": 4.71,
+   "cost": -2.03,
+   "gp": 6.74,
+   "op": 0.26,
+   "net": 0.3,
+   "rd": 1.97,
+   "sell": 0.62,
+   "admin": 2.84,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": 176.24,
+   "totalEquity": 66.96,
+   "operatingCf": 9.6,
+   "freeCf": 9.54,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 143.1,
+   "opMargin": 5.52,
+   "netMargin": 6.37,
+   "funded": 2340.0,
+   "netNew": 10.0,
+   "assets": 102.6,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 4.6,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000047/0001783879-24-000047.txt",
+   "cac": 620.0
+  },
+  {
+   "p": "24Q1",
+   "revenue": 6.18,
+   "cost": 1.16,
+   "gp": 5.02,
+   "op": 1.6,
+   "net": 1.57,
+   "rd": 1.96,
+   "sell": 0.58,
+   "admin": 0.65,
+   "epsBasic": 0.18,
+   "epsDiluted": 0.18,
+   "totalAssets": 460.88,
+   "totalEquity": 68.85,
+   "operatingCf": -6.23,
+   "freeCf": -6.32,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.23,
+   "opMargin": 25.89,
+   "netMargin": 25.4,
+   "funded": 2390.0,
+   "netNew": 50.0,
+   "assets": 129.6,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 11.2,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000144/0001783879-24-000144.txt",
+   "cac": 116.0
+  },
+  {
+   "p": "24Q2",
+   "revenue": 6.82,
+   "cost": 1.23,
+   "gp": 5.59,
+   "op": 1.89,
+   "net": 1.88,
+   "rd": 2.09,
+   "sell": 0.55,
+   "admin": 0.79,
+   "epsBasic": 0.21,
+   "epsDiluted": 0.21,
+   "totalAssets": 413.46,
+   "totalEquity": 71.22,
+   "operatingCf": 0.54,
+   "freeCf": 0.47,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.96,
+   "opMargin": 27.71,
+   "netMargin": 27.57,
+   "funded": 2420.0,
+   "netNew": 30.0,
+   "assets": 139.7,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 13.2,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000231/0001783879-24-000231.txt",
+   "cac": 183.0
+  },
+  {
+   "p": "24Q3",
+   "revenue": 6.37,
+   "cost": 1.21,
+   "gp": 5.16,
+   "op": 1.51,
+   "net": 1.5,
+   "rd": 2.05,
+   "sell": 0.47,
+   "admin": 0.82,
+   "epsBasic": 0.17,
+   "epsDiluted": 0.17,
+   "totalAssets": 432.45,
+   "totalEquity": 72.08,
+   "operatingCf": 18.12,
+   "freeCf": 17.93,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.0,
+   "opMargin": 23.7,
+   "netMargin": 23.55,
+   "funded": 2430.0,
+   "netNew": 10.0,
+   "assets": 152.2,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 10.0,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387924000295/0001783879-24-000295.txt",
+   "cac": 470.0
+  },
+  {
+   "p": "24Q4",
+   "revenue": 10.14,
+   "cost": 2.47,
+   "gp": 7.67,
+   "op": 5.56,
+   "net": 9.16,
+   "rd": 2.08,
+   "sell": 0.71,
+   "admin": -0.96,
+   "epsBasic": 1.04,
+   "epsDiluted": 1.01,
+   "totalAssets": 261.87,
+   "totalEquity": 79.72,
+   "operatingCf": -14.0,
+   "freeCf": -14.15,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 75.64,
+   "opMargin": 54.83,
+   "netMargin": 90.34,
+   "funded": 2520.0,
+   "netNew": 90.0,
+   "assets": 193.0,
+   "assetsBasis": "auc",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 16.1,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000045/0001783879-25-000045.txt",
+   "cac": 79.0
+  },
+  {
+   "p": "25Q1",
+   "revenue": 9.27,
+   "cost": 1.63,
+   "gp": 7.64,
+   "op": 3.7,
+   "net": 3.36,
+   "rd": 2.14,
+   "sell": 0.94,
+   "admin": 0.51,
+   "epsBasic": 0.38,
+   "epsDiluted": 0.37,
+   "totalAssets": 275.17,
+   "totalEquity": 79.53,
+   "operatingCf": 6.42,
+   "freeCf": 6.31,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 82.42,
+   "opMargin": 39.91,
+   "netMargin": 36.25,
+   "funded": 2580.0,
+   "netNew": 60.0,
+   "assets": 221.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 18.0,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000144/0001783879-25-000144.txt",
+   "cac": 157.0
+  },
+  {
+   "p": "25Q2",
+   "revenue": 9.89,
+   "cost": 1.8,
+   "gp": 8.09,
+   "op": 4.39,
+   "net": 3.86,
+   "rd": 2.14,
+   "sell": 0.86,
+   "admin": 0.32,
+   "epsBasic": 0.44,
+   "epsDiluted": 0.42,
+   "totalAssets": 353.24,
+   "totalEquity": 80.72,
+   "operatingCf": 35.09,
+   "freeCf": 34.91,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.8,
+   "opMargin": 44.39,
+   "netMargin": 39.03,
+   "funded": 2650.0,
+   "netNew": 70.0,
+   "assets": 279.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 13.8,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000250/0001783879-25-000250.txt",
+   "cac": 123.0
+  },
+  {
+   "p": "25Q3",
+   "revenue": 12.74,
+   "cost": 1.69,
+   "gp": 11.05,
+   "op": 6.35,
+   "net": 5.56,
+   "rd": 2.37,
+   "sell": 0.89,
+   "admin": 1.07,
+   "epsBasic": 0.63,
+   "epsDiluted": 0.61,
+   "totalAssets": 414.52,
+   "totalEquity": 85.67,
+   "operatingCf": -15.76,
+   "freeCf": -15.88,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 86.73,
+   "opMargin": 49.84,
+   "netMargin": 43.64,
+   "funded": 2680.0,
+   "netNew": 30.0,
+   "assets": 333.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 20.4,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387925000309/0001783879-25-000309.txt",
+   "cac": 297.0
+  },
+  {
+   "p": "25Q4",
+   "revenue": 12.83,
+   "cost": 3.01,
+   "gp": 9.82,
+   "op": 6.5,
+   "net": 6.05,
+   "rd": 2.32,
+   "sell": 0.8,
+   "admin": -0.31,
+   "epsBasic": 0.67,
+   "epsDiluted": 0.66,
+   "totalAssets": 381.37,
+   "totalEquity": 91.51,
+   "operatingCf": -9.37,
+   "freeCf": -9.5,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 76.54,
+   "opMargin": 50.66,
+   "netMargin": 47.16,
+   "funded": 2700.0,
+   "netNew": 20.0,
+   "assets": 324.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 15.9,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000013/0001783879-26-000013.txt",
+   "cac": 400.0
+  },
+  {
+   "p": "26Q1",
+   "revenue": 10.67,
+   "cost": 2.07,
+   "gp": 8.6,
+   "op": 4.11,
+   "net": 3.46,
+   "rd": 2.41,
+   "sell": 0.95,
+   "admin": 0.63,
+   "epsBasic": 0.39,
+   "epsDiluted": 0.38,
+   "totalAssets": 454.74,
+   "totalEquity": 96.88,
+   "operatingCf": 20.38,
+   "freeCf": 20.2,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 80.6,
+   "opMargin": 38.52,
+   "netMargin": 32.43,
+   "funded": 2740.0,
+   "netNew": 40.0,
+   "assets": 307.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 18.0,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000061/0001783879-26-000061.txt",
+   "cac": 238.0
+  },
+  {
+   "p": "26Q2",
+   "revenue": 13.08,
+   "cost": 2.36,
+   "gp": 10.72,
+   "op": 5.74,
+   "net": 5.73,
+   "rd": 2.56,
+   "sell": 0.89,
+   "admin": 0.7,
+   "epsBasic": 0.62,
+   "epsDiluted": 0.62,
+   "totalAssets": 565.5,
+   "totalEquity": 95.41,
+   "operatingCf": 7.2,
+   "freeCf": 6.96,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "grossMargin": 81.96,
+   "opMargin": 43.88,
+   "netMargin": 43.81,
+   "funded": 2840.0,
+   "netNew": 100.0,
+   "assets": 369.0,
+   "assetsBasis": "total_platform_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 21.7,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000113/0001783879-26-000113.txt",
+   "cac": 89.0
+  }
+ ],
+ "valuation": {
+  "pe": {
+   "current": 48.566,
+   "average": 47.878,
+   "minus1sd": 36.743,
+   "plus1sd": 59.013,
+   "percentile": 58.8,
+   "forward": 45.884,
+   "history": [
+    {
+     "d": null,
+     "v": 52.807,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.177,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 52.238,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.395,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 59.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 60.152,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 59.624,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 59.771,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 58.39,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 58.289,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 59.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 60.223,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 61.375,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 63.34,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 63.395,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 64.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 64.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 62.258,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 61.817,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 69.401,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 72.68,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 70.629,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 73.959,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 75.467,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 73.228,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 73.604,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 76.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 77.39,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 70.538,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 71.411,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 68.502,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 68.096,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 66.72,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 65.944,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 68.934,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 66.923,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 64.578,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 68.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 70.959,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 74.04,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 74.238,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 73.502,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 70.086,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 74.507,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 74.659,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 69.441,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 59.366,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 52.95,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.316,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 56.616,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 55.408,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.637,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.041,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.233,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.254,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.708,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.904,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 53.416,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 53.537,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.35,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 52.479,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 55.683,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 57.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.979,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 56.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 56.545,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 56.525,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.408,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.791,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.025,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.75,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.25,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.816,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.562,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.987,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.1,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.183,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.22,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.929,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.104,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.004,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.35,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.708,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.737,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.079,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.1,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.979,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.308,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.133,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.27,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.579,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.583,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 43.85,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 43.083,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.183,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.45,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.279,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.591,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.066,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.666,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.034,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.692,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.058,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.687,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.902,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.126,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.014,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.756,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.0,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.429,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.107,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.102,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.297,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.604,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.707,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.307,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.385,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.131,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.8,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.736,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.731,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.175,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.58,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.697,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.385,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.317,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.204,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.785,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.804,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.2,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.609,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.039,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.975,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.039,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.204,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.96,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.58,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.595,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.16,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 43.136,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.321,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.951,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.034,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.563,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.383,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.757,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.16,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.393,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.373,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.393,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.213,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.995,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.257,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.174,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.446,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.451,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.0,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.854,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.747,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.004,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.184,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.776,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.796,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.878,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.033,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.281,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.665,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 44.771,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.237,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.631,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 46.946,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 52.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.315,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.121,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.179,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.373,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.907,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.432,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.679,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 52.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.723,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 57.063,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 55.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 55.878,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 54.354,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 53.33,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 55.072,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 56.087,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.466,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 51.631,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 50.718,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.31,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 46.072,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 46.432,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 43.611,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.318,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 38.3,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 39.973,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.061,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.137,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.278,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.823,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.761,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 41.995,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 43.969,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.283,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.588,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 40.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 42.079,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 47.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 45.849,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 49.597,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 48.566,
+     "ind": null
+    }
+   ]
+  },
+  "pb": {
+   "current": 10.409,
+   "average": 10.5,
+   "minus1sd": 7.716,
+   "plus1sd": 13.284,
+   "percentile": 52.8,
+   "forward": null,
+   "history": [
+    {
+     "d": null,
+     "v": 11.453,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.102,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.099,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.329,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.147,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.912,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.046,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.931,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.664,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.642,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.923,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.061,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.311,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.737,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.749,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.894,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.96,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.503,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.407,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.052,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.763,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.318,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.04,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.61,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.785,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.298,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.488,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.857,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.769,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.47,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.302,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.951,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.515,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.006,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.39,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.058,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.101,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.941,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.2,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.158,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.192,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.061,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.945,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.338,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.683,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.262,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.848,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.958,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.756,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.858,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.172,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.997,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.402,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.148,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.262,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.13,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.456,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.486,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.22,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.027,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.388,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.85,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.244,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.239,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.95,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.543,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.098,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.297,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.737,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.844,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.62,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.641,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.399,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.326,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.118,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.871,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.092,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.774,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.277,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.099,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.335,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.62,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 12.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.582,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.413,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.103,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.117,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.152,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.231,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.046,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.853,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.626,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.441,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.437,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.139,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.628,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.693,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.688,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.491,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.439,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.416,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.451,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.497,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.07,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.229,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.636,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.471,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.76,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.493,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.096,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.593,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.816,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.735,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.751,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.498,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.229,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.418,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.619,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.377,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.304,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.982,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.14,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.804,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.145,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.929,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.503,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.418,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.906,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.786,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.873,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.86,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.907,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.059,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.79,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.601,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.554,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.99,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.513,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.71,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.233,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.349,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.274,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.087,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.879,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.117,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.396,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.443,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.638,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.37,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.443,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.563,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.416,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.797,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.453,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.454,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.165,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.335,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.115,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.159,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.197,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.767,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.518,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.005,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.968,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.217,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.093,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.344,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.004,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.481,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.344,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.165,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.45,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.214,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.391,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.031,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.839,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.498,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.892,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.358,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.909,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.122,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.819,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.615,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.962,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 11.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.244,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.658,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.593,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.277,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.095,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.17,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.242,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.681,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.212,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.567,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.868,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.801,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.602,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.847,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.964,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.951,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.001,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.424,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.062,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.128,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.68,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.082,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.019,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.255,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 9.827,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.63,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.294,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 10.409,
+     "ind": null
+    }
+   ]
+  },
+  "ps": {
+   "current": 20.008,
+   "average": 21.873,
+   "minus1sd": 15.197,
+   "plus1sd": 28.548,
+   "percentile": 50.4,
+   "forward": 16.803,
+   "history": [
+    {
+     "d": null,
+     "v": 25.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.123,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.118,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.638,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.225,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.522,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.263,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.335,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.658,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.608,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.243,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.557,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.123,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.087,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.114,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.441,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.556,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.34,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.062,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.665,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.299,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.039,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.94,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.587,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 37.983,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.62,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 35.048,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.621,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.421,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.746,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.832,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 32.846,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 31.695,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 33.466,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.436,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.398,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.568,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 36.643,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 34.082,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 30.457,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.18,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.063,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.442,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.993,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.201,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.804,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.447,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.273,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.717,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.95,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.719,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.42,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 27.482,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.359,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.584,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.319,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 28.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.18,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 29.016,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.389,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.559,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.652,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.538,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.768,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.059,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.955,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.173,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.717,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.76,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.266,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.693,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.642,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.359,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.03,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.018,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.68,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.654,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.136,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.717,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.596,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.602,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.258,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.655,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.725,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.883,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.886,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.509,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.116,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.654,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.277,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.623,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.243,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.545,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.714,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.514,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.207,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.711,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.33,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.308,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.201,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.155,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.226,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.319,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.447,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.771,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.604,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.991,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.266,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.856,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.311,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.546,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.213,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.516,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.971,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.806,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.838,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.321,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.771,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.158,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.568,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.926,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.904,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.6,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.159,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.288,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.115,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.948,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.867,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.045,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.018,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.457,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.113,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.926,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.425,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.575,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.48,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.265,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.371,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.396,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.798,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.824,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.906,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 13.898,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.228,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.379,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.943,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.037,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.431,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.037,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.769,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.279,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.982,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.753,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.058,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.476,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.82,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.375,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.463,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 14.88,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.408,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.711,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.209,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.172,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.242,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.097,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.6,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.352,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.858,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.004,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.191,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.878,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.635,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.155,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.246,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.265,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.878,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.575,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.209,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.006,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.946,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.039,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.162,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.47,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.857,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.445,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.146,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.554,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.696,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.513,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.38,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.762,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.395,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.829,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.527,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.671,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.107,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.403,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.785,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 15.778,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.468,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.046,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.536,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.006,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.205,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.301,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.114,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.42,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.545,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.685,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.458,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.336,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.711,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.889,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.433,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.786,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.008,
+     "ind": null
+    }
+   ]
+  }
+ },
+ "efficiency": [
+  {
+   "period": "2025/FY",
+   "employees": 2900,
+   "incomePerCapita": 1542413.7931,
+   "netProfitPerCapita": 649310.3448
+  },
+  {
+   "period": "2024/FY",
+   "employees": 2300,
+   "incomePerCapita": 1283043.4782,
+   "netProfitPerCapita": 613478.2608
+  },
+  {
+   "period": "2023/FY",
+   "employees": 2200,
+   "incomePerCapita": 847727.2727,
+   "netProfitPerCapita": -245909.0909
+  },
+  {
+   "period": "2022/FY",
+   "employees": 2300,
+   "incomePerCapita": 590434.7826,
+   "netProfitPerCapita": -446956.5217
+  },
+  {
+   "period": "2021/FY",
+   "employees": 3800,
+   "incomePerCapita": 477631.5789,
+   "netProfitPerCapita": -970263.1578
+  }
+ ]
+}

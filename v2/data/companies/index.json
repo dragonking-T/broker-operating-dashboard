@@ -1,0 +1,41 @@
+{
+ "default": "US.FUTU",
+ "generated_at": "2026-08-31T09:35:59+08:00",
+ "companies": [
+  {
+   "ticker": "US.FUTU",
+   "display": "富途控股",
+   "industry": "broker",
+   "listing": "NASDAQ:FUTU",
+   "has_operational": true
+  },
+  {
+   "ticker": "US.TIGR",
+   "display": "老虎证券",
+   "industry": "broker",
+   "listing": "NASDAQ:TIGR",
+   "has_operational": true
+  },
+  {
+   "ticker": "US.IBKR",
+   "display": "盈透证券",
+   "industry": "broker",
+   "listing": "NASDAQ:IBKR",
+   "has_operational": true
+  },
+  {
+   "ticker": "US.HOOD",
+   "display": "Robinhood",
+   "industry": "broker",
+   "listing": "NASDAQ:HOOD",
+   "has_operational": true
+  },
+  {
+   "ticker": "US.SCHW",
+   "display": "嘉信理财",
+   "industry": "broker_bank",
+   "listing": "NYSE:SCHW",
+   "has_operational": true
+  }
+ ]
+}

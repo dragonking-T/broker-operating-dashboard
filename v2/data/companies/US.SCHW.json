@@ -1,0 +1,8634 @@
+{
+ "meta": {
+  "ticker": "US.SCHW",
+  "display": "嘉信理财",
+  "display_en": "Charles Schwab",
+  "industry": "broker_bank",
+  "listing": "NYSE:SCHW",
+  "hk_listing": null,
+  "currency": "USD",
+  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T09:35:59+08:00",
+  "sources": [
+   "futu_openapi",
+   "SEC EDGAR 8-K exhibit 99.1"
+  ],
+  "has_operational": true,
+  "operational_source": "SEC EDGAR 8-K exhibit 99.1"
+ },
+ "annual": [
+  {
+   "p": "1987",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.082,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "1988",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.074,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "1989",
+   "revenue": 3.459,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.189,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 5.46
+  },
+  {
+   "p": "1990",
+   "revenue": 3.874,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.168,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 4.34
+  },
+  {
+   "p": "1991",
+   "revenue": 5.695,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.495,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 8.69
+  },
+  {
+   "p": "1992",
+   "revenue": 7.495,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.812,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.83
+  },
+  {
+   "p": "1993",
+   "revenue": 9.65,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.177,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.09,
+   "epsDiluted": 0.09,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.2
+  },
+  {
+   "p": "1994",
+   "revenue": 10.646,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.353,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.078519,
+   "epsDiluted": 0.076049,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.71
+  },
+  {
+   "p": "1995",
+   "revenue": 14.199,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.726,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.143704,
+   "epsDiluted": 0.143704,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.16
+  },
+  {
+   "p": "1996",
+   "revenue": 18.509,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.338,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.19,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.63
+  },
+  {
+   "p": "1997",
+   "revenue": 22.988,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.703,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.23,
+   "epsDiluted": 0.22,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.76
+  },
+  {
+   "p": "1998",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.485,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.293333,
+   "epsDiluted": 0.28,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "1999",
+   "revenue": 44.86,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 6.66,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.51,
+   "epsDiluted": 0.49,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.85
+  },
+  {
+   "p": "2000",
+   "revenue": 57.88,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 7.18,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.53,
+   "epsDiluted": 0.51,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.4,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 57.8765
+  },
+  {
+   "p": "2001",
+   "revenue": 42.92,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.99,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.14,
+   "epsDiluted": 0.14,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 4.64,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 43.27
+  },
+  {
+   "p": "2002",
+   "revenue": 40.91,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.09,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.08,
+   "epsDiluted": 0.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 2.66,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 41.35
+  },
+  {
+   "p": "2003",
+   "revenue": 40.87,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.72,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.35,
+   "epsDiluted": 0.35,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.55,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 40.7
+  },
+  {
+   "p": "2004",
+   "revenue": 42.02,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.86,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.21,
+   "epsDiluted": 0.21,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 6.81,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 50.07
+  },
+  {
+   "p": "2005",
+   "revenue": 36.19,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 7.25,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.56,
+   "epsDiluted": 0.55,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 20.03,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 43.77
+  },
+  {
+   "p": "2006",
+   "revenue": 43.09,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 12.27,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.97,
+   "epsDiluted": 0.95,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 28.48,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 42.05
+  },
+  {
+   "p": "2007",
+   "revenue": 49.94,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 24.07,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.99,
+   "epsDiluted": 1.97,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 48.2
+  },
+  {
+   "p": "2008",
+   "revenue": 52.11,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 12.12,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.06,
+   "epsDiluted": 1.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.26,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 51.5
+  },
+  {
+   "p": "2009",
+   "revenue": 41.08,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 7.87,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.68,
+   "epsDiluted": 0.68,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.16,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 41.93
+  },
+  {
+   "p": "2010",
+   "revenue": 42.75,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.54,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.38,
+   "epsDiluted": 0.38,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.62,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 40.76
+  },
+  {
+   "p": "2011",
+   "revenue": 47.09,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 8.64,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.7,
+   "epsDiluted": 0.7,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.35,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 46.91
+  },
+  {
+   "p": "2012",
+   "revenue": 48.99,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.28,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.69,
+   "epsDiluted": 0.69,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.94,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 48.83
+  },
+  {
+   "p": "2013",
+   "revenue": 54.34,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 10.71,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.78,
+   "epsDiluted": 0.78,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.71,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 54.35
+  },
+  {
+   "p": "2014",
+   "revenue": 60.54,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 13.21,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.96,
+   "epsDiluted": 0.95,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 21.82,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 60.58
+  },
+  {
+   "p": "2015",
+   "revenue": 63.69,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 14.47,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.04,
+   "epsDiluted": 1.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.72,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 63.8
+  },
+  {
+   "p": "2016",
+   "revenue": 74.78,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 18.89,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.32,
+   "epsDiluted": 1.31,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 25.26,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 74.73
+  },
+  {
+   "p": "2017",
+   "revenue": 86.18,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 23.54,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.63,
+   "epsDiluted": 1.61,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 27.31,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 84.39
+  },
+  {
+   "p": "2018",
+   "revenue": 101.32,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 35.07,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 2.47,
+   "epsDiluted": 2.45,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.61,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 99.43
+  },
+  {
+   "p": "2019",
+   "revenue": 107.21,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 37.04,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 2.69,
+   "epsDiluted": 2.67,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.55,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 107.21
+  },
+  {
+   "p": "2020",
+   "revenue": 116.91,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 32.99,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 2.13,
+   "epsDiluted": 2.12,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 28.22,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 116.91
+  },
+  {
+   "p": "2021",
+   "revenue": 185.2,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 58.55,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 2.84,
+   "epsDiluted": 2.83,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 31.61,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 185.2,
+   "funded": 3316.5,
+   "netNew": null,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt"
+  },
+  {
+   "p": "2022",
+   "revenue": 207.62,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 71.83,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 3.52,
+   "epsDiluted": 3.5,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.6,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 207.62
+  },
+  {
+   "p": "2023",
+   "revenue": 188.37,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 50.67,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 2.55,
+   "epsDiluted": 2.54,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 26.9,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 188.37
+  },
+  {
+   "p": "2024",
+   "revenue": 196.06,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 59.42,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 3.0,
+   "epsDiluted": 2.99,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 30.31,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 196.06
+  },
+  {
+   "p": "2025",
+   "revenue": 239.21,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 88.52,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 4.67,
+   "epsDiluted": 4.65,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 37.01,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 239.21,
+   "funded": 3850.6,
+   "netNew": null,
+   "assets": 11900.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt"
+  }
+ ],
+ "quarterly": [
+  {
+   "p": "00Q1",
+   "revenue": 15.71,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.84,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.23,
+   "epsDiluted": 0.22,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.08
+  },
+  {
+   "p": "00Q2",
+   "revenue": 14.03,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.37,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.09,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 9.76,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.0453
+  },
+  {
+   "p": "00Q3",
+   "revenue": 13.23,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.42,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.1,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.73,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.2257
+  },
+  {
+   "p": "00Q4",
+   "revenue": 13.35,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.39,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.1,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.41,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.3492
+  },
+  {
+   "p": "01Q1",
+   "revenue": 12.0,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.97,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 8.08,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 0.012
+  },
+  {
+   "p": "01Q2",
+   "revenue": 10.71,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 9.52,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 22.7
+  },
+  {
+   "p": "01Q3",
+   "revenue": 10.23,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.13,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 1.27,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.97
+  },
+  {
+   "p": "01Q4",
+   "revenue": 9.98,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": -0.13,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": -0.01,
+   "epsDiluted": -0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": -1.3,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.59
+  },
+  {
+   "p": "02Q1",
+   "revenue": 10.59,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.94,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 8.88,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.59
+  },
+  {
+   "p": "02Q2",
+   "revenue": 10.37,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.98,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 9.45,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.49
+  },
+  {
+   "p": "02Q3",
+   "revenue": 10.31,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": -0.04,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.0,
+   "epsDiluted": 0.0,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": -0.39,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.31
+  },
+  {
+   "p": "02Q4",
+   "revenue": 9.52,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": -0.79,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": -0.06,
+   "epsDiluted": -0.06,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": -8.3,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.96
+  },
+  {
+   "p": "03Q1",
+   "revenue": 9.0,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.71,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 7.89,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.0
+  },
+  {
+   "p": "03Q2",
+   "revenue": 10.18,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.26,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.09,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.38,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.18
+  },
+  {
+   "p": "03Q3",
+   "revenue": 10.51,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.27,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.09,
+   "epsDiluted": 0.09,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.08,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.51
+  },
+  {
+   "p": "03Q4",
+   "revenue": 11.18,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.48,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.11,
+   "epsDiluted": 0.11,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.24,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.01
+  },
+  {
+   "p": "04Q1",
+   "revenue": 11.08,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.61,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.12,
+   "epsDiluted": 0.12,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.53,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.88
+  },
+  {
+   "p": "04Q2",
+   "revenue": 10.34,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.13,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.08,
+   "epsDiluted": 0.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.93,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.01
+  },
+  {
+   "p": "04Q3",
+   "revenue": 10.0,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": -0.41,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": -0.03,
+   "epsDiluted": -0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": -4.1,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.67
+  },
+  {
+   "p": "04Q4",
+   "revenue": 10.6,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.53,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.04,
+   "epsDiluted": 0.04,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 5.0,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 19.24
+  },
+  {
+   "p": "05Q1",
+   "revenue": 10.59,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.45,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.11,
+   "epsDiluted": 0.11,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.69,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.44
+  },
+  {
+   "p": "05Q2",
+   "revenue": 10.87,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.86,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.14,
+   "epsDiluted": 0.14,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 17.11,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.53
+  },
+  {
+   "p": "05Q3",
+   "revenue": 11.38,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.07,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.16,
+   "epsDiluted": 0.16,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.19,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.23
+  },
+  {
+   "p": "05Q4",
+   "revenue": 3.35,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.87,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.15,
+   "epsDiluted": 0.14,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 55.82,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.57
+  },
+  {
+   "p": "06Q1",
+   "revenue": 10.54,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.43,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.19,
+   "epsDiluted": 0.19,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.06,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.63
+  },
+  {
+   "p": "06Q2",
+   "revenue": 10.93,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.51,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.19,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.96,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.88
+  },
+  {
+   "p": "06Q3",
+   "revenue": 10.66,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.66,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.21,
+   "epsDiluted": 0.21,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 24.95
+  },
+  {
+   "p": "06Q4",
+   "revenue": 10.96,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.67,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.37,
+   "epsDiluted": 0.36,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 42.61
+  },
+  {
+   "p": "07Q1",
+   "revenue": 11.53,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.73,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.22,
+   "epsDiluted": 0.22,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.68,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.29
+  },
+  {
+   "p": "07Q2",
+   "revenue": 12.05,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.92,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.24,
+   "epsDiluted": 0.23,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 24.23,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.81
+  },
+  {
+   "p": "07Q3",
+   "revenue": 12.91,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 15.34,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.29,
+   "epsDiluted": 1.28,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 118.82
+  },
+  {
+   "p": "07Q4",
+   "revenue": 13.45,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.08,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.28,
+   "epsDiluted": 0.28,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.9
+  },
+  {
+   "p": "08Q1",
+   "revenue": 13.07,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.05,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.27,
+   "epsDiluted": 0.26,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.34,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.03
+  },
+  {
+   "p": "08Q2",
+   "revenue": 13.08,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.95,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.26,
+   "epsDiluted": 0.26,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.55,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.05
+  },
+  {
+   "p": "08Q3",
+   "revenue": 12.95,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.04,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.26,
+   "epsDiluted": 0.26,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.47
+  },
+  {
+   "p": "08Q4",
+   "revenue": 13.01,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.08,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.27,
+   "epsDiluted": 0.27,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.67
+  },
+  {
+   "p": "09Q1",
+   "revenue": 11.25,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.18,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.19,
+   "epsDiluted": 0.19,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.38,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.11
+  },
+  {
+   "p": "09Q2",
+   "revenue": 10.98,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.05,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.18,
+   "epsDiluted": 0.18,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.67,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.85
+  },
+  {
+   "p": "09Q3",
+   "revenue": 10.22,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.0,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.17,
+   "epsDiluted": 0.17,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.57,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.11
+  },
+  {
+   "p": "09Q4",
+   "revenue": 8.63,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.64,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.14,
+   "epsDiluted": 0.14,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.0,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.86
+  },
+  {
+   "p": "10Q1",
+   "revenue": 10.0,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.06,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.0,
+   "epsDiluted": 0.0,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 0.6,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.78
+  },
+  {
+   "p": "10Q2",
+   "revenue": 10.89,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.05,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.17,
+   "epsDiluted": 0.17,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.82,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.8
+  },
+  {
+   "p": "10Q3",
+   "revenue": 10.69,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.24,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.1,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.6,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 10.63
+  },
+  {
+   "p": "10Q4",
+   "revenue": 11.17,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.19,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.1,
+   "epsDiluted": 0.1,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.65,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 9.55
+  },
+  {
+   "p": "11Q1",
+   "revenue": 12.18,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.43,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.2,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.95,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.11
+  },
+  {
+   "p": "11Q2",
+   "revenue": 11.93,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.38,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.2,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.95,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.9
+  },
+  {
+   "p": "11Q3",
+   "revenue": 12.02,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.2,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.18,
+   "epsDiluted": 0.18,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 18.3,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.81
+  },
+  {
+   "p": "11Q4",
+   "revenue": 10.96,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.63,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.12,
+   "epsDiluted": 0.12,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.87,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.13
+  },
+  {
+   "p": "12Q1",
+   "revenue": 11.89,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.95,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.15,
+   "epsDiluted": 0.15,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 16.4,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.89
+  },
+  {
+   "p": "12Q2",
+   "revenue": 12.87,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.75,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.2,
+   "epsDiluted": 0.2,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 21.37,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.83
+  },
+  {
+   "p": "12Q3",
+   "revenue": 12.06,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.47,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.19,
+   "epsDiluted": 0.19,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 20.48,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 11.96
+  },
+  {
+   "p": "12Q4",
+   "revenue": 12.17,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.11,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.15,
+   "epsDiluted": 0.15,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 17.34,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.15
+  },
+  {
+   "p": "13Q1",
+   "revenue": 12.96,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.06,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.15,
+   "epsDiluted": 0.15,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 15.9,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 12.9
+  },
+  {
+   "p": "13Q2",
+   "revenue": 13.36,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.56,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.18,
+   "epsDiluted": 0.18,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.16,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.37
+  },
+  {
+   "p": "13Q3",
+   "revenue": 13.69,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 2.9,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.22,
+   "epsDiluted": 0.22,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 21.18,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 13.73
+  },
+  {
+   "p": "13Q4",
+   "revenue": 14.33,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.19,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.23,
+   "epsDiluted": 0.23,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.26,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.35
+  },
+  {
+   "p": "14Q1",
+   "revenue": 14.79,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.26,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.24,
+   "epsDiluted": 0.24,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.04,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.78
+  },
+  {
+   "p": "14Q2",
+   "revenue": 14.71,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.24,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.23,
+   "epsDiluted": 0.23,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.03,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 14.78
+  },
+  {
+   "p": "14Q3",
+   "revenue": 15.5,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.21,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.24,
+   "epsDiluted": 0.24,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 20.71,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 15.51
+  },
+  {
+   "p": "14Q4",
+   "revenue": 15.54,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.5,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.25,
+   "epsDiluted": 0.25,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.52,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 15.51
+  },
+  {
+   "p": "15Q1",
+   "revenue": 15.22,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.22,
+   "epsDiluted": 0.22,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 19.84,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 15.26
+  },
+  {
+   "p": "15Q2",
+   "revenue": 15.64,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.53,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.25,
+   "epsDiluted": 0.25,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 22.57,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 15.64
+  },
+  {
+   "p": "15Q3",
+   "revenue": 15.92,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 3.76,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.28,
+   "epsDiluted": 0.28,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.62,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 15.92
+  },
+  {
+   "p": "15Q4",
+   "revenue": 16.91,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.16,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.29,
+   "epsDiluted": 0.28,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 24.6,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 17.02
+  },
+  {
+   "p": "16Q1",
+   "revenue": 17.66,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.12,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.3,
+   "epsDiluted": 0.29,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.33
+  },
+  {
+   "p": "16Q2",
+   "revenue": 18.26,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 4.52,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.31,
+   "epsDiluted": 0.3,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 24.75
+  },
+  {
+   "p": "16Q3",
+   "revenue": 19.09,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 5.03,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.36,
+   "epsDiluted": 0.35,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 26.35
+  },
+  {
+   "p": "16Q4",
+   "revenue": 19.77,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 5.22,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.36,
+   "epsDiluted": 0.36,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 26.4
+  },
+  {
+   "p": "17Q1",
+   "revenue": 20.81,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 5.64,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.39,
+   "epsDiluted": 0.39,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 27.1
+  },
+  {
+   "p": "17Q2",
+   "revenue": 21.3,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 5.75,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.4,
+   "epsDiluted": 0.39,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 27.0
+  },
+  {
+   "p": "17Q3",
+   "revenue": 21.65,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 6.18,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.43,
+   "epsDiluted": 0.42,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 28.55
+  },
+  {
+   "p": "17Q4",
+   "revenue": 22.42,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 5.97,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.41,
+   "epsDiluted": 0.41,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 26.63
+  },
+  {
+   "p": "18Q1",
+   "revenue": 23.98,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 7.83,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.55,
+   "epsDiluted": 0.55,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 32.65
+  },
+  {
+   "p": "18Q2",
+   "revenue": 24.86,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 8.66,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.6,
+   "epsDiluted": 0.6,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.84
+  },
+  {
+   "p": "18Q3",
+   "revenue": 25.79,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.23,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.66,
+   "epsDiluted": 0.65,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 35.79
+  },
+  {
+   "p": "18Q4",
+   "revenue": 26.69,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.35,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.66,
+   "epsDiluted": 0.65,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 35.03
+  },
+  {
+   "p": "19Q1",
+   "revenue": 27.23,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.64,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.69,
+   "epsDiluted": 0.69,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 35.4
+  },
+  {
+   "p": "19Q2",
+   "revenue": 26.81,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.37,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.67,
+   "epsDiluted": 0.66,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.95
+  },
+  {
+   "p": "19Q3",
+   "revenue": 27.11,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 9.51,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.7,
+   "epsDiluted": 0.7,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 35.08
+  },
+  {
+   "p": "19Q4",
+   "revenue": 26.06,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 8.52,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.62,
+   "epsDiluted": 0.62,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 32.69
+  },
+  {
+   "p": "20Q1",
+   "revenue": 26.17,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 7.95,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.59,
+   "epsDiluted": 0.58,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 30.38
+  },
+  {
+   "p": "20Q2",
+   "revenue": 24.5,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 6.71,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.48,
+   "epsDiluted": 0.48,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 27.39,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 24.5
+  },
+  {
+   "p": "20Q3",
+   "revenue": 24.48,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 6.98,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.48,
+   "epsDiluted": 0.48,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 28.51,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 24.48
+  },
+  {
+   "p": "20Q4",
+   "revenue": 41.76,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 11.35,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.57,
+   "epsDiluted": 0.57,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 27.18,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 41.76
+  },
+  {
+   "p": "21Q1",
+   "revenue": 47.15,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 14.84,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.74,
+   "epsDiluted": 0.73,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 31.47,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 47.15
+  },
+  {
+   "p": "21Q2",
+   "revenue": 45.27,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 12.65,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.59,
+   "epsDiluted": 0.59,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 27.94,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 45.27,
+   "funded": 3226.5,
+   "netNew": null,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000057/0000316709-21-000057.txt"
+  },
+  {
+   "p": "21Q3",
+   "revenue": 45.7,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 15.26,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.74,
+   "epsDiluted": 0.74,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 33.39,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 45.7,
+   "funded": 3267.5,
+   "netNew": 41.0,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000072/0000316709-21-000072.txt"
+  },
+  {
+   "p": "21Q4",
+   "revenue": 47.08,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 15.8,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.77,
+   "epsDiluted": 0.76,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 33.56,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 47.08,
+   "funded": 3316.5,
+   "netNew": 49.0,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt"
+  },
+  {
+   "p": "22Q1",
+   "revenue": 46.72,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 14.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.67,
+   "epsDiluted": 0.67,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 30.01,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 46.72,
+   "funded": 3389.6,
+   "netNew": 73.1,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000025/0000316709-22-000025.txt"
+  },
+  {
+   "p": "22Q2",
+   "revenue": 50.93,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 17.93,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.87,
+   "epsDiluted": 0.87,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 35.21,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 50.93,
+   "funded": null,
+   "netNew": null,
+   "assets": 6600.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000032/0000316709-22-000032.txt"
+  },
+  {
+   "p": "22Q3",
+   "revenue": 55.0,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 20.2,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.0,
+   "epsDiluted": 0.99,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 36.73,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 55.0
+  },
+  {
+   "p": "22Q4",
+   "revenue": 54.97,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 19.68,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.98,
+   "epsDiluted": 0.97,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 35.8,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 54.97
+  },
+  {
+   "p": "23Q1",
+   "revenue": 51.16,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 16.03,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.84,
+   "epsDiluted": 0.83,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 31.33,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 51.16,
+   "funded": 3412.0,
+   "netNew": null,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000022/0000316709-23-000022.txt"
+  },
+  {
+   "p": "23Q2",
+   "revenue": 46.56,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 12.94,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.64,
+   "epsDiluted": 0.64,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 27.79,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 46.56,
+   "funded": 3438.2,
+   "netNew": 26.2,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000033/0000316709-23-000033.txt"
+  },
+  {
+   "p": "23Q3",
+   "revenue": 46.06,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 11.25,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.56,
+   "epsDiluted": 0.56,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 24.42,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 46.06,
+   "funded": 3483.8,
+   "netNew": 45.6,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000011/0000316709-24-000011.txt"
+  },
+  {
+   "p": "23Q4",
+   "revenue": 44.59,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 10.45,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.51,
+   "epsDiluted": 0.51,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 23.44,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 44.59
+  },
+  {
+   "p": "24Q1",
+   "revenue": 47.44,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 13.62,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.69,
+   "epsDiluted": 0.68,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 28.71,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 47.4,
+   "funded": 3561.2,
+   "netNew": null,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000056/0000316709-24-000056.txt"
+  },
+  {
+   "p": "24Q2",
+   "revenue": 46.9,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 13.32,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.66,
+   "epsDiluted": 0.66,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 28.4,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 46.9,
+   "funded": 3598.2,
+   "netNew": 37.0,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000066/0000316709-24-000066.txt"
+  },
+  {
+   "p": "24Q3",
+   "revenue": 48.47,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 14.08,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.71,
+   "epsDiluted": 0.71,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 29.05,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 48.47,
+   "funded": 3645.6,
+   "netNew": 47.4,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/0000316709-25-000005.txt"
+  },
+  {
+   "p": "24Q4",
+   "revenue": 53.29,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 18.4,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.94,
+   "epsDiluted": 0.94,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 34.53,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 53.29
+  },
+  {
+   "p": "25Q1",
+   "revenue": 55.99,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 19.09,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.99,
+   "epsDiluted": 0.99,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 34.1,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 55.99,
+   "funded": 3701.1,
+   "netNew": null,
+   "assets": null,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 137.7,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000019/0000316709-25-000019.txt"
+  },
+  {
+   "p": "25Q2",
+   "revenue": 58.51,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 21.26,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.09,
+   "epsDiluted": 1.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 36.34,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 58.51,
+   "funded": 3747.6,
+   "netNew": 46.5,
+   "assets": 10760.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 80.3,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000033/0000316709-25-000033.txt"
+  },
+  {
+   "p": "25Q3",
+   "revenue": 61.35,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 23.58,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.26,
+   "epsDiluted": 1.26,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 38.44,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 61.35,
+   "funded": 3796.3,
+   "netNew": 48.7,
+   "assets": 11590.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "netNewAum": 137.5,
+   "netNewAumOfficial": true,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000046/0000316709-25-000046.txt"
+  },
+  {
+   "p": "25Q4",
+   "revenue": 63.36,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 24.59,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.34,
+   "epsDiluted": 1.33,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 38.81,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 63.36,
+   "funded": 3850.6,
+   "netNew": 54.3,
+   "assets": 11900.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt",
+   "netNewAum": 310.0
+  },
+  {
+   "p": "26Q1",
+   "revenue": 64.82,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 24.79,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.37,
+   "epsDiluted": 1.37,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 38.24,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 64.82,
+   "funded": 3909.9,
+   "netNew": 59.3,
+   "assets": 11770.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000016/0000316709-26-000016.txt",
+   "netNewAum": -130.0
+  },
+  {
+   "p": "26Q2",
+   "revenue": 70.72,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 28.0,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 1.55,
+   "epsDiluted": 1.54,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi",
+    "operational": "disclosure"
+   },
+   "netMargin": 39.59,
+   "commissionRevenue": 0.0,
+   "interestIncome": 0.0,
+   "otherIncome": 70.72,
+   "funded": 3980.2,
+   "netNew": 70.3,
+   "assets": 13080.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": null,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000027/0000316709-26-000027.txt",
+   "netNewAum": 1310.0
+  },
+  {
+   "p": "87Q1",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "87Q2",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "87Q3",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.021,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "87Q4",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.021,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": null,
+   "epsDiluted": null,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "88Q1",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.02,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "88Q2",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.021,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "88Q3",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.027,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "88Q4",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.006,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": null,
+   "epsDiluted": null,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "89Q1",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.04,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "89Q2",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.042,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "89Q3",
+   "revenue": 0.882,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.046,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 5.22
+  },
+  {
+   "p": "89Q4",
+   "revenue": 0.931,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.061,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.005305,
+   "epsDiluted": 0.005305,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 6.55
+  },
+  {
+   "p": "90Q1",
+   "revenue": 0.928,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.037,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 3.99
+  },
+  {
+   "p": "90Q2",
+   "revenue": 0.967,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.048,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 4.96
+  },
+  {
+   "p": "90Q3",
+   "revenue": 1.038,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.072,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 6.94
+  },
+  {
+   "p": "90Q4",
+   "revenue": 0.939,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.01,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.0,
+   "epsDiluted": 0.0,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 1.06
+  },
+  {
+   "p": "91Q1",
+   "revenue": 1.261,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.106,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 8.41
+  },
+  {
+   "p": "91Q2",
+   "revenue": 1.288,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.095,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 7.38
+  },
+  {
+   "p": "91Q3",
+   "revenue": 1.474,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.132,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 8.96
+  },
+  {
+   "p": "91Q4",
+   "revenue": 1.673,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.161,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 9.62
+  },
+  {
+   "p": "92Q1",
+   "revenue": 2.199,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.297,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.51
+  },
+  {
+   "p": "92Q2",
+   "revenue": 1.769,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.185,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.46
+  },
+  {
+   "p": "92Q3",
+   "revenue": 1.593,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.078,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.01,
+   "epsDiluted": 0.01,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 4.9
+  },
+  {
+   "p": "92Q4",
+   "revenue": 1.935,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.252,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.02
+  },
+  {
+   "p": "93Q1",
+   "revenue": 2.363,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.354,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.98
+  },
+  {
+   "p": "93Q2",
+   "revenue": 2.324,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.316,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.6
+  },
+  {
+   "p": "93Q3",
+   "revenue": 2.387,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.222,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 9.3
+  },
+  {
+   "p": "93Q4",
+   "revenue": 2.576,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.285,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.02,
+   "epsDiluted": 0.02,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.06
+  },
+  {
+   "p": "94Q1",
+   "revenue": 2.879,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.382,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.27
+  },
+  {
+   "p": "94Q2",
+   "revenue": 2.582,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.321,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.43
+  },
+  {
+   "p": "94Q3",
+   "revenue": 2.481,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.312,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.58
+  },
+  {
+   "p": "94Q4",
+   "revenue": 2.704,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.338,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.029345,
+   "epsDiluted": 0.029345,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.5
+  },
+  {
+   "p": "95Q1",
+   "revenue": 2.969,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.384,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.03,
+   "epsDiluted": 0.03,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.93
+  },
+  {
+   "p": "95Q2",
+   "revenue": 3.427,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.444,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.04,
+   "epsDiluted": 0.04,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.96
+  },
+  {
+   "p": "95Q3",
+   "revenue": 3.856,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.472,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.04,
+   "epsDiluted": 0.04,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.24
+  },
+  {
+   "p": "95Q4",
+   "revenue": 3.948,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.426,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.033704,
+   "epsDiluted": 0.033704,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.79
+  },
+  {
+   "p": "96Q1",
+   "revenue": 4.467,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.469,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.04,
+   "epsDiluted": 0.04,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.5
+  },
+  {
+   "p": "96Q2",
+   "revenue": 4.917,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.701,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.06,
+   "epsDiluted": 0.06,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.26
+  },
+  {
+   "p": "96Q3",
+   "revenue": 4.301,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.571,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.28
+  },
+  {
+   "p": "96Q4",
+   "revenue": 4.823,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.597,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.04,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.38
+  },
+  {
+   "p": "97Q1",
+   "revenue": 5.356,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.667,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.06,
+   "epsDiluted": 0.06,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.45
+  },
+  {
+   "p": "97Q2",
+   "revenue": 5.308,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.64,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.05,
+   "epsDiluted": 0.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.06
+  },
+  {
+   "p": "97Q3",
+   "revenue": 6.119,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.765,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 12.5
+  },
+  {
+   "p": "97Q4",
+   "revenue": 6.205,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.631,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.06,
+   "epsDiluted": 0.05,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 10.17
+  },
+  {
+   "p": "98Q1",
+   "revenue": 6.044,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.68,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.06,
+   "epsDiluted": 0.06,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.25
+  },
+  {
+   "p": "98Q2",
+   "revenue": 6.38,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.763,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.07,
+   "epsDiluted": 0.07,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 11.96
+  },
+  {
+   "p": "98Q3",
+   "revenue": 7.053,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 0.978,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.09,
+   "epsDiluted": 0.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 13.87
+  },
+  {
+   "p": "98Q4",
+   "revenue": null,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.064,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.083333,
+   "epsDiluted": 0.08,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   }
+  },
+  {
+   "p": "99Q1",
+   "revenue": 9.516,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.429,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.12,
+   "epsDiluted": 0.11,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 15.02
+  },
+  {
+   "p": "99Q2",
+   "revenue": 11.1621,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.7053,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.12,
+   "epsDiluted": 0.12,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 15.28
+  },
+  {
+   "p": "99Q3",
+   "revenue": 10.1572,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.4411,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.11,
+   "epsDiluted": 0.1,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.19
+  },
+  {
+   "p": "99Q4",
+   "revenue": 12.736,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "net": 1.9015,
+   "rd": null,
+   "sell": null,
+   "admin": null,
+   "epsBasic": 0.16,
+   "epsDiluted": 0.16,
+   "totalAssets": null,
+   "totalEquity": null,
+   "operatingCf": null,
+   "freeCf": null,
+   "_src": {
+    "income": "openapi"
+   },
+   "netMargin": 14.93
+  }
+ ],
+ "valuation": {
+  "pe": {
+   "current": 19.681,
+   "average": 21.117,
+   "minus1sd": 18.715,
+   "plus1sd": 23.52,
+   "percentile": 28.0,
+   "forward": 15.663,
+   "history": [
+    {
+     "d": null,
+     "v": 25.763,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.838,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.865,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.244,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.744,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.12,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.18,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.795,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.252,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.145,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.758,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.47,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.755,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.357,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.384,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.244,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.83,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.478,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.661,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 26.045,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.663,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.798,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.919,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.29,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.271,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.212,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.274,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.72,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.131,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.104,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.357,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 25.11,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.046,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.236,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.269,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.086,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.112,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.21,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.978,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.11,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.135,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.814,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.304,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.384,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.51,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.332,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.105,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.524,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.611,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.695,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.192,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.196,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.199,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.25,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.498,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.716,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.707,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.562,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.255,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.971,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.079,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.051,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.437,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.728,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.634,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.482,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.625,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.77,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.142,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.749,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.695,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.852,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.861,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.725,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.548,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.398,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.786,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.295,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.255,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.871,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.733,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.459,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.864,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.695,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.868,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.065,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 24.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.651,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.974,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.137,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.305,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.251,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.251,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.348,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.617,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.307,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 22.597,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 23.055,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.344,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.526,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.447,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.154,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.017,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.511,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.221,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.946,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.025,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.505,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.535,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.481,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.653,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.518,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.479,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.296,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.036,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.929,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.621,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.012,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.135,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.2,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.06,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.212,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.356,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.494,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.427,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.316,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.012,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.21,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.165,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.997,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.073,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.795,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.387,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 21.563,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.518,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.232,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.677,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.594,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.043,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.057,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.123,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.198,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.186,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.369,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.616,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.461,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.928,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.125,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.781,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.252,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.974,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.773,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.019,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 16.968,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.365,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.642,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.417,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.214,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.495,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.662,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.51,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.648,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.747,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.634,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.111,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.081,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.622,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.789,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.296,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.522,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.168,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 17.781,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.025,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.001,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.343,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.041,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.003,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.264,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.26,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.5,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.353,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.099,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.435,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.437,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.385,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.207,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.36,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.508,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.573,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 18.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.302,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.003,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.169,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.371,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.675,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.61,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.599,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.67,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.617,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.916,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.047,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.234,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.142,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.342,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.196,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.998,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.455,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.701,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 20.449,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.925,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 19.681,
+     "ind": null
+    }
+   ]
+  },
+  "pb": {
+   "current": 4.253,
+   "average": 3.895,
+   "minus1sd": 3.599,
+   "plus1sd": 4.191,
+   "percentile": 89.2,
+   "forward": null,
+   "history": [
+    {
+     "d": null,
+     "v": 4.075,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.086,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.091,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.151,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.973,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.983,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.977,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.916,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.87,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.915,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.966,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.014,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.993,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.927,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.03,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.059,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.119,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.059,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.941,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.0,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.997,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.997,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.988,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.997,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.91,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.975,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.971,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.011,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.459,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.489,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.494,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.465,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.476,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.469,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.484,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.448,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.476,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.469,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.422,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.448,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.442,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.461,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.97,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.006,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.073,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.975,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.935,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.831,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.847,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.772,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.773,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.773,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.783,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.827,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.866,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.864,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.838,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.961,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.93,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.925,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.046,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.029,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.002,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.027,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.053,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.119,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.227,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.246,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.247,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.223,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.192,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.165,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.234,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.325,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.317,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.249,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.224,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.176,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.248,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.249,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.284,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.328,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.21,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.243,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.337,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.259,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.291,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.324,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.332,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.384,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.324,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.33,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.252,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.38,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.469,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.137,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.979,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.907,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.88,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.913,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.92,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.866,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.916,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.005,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.909,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.921,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.944,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.918,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.911,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.876,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.826,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.806,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.747,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.822,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.845,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.857,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.831,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.86,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.887,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.929,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.901,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.879,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.822,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.859,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.793,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.851,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.788,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.802,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.939,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.962,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.943,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.008,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.773,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.759,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.29,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.249,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.239,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.141,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.126,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.206,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.208,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.22,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.237,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.233,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.231,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.264,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.255,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.161,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.628,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.596,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.692,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.733,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.662,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.721,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.783,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.759,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.689,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.702,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.691,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.66,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.505,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.494,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.633,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.587,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.545,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.603,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.637,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.606,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.634,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.655,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.632,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.73,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.724,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.835,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.87,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.754,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.768,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.815,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.662,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.712,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.707,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.778,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.922,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.971,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.12,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.173,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.164,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.173,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.192,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.139,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.209,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.209,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.158,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.198,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.093,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.127,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.527,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.539,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.616,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.678,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.626,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.621,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.653,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.675,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.691,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.749,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.737,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 3.735,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.25,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.239,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.303,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.332,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.372,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.352,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.395,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.321,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.42,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.473,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.419,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.305,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 4.253,
+     "ind": null
+    }
+   ]
+  },
+  "ps": {
+   "current": 7.179,
+   "average": 7.166,
+   "minus1sd": 6.612,
+   "plus1sd": 7.72,
+   "percentile": 50.4,
+   "forward": 6.178,
+   "history": [
+    {
+     "d": null,
+     "v": 8.044,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.068,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.076,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.726,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.843,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.862,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.742,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.885,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.851,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.73,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.64,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.729,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.829,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.926,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.882,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.753,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.955,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.012,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.132,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.013,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.743,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.78,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.896,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.89,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.872,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.891,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.718,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.847,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.838,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.399,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.457,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.521,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.471,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.494,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.479,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.513,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.434,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.494,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.479,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.487,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.379,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.433,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.421,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.385,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.412,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.453,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.577,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.394,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.319,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.127,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.184,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.017,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.018,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.019,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.036,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.118,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.191,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.187,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.139,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.288,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.369,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.275,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.311,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.301,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.429,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.526,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.495,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.388,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.444,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.491,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.54,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.663,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.864,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.846,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.898,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.901,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.856,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.797,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.747,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.876,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.044,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.031,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.904,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.858,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.767,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.902,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.846,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.903,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.968,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 8.051,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.831,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.561,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.729,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.59,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.646,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.704,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.686,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.686,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.719,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.812,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.705,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.716,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.576,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.805,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.963,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.372,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.09,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.062,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.961,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.914,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.085,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.972,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.889,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.917,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.143,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.973,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.994,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.976,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.034,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.988,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.975,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.913,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.824,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.788,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.683,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.816,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.858,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.88,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.832,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.884,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.933,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.98,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.008,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.958,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.919,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.765,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.816,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.884,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.765,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.868,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.756,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.782,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.026,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.067,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.888,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.032,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.148,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.285,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.49,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.466,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.527,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.444,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.426,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.201,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.359,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.364,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.387,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.421,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.414,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.41,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.474,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.457,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.271,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.212,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.158,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.322,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.392,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.271,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.372,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.477,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.437,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.318,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.339,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.32,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.002,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 5.984,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.124,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.222,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.142,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.071,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.17,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.229,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.175,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.224,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.259,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.219,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.387,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.376,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.567,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.626,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.429,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.452,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.532,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.407,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.271,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.357,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.348,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.469,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.715,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.801,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.054,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.146,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.13,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.145,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.23,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.178,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.088,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.207,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.207,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.12,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.189,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.008,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.736,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.79,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.814,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.961,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.081,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.981,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 6.971,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.032,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.074,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.106,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.218,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.194,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.19,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.175,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.156,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.265,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.313,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.381,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.347,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.421,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.367,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.295,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.462,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.551,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.46,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.268,
+     "ind": null
+    },
+    {
+     "d": null,
+     "v": 7.179,
+     "ind": null
+    }
+   ]
+  }
+ },
+ "efficiency": [
+  {
+   "period": "2025/FY",
+   "employees": 33000,
+   "incomePerCapita": 724878.7878,
+   "netProfitPerCapita": 268242.4242
+  },
+  {
+   "period": "2024/FY",
+   "employees": 32100,
+   "incomePerCapita": 610778.8161,
+   "netProfitPerCapita": 185109.0342
+  },
+  {
+   "period": "2023/FY",
+   "employees": 33000,
+   "incomePerCapita": 570818.1818,
+   "netProfitPerCapita": 153545.4545
+  },
+  {
+   "period": "2022/FY",
+   "employees": 35300,
+   "incomePerCapita": 588158.6402,
+   "netProfitPerCapita": 203484.4192
+  },
+  {
+   "period": "2021/FY",
+   "employees": 33400,
+   "incomePerCapita": 554491.0179,
+   "netProfitPerCapita": 175299.4011
+  },
+  {
+   "period": "2020/FY",
+   "employees": 32000,
+   "incomePerCapita": 365343.75,
+   "netProfitPerCapita": 103093.75
+  },
+  {
+   "period": "2019/FY",
+   "employees": 19700,
+   "incomePerCapita": 544213.1979,
+   "netProfitPerCapita": 188020.3045
+  },
+  {
+   "period": "2018/FY",
+   "employees": 19500,
+   "incomePerCapita": 519589.7435,
+   "netProfitPerCapita": 179846.1538
+  },
+  {
+   "period": "2017/FY",
+   "employees": 17600,
+   "incomePerCapita": 489659.0909,
+   "netProfitPerCapita": 133750.0
+  },
+  {
+   "period": "2016/FY",
+   "employees": 16200,
+   "incomePerCapita": 461604.9382,
+   "netProfitPerCapita": 116604.9382
+  },
+  {
+   "period": "2015/FY",
+   "employees": 15300,
+   "incomePerCapita": 416274.5098,
+   "netProfitPerCapita": 94575.1633
+  },
+  {
+   "period": "2014/FY",
+   "employees": 14600,
+   "incomePerCapita": 414657.5342,
+   "netProfitPerCapita": 90479.452
+  },
+  {
+   "period": "2013/FY",
+   "employees": 13800,
+   "incomePerCapita": 393768.1159,
+   "netProfitPerCapita": 77608.6956
+  },
+  {
+   "period": "2012/FY",
+   "employees": 13800,
+   "incomePerCapita": 355000.0,
+   "netProfitPerCapita": 67246.3768
+  },
+  {
+   "period": "2011/FY",
+   "employees": 14100,
+   "incomePerCapita": 333971.6312,
+   "netProfitPerCapita": 61276.5957
+  },
+  {
+   "period": "2010/FY",
+   "employees": 12800,
+   "incomePerCapita": 333984.375,
+   "netProfitPerCapita": 35468.75
+  },
+  {
+   "period": "2009/FY",
+   "employees": 12400,
+   "incomePerCapita": 323387.0967,
+   "netProfitPerCapita": 63467.7419
+  },
+  {
+   "period": "2008/FY",
+   "employees": 13400,
+   "incomePerCapita": 384328.3582,
+   "netProfitPerCapita": 90447.7611
+  },
+  {
+   "period": "2007/FY",
+   "employees": 13300,
+   "incomePerCapita": 375488.7218,
+   "netProfitPerCapita": 180977.4436
+  },
+  {
+   "period": "2006/FY",
+   "employees": 12400,
+   "incomePerCapita": 347500.0,
+   "netProfitPerCapita": 98951.6129
+  },
+  {
+   "period": "2005/FY",
+   "employees": 14000,
+   "incomePerCapita": 258500.0,
+   "netProfitPerCapita": 51785.7142
+  },
+  {
+   "period": "2004/FY",
+   "employees": 14200,
+   "incomePerCapita": 295915.4929,
+   "netProfitPerCapita": 20140.845
+  },
+  {
+   "period": "2003/FY",
+   "employees": 16300,
+   "incomePerCapita": 250736.1963,
+   "netProfitPerCapita": 28957.0552
+  },
+  {
+   "period": "2002/FY",
+   "employees": 16700,
+   "incomePerCapita": 244970.0598,
+   "netProfitPerCapita": 6526.9461
+  },
+  {
+   "period": "2001/FY",
+   "employees": 19600,
+   "incomePerCapita": 218979.5918,
+   "netProfitPerCapita": 10153.0612
+  },
+  {
+   "period": "2000/FY",
+   "employees": 26300,
+   "incomePerCapita": 220076.0456,
+   "netProfitPerCapita": 27300.3802
+  },
+  {
+   "period": "1999/FY",
+   "employees": 18100,
+   "incomePerCapita": 247845.3038,
+   "netProfitPerCapita": 36795.5801
+  },
+  {
+   "period": "1998/FY",
+   "employees": 13300,
+   "incomePerCapita": null,
+   "netProfitPerCapita": 26203.0075
+  },
+  {
+   "period": "1997/FY",
+   "employees": 12700,
+   "incomePerCapita": 181007.874,
+   "netProfitPerCapita": 21283.4645
+  },
+  {
+   "period": "1996/FY",
+   "employees": 10400,
+   "incomePerCapita": 177971.1538,
+   "netProfitPerCapita": 22480.7692
+  },
+  {
+   "period": "1995/FY",
+   "employees": 9200,
+   "incomePerCapita": 154336.9565,
+   "netProfitPerCapita": 18760.8695
+  },
+  {
+   "period": "1994/FY",
+   "employees": 6500,
+   "incomePerCapita": 163784.6153,
+   "netProfitPerCapita": 20815.3846
+  },
+  {
+   "period": "1993/FY",
+   "employees": 6500,
+   "incomePerCapita": 148461.5384,
+   "netProfitPerCapita": 18107.6923
+  },
+  {
+   "period": "1992/FY",
+   "employees": 3800,
+   "incomePerCapita": 197236.8421,
+   "netProfitPerCapita": 21368.421
+  },
+  {
+   "period": "1991/FY",
+   "employees": 3800,
+   "incomePerCapita": 149868.421,
+   "netProfitPerCapita": 13026.3157
+  },
+  {
+   "period": "1990/FY",
+   "employees": 2900,
+   "incomePerCapita": 133586.2068,
+   "netProfitPerCapita": 5793.1034
+  },
+  {
+   "period": "1989/FY",
+   "employees": 2700,
+   "incomePerCapita": 128111.1111,
+   "netProfitPerCapita": 7000.0
+  }
+ ]
+}

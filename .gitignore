@@ -1,0 +1,16 @@
+# --- 版权原文，不纳入公开仓库（第三方财报/社区内容） ---
+Financial Results/
+v2/source-docs/
+v2-proposal/
+
+# --- 系统/杂项 ---
+.DS_Store
+**/.DS_Store
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- 弃用的旧数据文件 ---
+v2/data/*.deprecated

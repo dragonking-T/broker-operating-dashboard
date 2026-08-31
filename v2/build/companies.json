@@ -1,0 +1,57 @@
+{
+  "_comment": "公司注册表。新增公司只需在 companies 里加一条。industry 决定看板渲染哪些行业专属模块。pdf_operational=true 表示该公司需要从本地财报PDF提取运营指标(仅富途有本地PDF)。",
+  "default": "US.FUTU",
+  "companies": [
+    {
+      "ticker": "US.FUTU",
+      "display": "富途控股",
+      "display_en": "Futu Holdings",
+      "industry": "broker",
+      "listing": "NASDAQ:FUTU",
+      "hk_listing": "09999.HK",
+      "report_currency": "HKD",
+      "pdf_operational": true,
+      "note": "主看板；OpenAPI 全量 + 本地财报PDF提取运营指标+双校验"
+    },
+    {
+      "ticker": "US.TIGR",
+      "display": "老虎证券",
+      "display_en": "UP Fintech (Tiger)",
+      "industry": "broker",
+      "listing": "NASDAQ:TIGR",
+      "report_currency": "USD",
+      "pdf_operational": false,
+      "note": "同业；仅 OpenAPI，运营指标无本地PDF不提取"
+    },
+    {
+      "ticker": "US.IBKR",
+      "display": "盈透证券",
+      "display_en": "Interactive Brokers",
+      "industry": "broker",
+      "listing": "NASDAQ:IBKR",
+      "report_currency": "USD",
+      "pdf_operational": false,
+      "note": "同业；仅 OpenAPI"
+    },
+    {
+      "ticker": "US.HOOD",
+      "display": "Robinhood",
+      "display_en": "Robinhood Markets",
+      "industry": "broker",
+      "listing": "NASDAQ:HOOD",
+      "report_currency": "USD",
+      "pdf_operational": false,
+      "note": "同业；仅 OpenAPI"
+    },
+    {
+      "ticker": "US.SCHW",
+      "display": "嘉信理财",
+      "display_en": "Charles Schwab",
+      "industry": "broker_bank",
+      "listing": "NYSE:SCHW",
+      "report_currency": "USD",
+      "pdf_operational": false,
+      "note": "同业；银行系，利润表字段结构不同，OpenAPI"
+    }
+  ]
+}

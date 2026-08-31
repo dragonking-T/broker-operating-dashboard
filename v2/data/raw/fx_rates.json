@@ -1,0 +1,20 @@
+{
+ "rates": {
+  "HKD": {
+   "HKD": 1.0,
+   "USD": 0.12852,
+   "CNY": 0.8992
+  },
+  "USD": {
+   "HKD": 7.78089,
+   "USD": 1.0,
+   "CNY": 6.996576
+  },
+  "CNY": {
+   "HKD": 1.1121,
+   "USD": 0.142927,
+   "CNY": 1.0
+  }
+ },
+ "source": "futu_openapi_currency_code"
+}

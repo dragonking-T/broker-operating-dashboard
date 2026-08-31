@@ -1,0 +1,678 @@
+{
+ "meta": {
+  "ticker": "US.FUTU",
+  "source": "local_financial_report_text",
+  "unit_money": "million_HKD",
+  "unit_accounts": "count",
+  "extracted_at": "2026-08-28T14:46:33+08:00",
+  "note": "仅提取 OpenAPI 不含的券商运营指标；每份财报只解析顶部 Operational Highlights，避免季度/年度混淆"
+ },
+ "records": [
+  {
+   "period": "2019Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2019 Unaudited Financial Results.txt",
+   "funded_accounts": 148680,
+   "client_assets_mn": 62300.0,
+   "daily_avg_client_assets_mn": 57200.0,
+   "trading_volume_mn": 223800.0,
+   "margin_balance_mn": 3900.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients was 148,680",
+    "client_assets": "Total client assets were HK$62.3 billion",
+    "daily_avg": "Daily average client assets were HK$57.2 billion",
+    "trading_volume": "Total trading volume was HK$223.8 billion in the",
+    "margin_balance": "Margin financing and securities lending balance was HK$3.9 billion"
+   }
+  },
+  {
+   "period": "2019Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2019 Unaudited Financial Results.txt",
+   "funded_accounts": 164717,
+   "client_assets_mn": 68300.0,
+   "daily_avg_client_assets_mn": 65400.0,
+   "trading_volume_mn": 213100.0,
+   "margin_balance_mn": 4100.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients2 increased 50.5% year-over-year to 164,717",
+    "client_assets": "Total client assets increased 22.9% year-over-year to HK$68.3 billion",
+    "daily_avg": "Daily average client assets increased 20.9% year-over-year to HK$65.4 billion",
+    "trading_volume": "Total trading volume decreased 1.8% year-over-year to HK$213.1 billion",
+    "margin_balance": "Margin financing and securities lending balance was HK$4.1 billion"
+   }
+  },
+  {
+   "period": "2019Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2019 Unaudited Financial Results.txt",
+   "funded_accounts": 176762,
+   "client_assets_mn": 72300.0,
+   "daily_avg_client_assets_mn": null,
+   "trading_volume_mn": 210900.0,
+   "margin_balance_mn": 4600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients2 increased 41.6% year-over-year to 176,762",
+    "client_assets": "Total client assets increased 33.3% year-over-year to HK$72.3 billion",
+    "trading_volume": "Total trading volume increased 5.5% year-over-year to HK$210.9 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 17.2% year-over-year to HK$4.6 billion"
+   }
+  },
+  {
+   "period": "2019",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2019 Unaudited Financial Results.txt",
+   "funded_accounts": 198382,
+   "client_assets_mn": 87100.0,
+   "daily_avg_client_assets_mn": 80000.0,
+   "trading_volume_mn": 872700.0,
+   "margin_balance_mn": 4800.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients2 increased 49.4% year-over-year to 198,382",
+    "client_assets": "Total client assets increased 71.1% year-over-year to HK$87.1 billion",
+    "daily_avg": "Daily average client assets were HK$80.0 billion",
+    "trading_volume": "Total trading volume in 2019 decreased 3.8% year-over-year to HK$872.7 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 52.2% year-over-year to HK$4.8 billion"
+   }
+  },
+  {
+   "period": "2019Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2019 Unaudited Financial Results.txt",
+   "funded_accounts": 198382,
+   "client_assets_mn": 87100.0,
+   "daily_avg_client_assets_mn": 80000.0,
+   "trading_volume_mn": 224800.0,
+   "margin_balance_mn": 4800.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients2 increased 49.4% year-over-year to 198,382",
+    "client_assets": "Total client assets increased 71.1% year-over-year to HK$87.1 billion",
+    "daily_avg": "Daily average client assets were HK$80.0 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2019 decreased 1.8% year-over-year to HK$224.8 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 52.2% year-over-year to HK$4.8 billion"
+   }
+  },
+  {
+   "period": "2020Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2020 Unaudited Financial Results.txt",
+   "funded_accounts": 238536,
+   "client_assets_mn": 98800.0,
+   "daily_avg_client_assets_mn": 95300.0,
+   "trading_volume_mn": 595100.0,
+   "margin_balance_mn": 4800.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients2 increased 60.4% year-over-year to 238,536",
+    "client_assets": "Total client assets increased 58.8% year-over-year to HK$98.8 billion",
+    "daily_avg": "Daily average client assets were HK$95.3 billion",
+    "trading_volume": "Total trading volume increased 165.9% year-over-year to HK$595.1 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 24.9% year-over-year to HK$4.8 billion"
+   }
+  },
+  {
+   "period": "2020Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2020 Unaudited Financial Results.txt",
+   "funded_accounts": 303102,
+   "client_assets_mn": 142400.0,
+   "daily_avg_client_assets_mn": 118800.0,
+   "trading_volume_mn": 643900.0,
+   "margin_balance_mn": 7500.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 84.0% year-over-year to 303,102",
+    "client_assets": "Total client assets increased 108.4% year-over-year to HK$142.4 billion",
+    "daily_avg": "Daily average client assets were HK$118.8 billion",
+    "trading_volume": "Total trading volume increased 202.1% year-over-year to HK$643.9 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 82.9% year-over-year to HK$7.5 billion"
+   }
+  },
+  {
+   "period": "2020Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2020 Unaudited Financial Results.txt",
+   "funded_accounts": 418089,
+   "client_assets_mn": 200900.0,
+   "daily_avg_client_assets_mn": 180300.0,
+   "trading_volume_mn": 1014700.0,
+   "margin_balance_mn": 12600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 136.5% year-over-year to 418,089",
+    "client_assets": "Total client assets increased 177.8% year-over-year to HK$200.9 billion",
+    "daily_avg": "Daily average client assets were HK$180.3 billion",
+    "trading_volume": "Total trading volume increased 381.1% year-over-year to HK$1,014.7 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 171.3% year-over-year to HK$12.6 billion"
+   }
+  },
+  {
+   "period": "2020",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2020 Unaudited Financial Results.txt",
+   "funded_accounts": 516721,
+   "client_assets_mn": 285200.0,
+   "daily_avg_client_assets_mn": 244500.0,
+   "trading_volume_mn": 3463600.0,
+   "margin_balance_mn": 19500.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 160.5% year-over-year to 516,721",
+    "client_assets": "Total client assets increased 227.3% year-over-year to HK$285.2 billion",
+    "daily_avg": "Daily average client assets were HK$244.5 billion",
+    "trading_volume": "Total trading volume in 2020 was HK$3,463.6 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 307.3% year-over-year to HK$19.5 billion"
+   }
+  },
+  {
+   "period": "2020Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2020 Unaudited Financial Results.txt",
+   "funded_accounts": 516721,
+   "client_assets_mn": 285200.0,
+   "daily_avg_client_assets_mn": 244500.0,
+   "trading_volume_mn": 1210000.0,
+   "margin_balance_mn": 19500.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 160.5% year-over-year to 516,721",
+    "client_assets": "Total client assets increased 227.3% year-over-year to HK$285.2 billion",
+    "daily_avg": "Daily average client assets were HK$244.5 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2020 increased 438.1% year-over-year to HK$1,210.0 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 307.3% year-over-year to HK$19.5 billion"
+   }
+  },
+  {
+   "period": "2021Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2021 Unaudited Financial Results.txt",
+   "funded_accounts": 789652,
+   "client_assets_mn": 462200.0,
+   "daily_avg_client_assets_mn": 384700.0,
+   "trading_volume_mn": 2200000.0,
+   "margin_balance_mn": 27400.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 231.0% year-over-year to 789,652",
+    "client_assets": "Total client assets increased 367.6% year-over-year to HK$462.2 billion",
+    "daily_avg": "Daily average client assets were HK$384.7 billion",
+    "trading_volume": "Total trading volume increased 277.5% year-over-year to HK$2.2 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 469.5% year-over-year to HK$27.4 billion"
+   }
+  },
+  {
+   "period": "2021Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2021 Unaudited Financial Results.txt",
+   "funded_accounts": 1000795,
+   "client_assets_mn": 503200.0,
+   "daily_avg_client_assets_mn": 470200.0,
+   "trading_volume_mn": 1300000.0,
+   "margin_balance_mn": 33000.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 230.2% year-over-year to 1,000,795",
+    "client_assets": "Total client assets increased 253.5% year-over-year to HK$503.2 billion",
+    "daily_avg": "Daily average client assets were HK$470.2 billion",
+    "trading_volume": "Total trading volume increased 104.3% year-over-year to HK$1.3 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 338.4% year-over-year to HK$33.0 billion"
+   }
+  },
+  {
+   "period": "2021Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2021 Unaudited Financial Results.txt",
+   "funded_accounts": 1167204,
+   "client_assets_mn": 423900.0,
+   "daily_avg_client_assets_mn": 444100.0,
+   "trading_volume_mn": 1400000.0,
+   "margin_balance_mn": 31700.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 179.2% year-over-year to 1,167,204",
+    "client_assets": "Total client assets increased 111.0% year-over-year to HK$423.9 billion",
+    "daily_avg": "Daily average client assets were HK$444.1 billion",
+    "trading_volume": "Total trading volume increased 33.1% year-over-year to HK$1.4 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 151.0% year-over-year to HK$31.7 billion"
+   }
+  },
+  {
+   "period": "2021",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2021 Unaudited Financial Results.txt",
+   "funded_accounts": 1244222,
+   "client_assets_mn": 407800.0,
+   "daily_avg_client_assets_mn": 428000.0,
+   "trading_volume_mn": 6100000.0,
+   "margin_balance_mn": 30300.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 140.8% year-over-year to 1,244,222",
+    "client_assets": "Total client assets increased 43.0% year-over-year to HK$407.8 billion",
+    "daily_avg": "Daily average client assets were HK$428.0 billion",
+    "trading_volume": "Total trading volume in 2021 increased 77.2% year-over-year to HK$6.1 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 55.3% year-over-year to HK$30.3 billion"
+   }
+  },
+  {
+   "period": "2021Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2021 Unaudited Financial Results.txt",
+   "funded_accounts": 1244222,
+   "client_assets_mn": 407800.0,
+   "daily_avg_client_assets_mn": 428000.0,
+   "trading_volume_mn": 1200000.0,
+   "margin_balance_mn": 30300.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 140.8% year-over-year to 1,244,222",
+    "client_assets": "Total client assets increased 43.0% year-over-year to HK$407.8 billion",
+    "daily_avg": "Daily average client assets were HK$428.0 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2021 increased 1.3% year-over-year to HK$1.2 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 55.3% year-over-year to HK$30.3 billion"
+   }
+  },
+  {
+   "period": "2022Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2022 Unaudited Financial Results.txt",
+   "funded_accounts": 1326163,
+   "client_assets_mn": 386000.0,
+   "daily_avg_client_assets_mn": 388200.0,
+   "trading_volume_mn": 1300000.0,
+   "margin_balance_mn": 25500.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 67.9% year-over-year to 1,326,163",
+    "client_assets": "Total client assets declined 16.5% year-over-year to HK$386.0 billion",
+    "daily_avg": "Daily average client assets were HK$388.2 billion",
+    "trading_volume": "Total trading volume in the first quarter of 2022 declined 41.0% year-over-year to HK$1.3 trillion",
+    "margin_balance": "Margin financing and securities lending balance declined 6.8% year-over-year to HK$25.5 billion"
+   }
+  },
+  {
+   "period": "2022Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2022 Unaudited Financial Results.txt",
+   "funded_accounts": 1387146,
+   "client_assets_mn": 433600.0,
+   "daily_avg_client_assets_mn": 380600.0,
+   "trading_volume_mn": 1300000.0,
+   "margin_balance_mn": 28900.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 38.6% year-over-year to 1,387,146",
+    "client_assets": "Total client assets declined 13.8% year-over-year to HK$433.6 billion",
+    "daily_avg": "Daily average client assets were HK$380.6 billion",
+    "trading_volume": "Total trading volume in the second quarter of 2022 increased 2.4% year-over-year to HK$1.3 trillion",
+    "margin_balance": "Margin financing and securities lending balance declined 12.4% year-over-year to HK$28.9 billion"
+   }
+  },
+  {
+   "period": "2022Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2022 Unaudited Financial Results (1).txt",
+   "funded_accounts": 1444955,
+   "client_assets_mn": 369600.0,
+   "daily_avg_client_assets_mn": 416500.0,
+   "trading_volume_mn": 1100000.0,
+   "margin_balance_mn": 29600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 23.8% year-over-year to 1,444,955",
+    "client_assets": "Total client assets declined 12.8% year-over-year to HK$369.6 billion",
+    "daily_avg": "Daily average client assets were HK$416.5 billion",
+    "trading_volume": "Total trading volume in the third quarter of 2022 declined 19.7% year-over-year to HK$1.1 trillion",
+    "margin_balance": "Margin financing and securities lending balance declined 6.5% year-over-year to HK$29.6 billion"
+   }
+  },
+  {
+   "period": "2022",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2022 Unaudited Financial Results.txt",
+   "funded_accounts": 1486980,
+   "client_assets_mn": 417500.0,
+   "daily_avg_client_assets_mn": 383100.0,
+   "trading_volume_mn": 4900000.0,
+   "margin_balance_mn": 26600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 19.5% year-over-year to 1,486,980",
+    "client_assets": "Total client assets increased 2.4% year-over-year to HK$417.5 billion",
+    "daily_avg": "Daily average client assets were HK$383.1 billion",
+    "trading_volume": "Total trading volume in 2022 declined 21.0% year-over-year to HK$4.9 trillion",
+    "margin_balance": "Margin financing and securities lending balance declined 12.2% year-over-year to HK$26.6 billion"
+   }
+  },
+  {
+   "period": "2022Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2022 Unaudited Financial Results.txt",
+   "funded_accounts": 1486980,
+   "client_assets_mn": 417500.0,
+   "daily_avg_client_assets_mn": 383100.0,
+   "trading_volume_mn": 1100000.0,
+   "margin_balance_mn": 26600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 19.5% year-over-year to 1,486,980",
+    "client_assets": "Total client assets increased 2.4% year-over-year to HK$417.5 billion",
+    "daily_avg": "Daily average client assets were HK$383.1 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2022 declined 10.9% year-over-year to HK$1.1 trillion",
+    "margin_balance": "Margin financing and securities lending balance declined 12.2% year-over-year to HK$26.6 billion"
+   }
+  },
+  {
+   "period": "2023Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2023 Unaudited Financial Results.txt",
+   "funded_accounts": 1528103,
+   "client_assets_mn": 465500.0,
+   "daily_avg_client_assets_mn": 453000.0,
+   "trading_volume_mn": 1200000.0,
+   "margin_balance_mn": 34500.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 15.2% year-over-year to 1,528,103",
+    "client_assets": "Total client assets increased 20.6% year-over-year to HK$465.5 billion",
+    "daily_avg": "Daily average client assets were HK$453.0 billion",
+    "trading_volume": "Total trading volume in the first quarter of 2023 declined 7.8% year-over-year to HK$1.2 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 35.3% year-over-year to HK$34.5 billion"
+   }
+  },
+  {
+   "period": "2023Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2023 Unaudited Financial Results.txt",
+   "funded_accounts": 1586001,
+   "client_assets_mn": 466200.0,
+   "daily_avg_client_assets_mn": 450100.0,
+   "trading_volume_mn": 1000000.0,
+   "margin_balance_mn": 34000.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 14.3% year-over-year to 1,586,001",
+    "client_assets": "Total client assets increased 7.5% year-over-year to HK$466.2 billion",
+    "daily_avg": "Daily average client assets were HK$450.1 billion",
+    "trading_volume": "Total trading volume in the second quarter of 2023 declined 28.7% year-over-year to HK$1.0 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 17.6% year-over-year to HK$34.0 billion"
+   }
+  },
+  {
+   "period": "2023Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2023 Unaudited Financial Results.txt",
+   "funded_accounts": 1650843,
+   "client_assets_mn": 468100.0,
+   "daily_avg_client_assets_mn": 480600.0,
+   "trading_volume_mn": 1100000.0,
+   "margin_balance_mn": 32400.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 14.2% year-over-year to 1,650,843",
+    "client_assets": "Total client assets increased 26.6% year-over-year to HK$468.1 billion",
+    "daily_avg": "Daily average client assets were HK$480.6 billion",
+    "trading_volume": "Total trading volume in the third quarter of 2023 increased by 0.5% year-over-year to HK$1.1 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 9.4% year-over-year to HK$32.4 billion"
+   }
+  },
+  {
+   "period": "2023",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2023 Unaudited Financial Results.txt",
+   "funded_accounts": 1710106,
+   "client_assets_mn": 485600.0,
+   "daily_avg_client_assets_mn": 470300.0,
+   "trading_volume_mn": 4200000.0,
+   "margin_balance_mn": 33100.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 15.0% year-over-year to 1,710,106",
+    "client_assets": "Total client assets increased 16.3% year-over-year to HK$485.6 billion",
+    "daily_avg": "Daily average client assets were HK$470.3 billion",
+    "trading_volume": "Total trading volume in 2023 declined 12.8% year-over-year to HK$4.2 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 24.2% year-over-year to HK$33.1 billion"
+   }
+  },
+  {
+   "period": "2023Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2023 Unaudited Financial Results.txt",
+   "funded_accounts": 1710106,
+   "client_assets_mn": 485600.0,
+   "daily_avg_client_assets_mn": 470300.0,
+   "trading_volume_mn": 956600.0,
+   "margin_balance_mn": 33100.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 15.0% year-over-year to 1,710,106",
+    "client_assets": "Total client assets increased 16.3% year-over-year to HK$485.6 billion",
+    "daily_avg": "Daily average client assets were HK$470.3 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2023 decreased by 12.5% year-over-year to HK$956.6 billion",
+    "margin_balance": "Margin financing and securities lending balance increased 24.2% year-over-year to HK$33.1 billion"
+   }
+  },
+  {
+   "period": "2024Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2024 Unaudited Financial Results.txt",
+   "funded_accounts": 1887270,
+   "client_assets_mn": 517900.0,
+   "daily_avg_client_assets_mn": 480000.0,
+   "trading_volume_mn": 1300000.0,
+   "margin_balance_mn": 37600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 23.5% year-over-year to 1,887,270",
+    "client_assets": "Total client assets increased 11.2% year-over-year to HK$517.9 billion",
+    "daily_avg": "Daily average client assets were HK$480.0 billion",
+    "trading_volume": "Total trading volume in the first quarter of 2024 increased by 9.5% year-over-year to HK$1.3 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 8.9% year-over-year to HK$37.6 billion"
+   }
+  },
+  {
+   "period": "2024Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2024 Unaudited Financial Results.txt",
+   "funded_accounts": 2042313,
+   "client_assets_mn": 579300.0,
+   "daily_avg_client_assets_mn": 560000.0,
+   "trading_volume_mn": 1620000.0,
+   "margin_balance_mn": 43800.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 28.8% year-over-year to 2,042,313",
+    "client_assets": "Total client assets increased 24.3% year-over-year to HK$579.3 billion",
+    "daily_avg": "Daily average client assets were HK$560.0 billion",
+    "trading_volume": "Total trading volume in the second quarter of 2024 increased by 69.0% year-over-year to HK$1.62 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 28.8% year-over-year to HK$43.8 billion"
+   }
+  },
+  {
+   "period": "2024Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2024 Unaudited Financial Results and Special Cash Dividend.txt",
+   "funded_accounts": 2196647,
+   "client_assets_mn": 693400.0,
+   "daily_avg_client_assets_mn": 593200.0,
+   "trading_volume_mn": 1900000.0,
+   "margin_balance_mn": 40600.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 33.1% year-over-year to 2,196,647",
+    "client_assets": "Total client assets increased 48.1% year-over-year to HK$693.4 billion",
+    "daily_avg": "Daily average client assets were HK$593.2 billion",
+    "trading_volume": "Total trading volume in the third quarter of 2024 increased by 74.7% year-over-year to HK$1.90 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 25.5% year-over-year to HK$40.6 billion"
+   }
+  },
+  {
+   "period": "2024",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2024 Unaudited Financial Results.txt",
+   "funded_accounts": 2411324,
+   "client_assets_mn": 743300.0,
+   "daily_avg_client_assets_mn": 722300.0,
+   "trading_volume_mn": 7750000.0,
+   "margin_balance_mn": 50900.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 41.0% year-over-year to 2,411,324",
+    "client_assets": "Total client assets increased 53.1% year-over-year to HK$743.3 billion",
+    "daily_avg": "Daily average client assets were HK$722.3 billion",
+    "trading_volume": "Total trading volume in 2024 increased 83.3% year-over-year to HK$7.75 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 53.7% year-over-year to HK$50.9 billion"
+   }
+  },
+  {
+   "period": "2024Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2024 Unaudited Financial Results.txt",
+   "funded_accounts": 2411324,
+   "client_assets_mn": 743300.0,
+   "daily_avg_client_assets_mn": 722300.0,
+   "trading_volume_mn": 2890000.0,
+   "margin_balance_mn": 50900.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of paying clients1 increased 41.0% year-over-year to 2,411,324",
+    "client_assets": "Total client assets increased 53.1% year-over-year to HK$743.3 billion",
+    "daily_avg": "Daily average client assets were HK$722.3 billion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2024 increased by 201.7% year-over-year to HK$2.89 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 53.7% year-over-year to HK$50.9 billion"
+   }
+  },
+  {
+   "period": "2025Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2025 Unaudited Financial Results.txt",
+   "funded_accounts": 2673119,
+   "client_assets_mn": 829800.0,
+   "daily_avg_client_assets_mn": 790400.0,
+   "trading_volume_mn": 3220000.0,
+   "margin_balance_mn": 50300.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 41.6% year-over-year to 2,673,119",
+    "client_assets": "Total client assets increased 60.2% year-over-year to HK$829.8 billion",
+    "daily_avg": "Daily average client assets were HK$790.4 billion",
+    "trading_volume": "Total trading volume in the first quarter of 2025 increased by 140.1% year-over-year to HK$3.22 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 33.7% year-over-year to HK$50.3 billion"
+   }
+  },
+  {
+   "period": "2025Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2025 Unaudited Financial Results.txt",
+   "funded_accounts": 2877126,
+   "client_assets_mn": 973900.0,
+   "daily_avg_client_assets_mn": 895600.0,
+   "trading_volume_mn": 3590000.0,
+   "margin_balance_mn": 51400.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 40.9% year-over-year to 2,877,126",
+    "client_assets": "Total client assets increased 68.1% year-over-year to HK$973.9 billion",
+    "daily_avg": "Daily average client assets were HK$895.6 billion",
+    "trading_volume": "Total trading volume in the second quarter of 2025 increased by 121.2% year-over-year to HK$3.59 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 17.2% year-over-year to HK$51.4 billion"
+   }
+  },
+  {
+   "period": "2025Q3",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Third Quarter 2025 Unaudited Financial Results.txt",
+   "funded_accounts": 3131450,
+   "client_assets_mn": 1240000.0,
+   "daily_avg_client_assets_mn": 1100000.0,
+   "trading_volume_mn": 3900000.0,
+   "margin_balance_mn": 63100.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 42.6% year-over-year to 3,131,450",
+    "client_assets": "Total client assets increased 78.9% year-over-year to HK$1.24 trillion",
+    "daily_avg": "Daily average client assets were HK$1.10 trillion",
+    "trading_volume": "Total trading volume in the third quarter of 2025 increased by 104.8% year-over-year to HK$3.90 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 55.2% year-over-year to HK$63.1 billion"
+   }
+  },
+  {
+   "period": "2025",
+   "period_type": "annual",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2025 Unaudited Financial Results.txt",
+   "funded_accounts": 3365414,
+   "client_assets_mn": 1230000.0,
+   "daily_avg_client_assets_mn": 1240000.0,
+   "trading_volume_mn": 14680000.0,
+   "margin_balance_mn": 67700.0,
+   "net_new_funded_accounts": 954000,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 39.6% year-over-year to 3,365,414",
+    "client_assets": "Total client assets increased 65.9% year-over-year to HK$1.23 trillion",
+    "daily_avg": "Daily average client assets were HK$1.24 trillion",
+    "trading_volume": "Total trading volume in 2025 increased 89.4% year-over-year to HK$14.68 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 33.1% year-over-year to HK$67.7 billion",
+    "net_new": "added over 954 thousand net new funded accounts"
+   }
+  },
+  {
+   "period": "2025Q4",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Fourth Quarter and Full Year 2025 Unaudited Financial Results.txt",
+   "funded_accounts": 3365414,
+   "client_assets_mn": 1230000.0,
+   "daily_avg_client_assets_mn": 1240000.0,
+   "trading_volume_mn": 3980000.0,
+   "margin_balance_mn": 67700.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 39.6% year-over-year to 3,365,414",
+    "client_assets": "Total client assets increased 65.9% year-over-year to HK$1.23 trillion",
+    "daily_avg": "Daily average client assets were HK$1.24 trillion",
+    "trading_volume": "Total trading volume in the fourth quarter of 2025 increased by 37.8% year-over-year to HK$3.98 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 33.1% year-over-year to HK$67.7 billion"
+   }
+  },
+  {
+   "period": "2026Q1",
+   "period_type": "quarter",
+   "source_file": "Futu Announces First Quarter 2026 Unaudited Financial Results.txt",
+   "funded_accounts": 3590325,
+   "client_assets_mn": 1220000.0,
+   "daily_avg_client_assets_mn": 1270000.0,
+   "trading_volume_mn": 4150000.0,
+   "margin_balance_mn": 72900.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 34.3% year-over-year to 3,590,325",
+    "client_assets": "Total client assets increased 47.2% year-over-year to HK$1.22 trillion",
+    "daily_avg": "Daily average client assets were HK$1.27 trillion",
+    "trading_volume": "Total trading volume in the first quarter of 2026 increased by 29.1% year-over-year to HK$4.15 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 44.9% year-over-year to HK$72.9 billion"
+   }
+  },
+  {
+   "period": "2026Q2",
+   "period_type": "quarter",
+   "source_file": "Futu Announces Second Quarter 2026 Unaudited Financial Results.txt",
+   "funded_accounts": 3842667,
+   "client_assets_mn": 1400000.0,
+   "daily_avg_client_assets_mn": 1390000.0,
+   "trading_volume_mn": 6420000.0,
+   "margin_balance_mn": 95100.0,
+   "net_new_funded_accounts": null,
+   "_evidence": {
+    "funded": "Total number of funded accounts1 increased 33.6% year-over-year to 3,842,667",
+    "client_assets": "Total client assets increased 43.6% year-over-year to HK$1.40 trillion",
+    "daily_avg": "Daily average client assets were HK$1.39 trillion",
+    "trading_volume": "Total trading volume in the second quarter of 2026 increased by 78.8% year-over-year to HK$6.42 trillion",
+    "margin_balance": "Margin financing and securities lending balance increased 85.1% year-over-year to HK$95.1 billion"
+   }
+  }
+ ]
+}
