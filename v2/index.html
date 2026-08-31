@@ -336,6 +336,69 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
     </section>
   </main>
 
+  <main id="compareView" class="hidden">
+    <section class="section">
+      <div class="section-title"><h2>同业对比 · 经营全景</h2></div>
+      <div class="insight" id="cmpInsightOverview"></div>
+      <div class="note">横向对比 5 家互联网/折扣券商的规模、盈利、成本、成长、单位经济与估值。所有金额已统一换算为<b id="cmpCurLabel">HKD</b>（跟随顶部币种）；比率类指标天然可比。缺披露的单元格显示“—”，不编造。</div>
+      <div class="badges" style="margin-bottom:6px">
+        <span class="badge">对比年度：
+          <select id="cmpYear" onchange="renderCompare()" style="background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:3px 8px;font-weight:700"></select>
+        </span>
+        <span class="badge">口径：年度 · 金额=亿<span id="cmpCur2">HKD</span> · 账户=万户 · AUM=十亿 · ROCA/EOCA=bps</span>
+      </div>
+      <div class="box report-card">
+        <div class="report-head"><div><h3>综合计分表<span class="info" data-tip="每行一家公司；每列在同业中最优标绿、最差标红。金额已统一为当前显示币种。EOCA/PE/成本收入比 越低越好（低=绿）。">?</span></h3><div class="hint">绿=同业最优，红=最差；跟随顶部币种切换。</div></div></div>
+        <div class="report-scroll"><table class="report-table" id="cmpTable"></table></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>盈利与成本</h2></div>
+      <div class="insight" id="cmpInsightProfit"></div>
+      <div class="grid2">
+        <div class="box"><h3>利润率对比<span class="info" data-tip="毛利率 / 经营利润率 / 净利率（%）。">?</span></h3><div class="cnote">最新对比年度，%。</div><div class="chart"><canvas id="cmpMargins"></canvas></div></div>
+        <div class="box"><h3>成本/费用率对比<span class="info" data-tip="成本收入比=总成本/营收；费用率=营业费用(R&D+S&M+G&A)/营收；净利率一并列出。越低说明单位收入耗费越少。">?</span></h3><div class="cnote">成本收入比、费用率（%），越低越省。</div><div class="chart"><canvas id="cmpCostRatio"></canvas></div></div>
+      </div>
+      <div class="grid2">
+        <div class="box"><h3>费用结构对比（占营收%）<span class="info" data-tip="营业成本 / 研发 / 销售 / 管理 各占营收比重。看各家把钱花在哪、经营杠杆强弱。部分公司未单列 R&D/销售，缺则不显示该段。">?</span></h3><div class="cnote">各项支出占营收比重（%）。</div><div class="chart"><canvas id="cmpCostMix"></canvas></div></div>
+        <div class="box"><h3>规模：营收 vs 净利<span class="info" data-tip="营收与净利润绝对值（统一币种）。规模差异巨大属正常，用于看体量层级。">?</span></h3><div class="cnote">绝对规模（亿，当前币种）。</div><div class="chart"><canvas id="cmpScale"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>成长与单位经济</h2></div>
+      <div class="insight" id="cmpInsightGrowth"></div>
+      <div class="grid2">
+        <div class="box"><h3>成长性对比（同比%）<span class="info" data-tip="营收 / 客户资产 / 账户数 的同比增速。">?</span></h3><div class="cnote">营收/AUM/账户数 YoY（%）。</div><div class="chart"><canvas id="cmpGrowth"></canvas></div></div>
+        <div class="box"><h3>单位经济：ARPU / 户均资产<span class="info" data-tip="ARPU=营收/账户数（当前币种）；户均资产=客户资产/账户数（万，当前币种）。双轴。">?</span></h3><div class="cnote">ARPU 与户均资产（当前币种）。</div><div class="chart"><canvas id="cmpUnit"></canvas></div></div>
+      </div>
+      <div class="grid2">
+        <div class="box"><h3>客户资产单位经济：ROCA / EOCA（bps）<span class="info" data-tip="ROCA=营收/客户资产×10^4；EOCA=GAAP总费用/客户资产×10^4。两者之差=单位资产净利差。币种无关。">?</span></h3><div class="cnote">单位客户资产的创收与费用（bps）。</div><div class="chart"><canvas id="cmpRoca"></canvas></div></div>
+        <div class="box"><h3>收入结构对比（100%）<span class="info" data-tip="佣金/利息/其他收入占比。HOOD/SCHW 等 OpenAPI 无券商式拆分的公司留空。">?</span></h3><div class="cnote">佣金/利息/其他占比。</div><div class="chart"><canvas id="cmpMix"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>估值对比</h2></div>
+      <div class="insight" id="cmpInsightVal"></div>
+      <div class="box"><h3>PE / PB / PS + 历史分位<span class="info" data-tip="当前 PE/PB/PS（Futu OpenAPI 近1年）。分位越低越接近区间低端。">?</span></h3><div class="cnote">当前估值倍数；分位见计分表。</div><div class="chart"><canvas id="cmpVal"></canvas></div></div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>趋势对比（2019–至今）</h2></div>
+      <div class="insight" id="cmpInsightTrend"></div>
+      <div class="grid2">
+        <div class="box"><h3>营收趋势<span class="info" data-tip="各家营收（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendRev"></canvas></div></div>
+        <div class="box"><h3>客户资产趋势<span class="info" data-tip="各家客户资产（十亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendAum"></canvas></div></div>
+      </div>
+      <div class="grid2">
+        <div class="box"><h3>账户数趋势<span class="info" data-tip="各家账户数（万户）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendFunded"></canvas></div></div>
+        <div class="box"><h3>净利率趋势<span class="info" data-tip="各家净利率（%）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendNM"></canvas></div></div>
+      </div>
+    </section>
+  </main>
+
 
   <div class="footer">
     数据来源：<b>Futu OpenAPI</b>（利润表 / 资产负债 / 现金流 / 主营构成 / 估值 / 经营效率，权威，逐季逐年）+ 本地 <code>Financial Results/</code> 财报PDF（仅富途的券商运营指标：Funded Accounts / AUM / 交易量 / 融资融券余额，经与 OpenAPI 收入侧交叉校验）。同业券商仅接入 OpenAPI 财务数据，运营指标口径不同未强行估算。每次构建产出 <code>data/quality/*.report.json</code> 数据质量报告；校验不过的字段留空显示"—"，不编造。本页为内部经营分析，不构成投资建议。
@@ -347,7 +410,7 @@ const C={accent:'#f5a623',blue:'#5b9bff',green:'#4dd4ac',red:'#ff6b6b',purple:'#
 Chart.defaults.color=C.muted;Chart.defaults.font.family='-apple-system,"PingFang SC",sans-serif';Chart.defaults.font.size=12;
 const axis={grid:{color:C.grid},ticks:{color:C.muted}};
 const legend={labels:{color:C.txt,usePointStyle:true,pointStyleWidth:12,padding:14}};
-let state={view:'boss',period:'annual',ticker:null,displayCur:'HKD'};let charts={};
+let state={view:'boss',period:'annual',ticker:null,displayCur:'HKD',mode:'single'};let charts={};
 const DB = window.DASHBOARD_DB || {companies:{},index:[]};
 const FX = (DB.fx && DB.fx.rates) || {HKD:{HKD:1,USD:0.1285,CNY:0.8992},USD:{HKD:7.78,USD:1,CNY:7.0},CNY:{HKD:1.112,USD:0.1429,CNY:1}};
 let annual=[], quarterly=[], CO=null;
@@ -358,15 +421,16 @@ function fxRate(){const r=FX[reportCur()];return (r&&r[state.displayCur])||1;} /
 // 需要按汇率换算的金额字段（同一量纲，乘同一汇率）；比率/计数/占比不换
 const MONEY_FIELDS=['revenue','cost','gp','op','net','rd','sell','admin','commissionRevenue','interestIncome','otherIncome','assets','netNewAum','margin','totalAssets','totalEquity','operatingCf','freeCf'];
 // trading(交易量)是金额量纲也换；cac 是"币/户"也换；funded/netNew(户数)、*Margin/*率/mix(占比)/assetsPer(是"万币/户"→换)/arpu(币/户→换) 分别处理
-function convertRow(src){
-  const rate=fxRate(); if(rate===1) return src;
+function convRowRate(src, rate){
+  if(rate===1||rate==null) return src;
   const r=Object.assign({},src);
   for(const k of MONEY_FIELDS){ if(typeof r[k]==='number') r[k]=r[k]*rate; }
   if(typeof r.trading==='number') r.trading=r.trading*rate;   // 交易量金额
   if(typeof r.cac==='number') r.cac=r.cac*rate;               // 币/户
-  // 派生 arpu / assetsPer 在 arpu()/assetsPer() 里基于已换算的 revenue/assets 计算，无需在此处理
   return r;
 }
+function convertRow(src){ return convRowRate(src, fxRate()); }
+function fxFor(curr){ return (FX[curr]&&FX[curr][state.displayCur])||1; } // 任意报告币 -> 当前显示币
 function loadCompany(ticker){
   const c = DB.companies && DB.companies[ticker];
   if(!c){console.warn('no company',ticker);return;}
@@ -379,7 +443,8 @@ function applyRows(){
   const q=(CO.quarterly||[]).filter(x=>x.revenue!=null || x.funded!=null || x.assets!=null);
   annual=a.map(convertRow); quarterly=q.map(convertRow);
 }
-function setCurrency(c){state.displayCur=c;['HKD','USD','CNY'].forEach(x=>document.getElementById('cur'+x).classList.toggle('active',x===c));if(CO){applyRows();render();}}
+function setCurrency(c){state.displayCur=c;['HKD','USD','CNY'].forEach(x=>document.getElementById('cur'+x).classList.toggle('active',x===c));if(CO){applyRows();} refresh();}
+function refresh(){ if(state.mode==='compare') renderCompare(); else render(); }
 function applyCompanyChrome(){
   const m=CO.meta||{};
   document.getElementById('coTitle').innerHTML=`${m.display||''} <span class="tick" id="coTick">${m.listing||m.ticker}</span> · 经营看板`;
@@ -477,7 +542,7 @@ function pctStackArea(labels, items){
 const pctAreaOptions={...baseOpt('%'),plugins:{legend,tooltip:{callbacks:{label:(ctx)=>' '+ctx.dataset.label+': '+fmt(ctx.dataset.actualData?.[ctx.dataIndex],'%')}}},scales:{x:{...axis},y:{...axis,min:0,max:100,ticks:{callback:v=>v+'%'}}}};
 function baseOpt(yTitle,y1Title){return {responsive:true,maintainAspectRatio:false,plugins:{legend},interaction:{mode:'index',intersect:false},scales:{x:axis,y:{...axis,title:{display:!!yTitle,text:yTitle,color:C.muted}},y1:y1Title?{position:'right',grid:{drawOnChartArea:false},title:{display:true,text:y1Title,color:C.muted},ticks:{color:C.muted}}:{display:false}}}}
 function setView(v){state.view='boss'} // 已移除投资人视角，仅保留老板视角
-function setPeriod(p){state.period=p;document.getElementById('annualBtn').classList.toggle('active',p==='annual');document.getElementById('quarterlyBtn').classList.toggle('active',p==='quarterly');render()}
+function setPeriod(p){state.period=p;document.getElementById('annualBtn').classList.toggle('active',p==='annual');document.getElementById('quarterlyBtn').classList.toggle('active',p==='quarterly');refresh()}
 function escTip(s){return String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function infoTip(key){const t=METRIC_TIPS[key]||key;return `<span class="info" data-tip="${escTip(t)}">?</span>`}
 function fmtGrowth(v){if(v==null||!Number.isFinite(v))return '—'; const sign=v>0?'+':''; return sign+v.toFixed(1)+'%'}
@@ -649,9 +714,152 @@ function renderRocaInsight(){
  `净利差 ${rocaSpread(cur_).toFixed(0)}bps。`+
  `即每 1 单位客户资产创收 ${roca(cur_).toFixed(0)}bps、耗费 ${eoca(cur_).toFixed(0)}bps，净沉淀 ${rocaSpread(cur_).toFixed(0)}bps。`;
 }
+// ============ 同业对比视图 ============
+const CMP_COLORS={'US.FUTU':C.accent,'US.TIGR':C.blue,'US.IBKR':C.green,'US.HOOD':C.purple,'US.SCHW':C.cyan};
+function cmpYearsAll(){const s=new Set();(DB.index||[]).forEach(c=>{(DB.companies[c.ticker].annual||[]).forEach(r=>{if(/^\d{4}$/.test(r.p))s.add(r.p);});});return[...s].sort();}
+function cmpAssemble(){
+  const sel=document.getElementById('cmpYear'); const year=sel&&sel.value?sel.value:(cmpYearsAll().slice(-1)[0]);
+  const list=(DB.index||[]).map(c=>{
+    const co=DB.companies[c.ticker]; const rate=fxFor(co.meta.currency);
+    const A=co.annual||[]; const raw=A.find(r=>r.p===year); const prevRaw=A.find(r=>r.p===String(+year-1));
+    const eff=(co.efficiency||[]).find(e=>(e.period||'').slice(0,4)===year);
+    return {ticker:c.ticker,name:c.display,cur:co.meta.currency,rate,
+            row:raw?convRowRate(raw,rate):null, prev:prevRaw?convRowRate(prevRaw,rate):null,
+            val:co.valuation||{}, eff, series:A.map(r=>convRowRate(r,rate))};
+  });
+  return {year,list};
+}
+function cmpYoY(d,k){if(!d.row||!d.prev||d.prev[k]==null||!d.prev[k]||d.row[k]==null)return null;return (d.row[k]/d.prev[k]-1)*100;}
+function cmpOpex(r){if(!r)return null;const gp=r.gp!=null?r.gp:(r.revenue!=null&&r.cost!=null?r.revenue-r.cost:null);return (gp!=null&&r.op!=null)?gp-r.op:null;}
+function renderCompare(){
+  const sel=document.getElementById('cmpYear');
+  if(sel && !sel.options.length){const ys=cmpYearsAll();sel.innerHTML=ys.map(y=>`<option value="${y}">${y}</option>`).join('');sel.value=ys.slice(-1)[0];}
+  const CU=cur(); document.getElementById('cmpCurLabel').textContent=CU; document.getElementById('cmpCur2').textContent=CU;
+  const {year,list}=cmpAssemble();
+  // ---- 计分表 ----
+  const arpuOf=d=>d.row&&d.row.revenue&&d.row.funded? d.row.revenue*1e8/(d.row.funded*1e4):null;
+  const aumPerOf=d=>d.row&&d.row.assets!=null&&d.row.funded? d.row.assets*10/d.row.funded:null;
+  const costInc=d=>d.row&&d.row.cost!=null&&d.row.revenue? d.row.cost/d.row.revenue*100:null;
+  const opexRat=d=>{const o=cmpOpex(d.row);return (o!=null&&d.row&&d.row.revenue)?o/d.row.revenue*100:null;};
+  const percap=d=>d.eff&&d.eff.incomePerCapita!=null? d.eff.incomePerCapita*d.rate/1e4:null;
+  const cols=[
+    {t:'营收',u:'亿'+CU,g:d=>d.row&&d.row.revenue,d1:1,better:'h'},
+    {t:'营收YoY',u:'%',g:d=>cmpYoY(d,'revenue'),d1:1,better:'h',pct:1},
+    {t:'净利',u:'亿'+CU,g:d=>d.row&&d.row.net,d1:1,better:'h'},
+    {t:'净利率',u:'%',g:d=>d.row&&d.row.netMargin,d1:1,better:'h'},
+    {t:'经营利润率',u:'%',g:d=>d.row&&d.row.opMargin,d1:1,better:'h'},
+    {t:'成本收入比',u:'%',g:costInc,d1:1,better:'l'},
+    {t:'费用率',u:'%',g:opexRat,d1:1,better:'l'},
+    {t:'账户数',u:'万',g:d=>d.row&&d.row.funded,d1:1,better:'h'},
+    {t:'客户资产',u:'十亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h'},
+    {t:'ARPU',u:CU,g:arpuOf,d1:0,better:'h'},
+    {t:'户均资产',u:'万'+CU,g:aumPerOf,d1:1,better:'h'},
+    {t:'ROCA',u:'bps',g:d=>roca(d.row),d1:0,better:'h'},
+    {t:'EOCA',u:'bps',g:d=>eoca(d.row),d1:0,better:'l'},
+    {t:'PE',u:'x',g:d=>d.val.pe&&d.val.pe.current,d1:1,better:'l'},
+    {t:'人均营收',u:'万'+CU,g:percap,d1:0,better:'h'},
+  ];
+  const vals=cols.map(c=>list.map(d=>{const v=c.g(d);return (typeof v==='number'&&isFinite(v))?v:null;}));
+  const best=cols.map((c,ci)=>{const nn=vals[ci].filter(v=>v!=null);if(!nn.length)return null;return c.better==='h'?Math.max(...nn):Math.min(...nn);});
+  const worst=cols.map((c,ci)=>{const nn=vals[ci].filter(v=>v!=null);if(!nn.length)return null;return c.better==='h'?Math.min(...nn):Math.max(...nn);});
+  let html='<thead><tr><th>指标</th>'+list.map(d=>`<th>${d.name}</th>`).join('')+'</tr></thead><tbody>';
+  cols.forEach((c,ci)=>{
+    html+=`<tr><td><span class="metric-name">${c.t}<span class="unit">${c.u}</span></span></td>`;
+    list.forEach((d,di)=>{const v=vals[ci][di];let cls='';if(v!=null&&list.length>1){if(v===best[ci])cls='num-pos';else if(v===worst[ci])cls='num-neg';}
+      const txt=v==null?'<span class="muted">—</span>':(c.pct&&v>0?'+':'')+v.toLocaleString('zh-CN',{maximumFractionDigits:c.d1,minimumFractionDigits:c.d1});
+      html+=`<td class="${cls}">${txt}</td>`;});
+    html+='</tr>';
+  });
+  document.getElementById('cmpTable').innerHTML=html+'</tbody>';
+  // ---- 图表 ----
+  const names=list.map(d=>d.name);
+  const col=list.map(d=>CMP_COLORS[d.ticker]||C.blue);
+  const grouped=(id,dss,yt,y1t)=>chart(id,{type:'bar',data:{labels:names,datasets:dss},options:baseOpt(yt||'',y1t)});
+  const arr=(fn)=>list.map(fn);
+  grouped('cmpMargins',[ds('毛利率%',arr(d=>d.row&&d.row.grossMargin),C.green,'bar'),ds('经营利润率%',arr(d=>d.row&&d.row.opMargin),C.accent,'bar'),ds('净利率%',arr(d=>d.row&&d.row.netMargin),C.blue,'bar')],'%');
+  grouped('cmpCostRatio',[ds('成本收入比%',arr(costInc),C.red,'bar'),ds('费用率%',arr(opexRat),C.yellow,'bar'),ds('净利率%',arr(d=>d.row&&d.row.netMargin),C.green,'bar')],'%');
+  const rr=(f)=>arr(d=>d.row&&d.row.revenue&&d.row[f]!=null?d.row[f]/d.row.revenue*100:null);
+  grouped('cmpCostMix',[ds('营业成本%',rr('cost'),C.red,'bar'),ds('研发%',rr('rd'),C.blue,'bar'),ds('销售%',rr('sell'),C.yellow,'bar'),ds('管理%',rr('admin'),C.purple,'bar')],'占营收%');
+  grouped('cmpScale',[ds('营收(亿'+CU+')',arr(d=>d.row&&d.row.revenue),C.accent,'bar'),ds('净利(亿'+CU+')',arr(d=>d.row&&d.row.net),C.green,'bar')],'亿'+CU);
+  grouped('cmpGrowth',[ds('营收YoY%',arr(d=>cmpYoY(d,'revenue')),C.accent,'bar'),ds('客户资产YoY%',arr(d=>cmpYoY(d,'assets')),C.green,'bar'),ds('账户数YoY%',arr(d=>cmpYoY(d,'funded')),C.blue,'bar')],'%');
+  chart('cmpUnit',{type:'bar',data:{labels:names,datasets:[ds('ARPU('+CU+')',arr(arpuOf),C.green,'bar','y'),ds('户均资产(万'+CU+')',arr(aumPerOf),C.purple,'bar','y1')]},options:baseOpt(CU,'万'+CU)});
+  grouped('cmpRoca',[ds('ROCA(bps)',arr(d=>roca(d.row)),C.accent,'bar'),ds('EOCA(bps)',arr(d=>eoca(d.row)),C.cyan,'bar')],'bps');
+  // 收入结构 100% 堆叠
+  chart('cmpMix',{type:'bar',data:{labels:names,datasets:[
+    ds('佣金%',arr(d=>d.row&&d.row.mix?d.row.mix.comm:null),C.accent,'bar','y',{stack:'m'}),
+    ds('利息%',arr(d=>d.row&&d.row.mix?d.row.mix.int:null),C.blue,'bar','y',{stack:'m'}),
+    ds('其他%',arr(d=>d.row&&d.row.mix?d.row.mix.oth:null),C.purple,'bar','y',{stack:'m'})]},
+    options:{...baseOpt('%'),scales:{x:{...axis,stacked:true},y:{...axis,stacked:true,min:0,max:100}}}});
+  grouped('cmpVal',[ds('PE',arr(d=>d.val.pe&&d.val.pe.current),C.accent,'bar'),ds('PB',arr(d=>d.val.pb&&d.val.pb.current),C.blue,'bar'),ds('PS',arr(d=>d.val.ps&&d.val.ps.current),C.purple,'bar')],'x');
+  // ---- 趋势多线 ----
+  const years=cmpYearsAll();
+  const trend=(id,field,yt,scale)=>{
+    const dss=list.map(d=>{const m={};d.series.forEach(r=>{if(/^\d{4}$/.test(r.p))m[r.p]=r[field];});
+      return {type:'line',label:d.name,data:years.map(y=>{const v=m[y];return v==null?null:(scale?v*scale:v);}),borderColor:CMP_COLORS[d.ticker],backgroundColor:(CMP_COLORS[d.ticker]||'#888')+'22',borderWidth:2,pointRadius:2,tension:.28,spanGaps:true};});
+    chart(id,{data:{labels:years,datasets:dss},options:baseOpt(yt)});
+  };
+  trend('cmpTrendRev','revenue','亿'+CU);
+  trend('cmpTrendAum','assets','十亿'+CU);
+  trend('cmpTrendFunded','funded','万户');
+  trend('cmpTrendNM','netMargin','%');
+  renderCompareInsights(list, year, CU, {arpuOf, aumPerOf, costInc, opexRat});
+  setupTooltips();
+}
+function renderCompareInsights(list, year, CU, fns){
+  // 组装每家关键指标
+  const M=list.map(d=>({name:d.name, ticker:d.ticker,
+    rev:d.row&&d.row.revenue, net:d.row&&d.row.net, nm:d.row&&d.row.netMargin, om:d.row&&d.row.opMargin, gm:d.row&&d.row.grossMargin,
+    costInc:fns.costInc(d), opex:fns.opexRat(d), funded:d.row&&d.row.funded, assets:d.row&&d.row.assets,
+    arpu:fns.arpuOf(d), aumPer:fns.aumPerOf(d), roca:roca(d.row), eoca:eoca(d.row),
+    revYoY:cmpYoY(d,'revenue'), aumYoY:cmpYoY(d,'assets'), fundedYoY:cmpYoY(d,'funded'),
+    pe:d.val.pe&&d.val.pe.current, pePct:d.val.pe&&d.val.pe.percentile, mix:d.row&&d.row.mix}));
+  const has=k=>M.filter(m=>typeof m[k]==='number'&&isFinite(m[k]));
+  const top=(k,dir='h')=>{const a=has(k);if(!a.length)return null;return a.slice().sort((x,y)=>dir==='h'?y[k]-x[k]:x[k]-y[k])[0];};
+  const f1=v=>v==null?'—':v.toLocaleString('zh-CN',{maximumFractionDigits:1});
+  const f0=v=>v==null?'—':Math.round(v).toLocaleString('zh-CN');
+  const pct=v=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+'%';
+  const set=(id,h)=>{const el=document.getElementById(id);if(el)el.innerHTML=h;};
+  const B=s=>`<b>${s}</b>`;
+  // 模型二分：高变现活跃交易 vs 资产托管型（按 ROCA 阈值 ~80bps）
+  const heavy=M.filter(m=>m.roca!=null&&m.roca<80).map(m=>m.name);
+  const light=M.filter(m=>m.roca!=null&&m.roca>=80).map(m=>m.name);
+
+  // 1) 总览
+  const revL=top('rev'), nmL=top('nm'), rocaL=top('roca'), scaleGap=(()=>{const a=has('rev');if(a.length<2)return null;const mx=Math.max(...a.map(m=>m.rev)),mn=Math.min(...a.map(m=>m.rev));return mn?(mx/mn):null;})();
+  set('cmpInsightOverview', `<b>【格局】${year} 年</b>：${revL?B(revL.name)+`营收规模最大（${f1(revL.rev)}亿${CU}）`:''}，${nmL?B(nmL.name)+`盈利质量最优（净利率 ${f1(nmL.nm)}%）`:''}，${rocaL?B(rocaL.name)+`单位资产变现最强（ROCA ${f0(rocaL.roca)}bps）`:''}。`+
+    (scaleGap?`同业营收体量最高与最低相差约 ${scaleGap.toFixed(0)} 倍，处于不同量级。`:'')+
+    (light.length&&heavy.length?`<br><b>两类模型</b>：${light.join('、')} 属<b>高变现活跃交易/融资</b>模型（单位资产 take 高）；${heavy.join('、')} 更偏<b>资产托管/银行</b>模型（规模大、单位资产变现薄）——横比时“大而薄”与“小而厚”不可混为一谈。`:''));
+
+  // 2) 盈利与成本
+  const costL=top('costInc','l'), opexL=top('opex','l');
+  const levNote=(()=>{const g=has('gm'),n=has('nm');if(!g.length||!n.length)return '';const gl=top('gm'),nl=top('nm');return `毛利率高不等于净利率高：${B(gl.name)}毛利率居首（${f1(gl.gm)}%），但净利率冠军是 ${B(nl.name)}（${f1(nl.nm)}%），差异来自费用与经营杠杆。`;})();
+  set('cmpInsightProfit', `<b>【盈利与成本】</b>${nmL?B(nmL.name)+`净利率领先（${f1(nmL.nm)}%）`:''}${costL?`；成本控制看成本收入比，${B(costL.name)}最低（${f1(costL.costInc)}%），单位收入耗费最省`:''}。`+
+    (opexL?`费用率（研发+销售+管理/营收）最低为 ${B(opexL.name)}（${f1(opexL.opex)}%）。`:'')+(levNote?`<br>${levNote}`:''));
+
+  // 3) 成长与单位经济
+  const revG=top('revYoY'), aumG=top('aumYoY'), acctG=top('fundedYoY'), arpuL=top('arpu'), aumPerL=top('aumPer');
+  const schw=M.find(m=>m.ticker==='US.SCHW');
+  set('cmpInsightGrowth', `<b>【成长】</b>${revG?B(revG.name)+`营收增速最快（${pct(revG.revYoY)}）`:''}${aumG?`，${B(aumG.name)}客户资产扩张最快（${pct(aumG.aumYoY)}）`:''}${acctG?`，${B(acctG.name)}获客最猛（账户 ${pct(acctG.fundedYoY)}）`:''}。`+
+    `<br><b>【单位经济】</b>核心恒等式 <b>ARPU = ROCA × 户均资产</b>。${arpuL?B(arpuL.name)+`单客变现最高（ARPU ${f0(arpuL.arpu)} ${CU}）`:''}。`+
+    (schw&&schw.aumPer!=null&&schw.roca!=null?`<b>口径提醒</b>：${B('嘉信')}户均资产看似高（${f1(schw.aumPer)}万），但 ROCA 仅 ${f0(schw.roca)}bps——其“客户总资产”含 RIA 托管/投顾资产，与零售账户数口径不完全对应，故户均资产被摊高、ARPU 反而低，横比时勿只看户均资产。`:''));
+
+  // 4) 估值
+  const peLow=top('pe','l'), peHigh=top('pe','h');
+  const cheapQual=(peLow&&peLow.pePct!=null)?`，历史分位 ${f0(peLow.pePct)}%`:'';
+  set('cmpInsightVal', `<b>【估值】</b>${peLow?B(peLow.name)+`最便宜（PE ${f1(peLow.pe)}${cheapQual}）`:''}${peHigh?`，${B(peHigh.name)}最贵（PE ${f1(peHigh.pe)}）`:''}。`+
+    `结合质量看：估值高低需与成长、ROCA、净利率匹配——低 PE 若伴随高 ROCA/高增长，可能是错杀；高 PE 需由更快成长支撑。`);
+
+  // 5) 趋势
+  set('cmpInsightTrend', `<b>【趋势】</b>看四条线的<b>斜率与交叉</b>：营收/客户资产/账户数的相对增速决定份额迁移，净利率趋势反映经营杠杆兑现。`+
+    (aumG?`${B(aumG.name)}资产增速最快，若持续将逐步改变同业资产格局；`:'')+`关注是否有公司“账户增速快但 ARPU/净利率走弱”——那是以量换质的信号。`);
+}
 function render(){renderKpis();renderFinancialReportTable();renderCharts();renderInsights();renderRocaInsight();renderValuation();applyIndustryVisibility();setupTooltips()}
-function setCompany(t){loadCompany(t);buildCompanySeg();render();try{const u=new URL(location);u.searchParams.set('ticker',t);history.replaceState(null,'',u)}catch(e){}}
-function buildCompanySeg(){const seg=document.getElementById('companySeg');if(!seg)return;seg.innerHTML=(DB.index||[]).map(c=>`<button class="${c.ticker===state.ticker?'active':''}" onclick="setCompany('${c.ticker}')" title="${c.listing||''}">${c.display}</button>`).join('')}
+function setCompany(t){state.mode='single';document.getElementById('bossView').classList.remove('hidden');document.getElementById('compareView').classList.add('hidden');loadCompany(t);buildCompanySeg();render();try{const u=new URL(location);u.searchParams.set('ticker',t);history.replaceState(null,'',u)}catch(e){}}
+function setCompareMode(){state.mode='compare';document.getElementById('bossView').classList.add('hidden');document.getElementById('compareView').classList.remove('hidden');buildCompanySeg();renderCompare();}
+function buildCompanySeg(){const seg=document.getElementById('companySeg');if(!seg)return;
+  const btns=(DB.index||[]).map(c=>`<button class="${state.mode==='single'&&c.ticker===state.ticker?'active':''}" onclick="setCompany('${c.ticker}')" title="${c.listing||''}">${c.display}</button>`).join('');
+  seg.innerHTML=btns+`<button class="${state.mode==='compare'?'active':''}" onclick="setCompareMode()" title="同业横向对比" style="border-left:1px solid var(--line)">📊 同业对比</button>`;
+}
 // 行业自适应：无运营指标(同业券商)时隐藏依赖运营指标的模块，避免空图/误导
 function applyIndustryVisibility(){
   const hasOp = document.body.dataset.hasOperational==='1';
