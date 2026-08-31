@@ -7,8 +7,8 @@
   "listing": "NASDAQ:IBKR",
   "hk_listing": null,
   "currency": "USD",
-  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
-  "generated_at": "2026-08-31T09:35:59+08:00",
+  "unit_note": "利润表金额=亿(报告币); AUM=亿; 交易量=万亿; 融资余额=亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T16:33:07+08:00",
   "sources": [
    "futu_openapi",
    "SEC EDGAR 8-K exhibit 99.1"
@@ -166,7 +166,7 @@
    "otherIncome": 11.0034,
    "funded": null,
    "netNew": null,
-   "assets": 15.2,
+   "assets": 152.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
@@ -200,12 +200,12 @@
    "otherIncome": 9.2211,
    "funded": null,
    "netNew": null,
-   "assets": 22.1,
+   "assets": 221.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000003/0001381197-11-000003.txt",
-   "netNewAum": 6.9
+   "netNewAum": 69.0
   },
   {
    "p": "2011",
@@ -235,12 +235,12 @@
    "otherIncome": 13.5831,
    "funded": null,
    "netNew": null,
-   "assets": 25.1,
+   "assets": 251.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000002/0001381197-12-000002.txt",
-   "netNewAum": 3.0
+   "netNewAum": 30.0
   },
   {
    "p": "2012",
@@ -270,12 +270,12 @@
    "otherIncome": 11.3052,
    "funded": null,
    "netNew": null,
-   "assets": 32.9,
+   "assets": 329.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000003/0001381197-13-000003.txt",
-   "netNewAum": 7.8
+   "netNewAum": 78.0
   },
   {
    "p": "2013",
@@ -305,12 +305,12 @@
    "otherIncome": 10.762,
    "funded": null,
    "netNew": null,
-   "assets": 45.7,
+   "assets": 457.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000002/0001381197-14-000002.txt",
-   "netNewAum": 12.8
+   "netNewAum": 128.0
   },
   {
    "p": "2014",
@@ -340,12 +340,12 @@
    "otherIncome": 10.433,
    "funded": 28.1,
    "netNew": null,
-   "assets": 56.7,
+   "assets": 567.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000002/0001381197-15-000002.txt",
-   "netNewAum": 11.0
+   "netNewAum": 110.0
   },
   {
    "p": "2015",
@@ -375,12 +375,12 @@
    "otherIncome": 11.89,
    "funded": 33.1,
    "netNew": 5.0,
-   "assets": 67.4,
+   "assets": 674.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000049/0001381197-16-000049.txt",
-   "netNewAum": 10.7
+   "netNewAum": 107.0
   },
   {
    "p": "2016",
@@ -436,7 +436,7 @@
    "otherIncome": 14.61,
    "funded": 48.3,
    "netNew": null,
-   "assets": 124.8,
+   "assets": 1248.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
@@ -470,12 +470,12 @@
    "otherIncome": 16.34,
    "funded": 59.8,
    "netNew": 11.5,
-   "assets": 128.4,
+   "assets": 1284.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000008/0001381197-19-000008.txt",
-   "netNewAum": 3.6
+   "netNewAum": 36.0
   },
   {
    "p": "2019",
@@ -502,12 +502,12 @@
    "netMargin": 42.32,
    "funded": 69.0,
    "netNew": 9.2,
-   "assets": 174.1,
+   "assets": 1741.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000003/0001381197-20-000003.txt",
-   "netNewAum": 45.7
+   "netNewAum": 457.0
   },
   {
    "p": "2020",
@@ -534,12 +534,12 @@
    "netMargin": 48.72,
    "funded": 107.0,
    "netNew": 38.0,
-   "assets": 288.6,
+   "assets": 2886.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000004/0001381197-21-000004.txt",
-   "netNewAum": 114.5
+   "netNewAum": 1145.0
   },
   {
    "p": "2021",
@@ -575,12 +575,12 @@
    "otherIncome": 2.18,
    "funded": 168.0,
    "netNew": 61.0,
-   "assets": 373.8,
+   "assets": 3738.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000006/0001381197-22-000006.txt",
-   "netNewAum": 85.2
+   "netNewAum": 852.0
   },
   {
    "p": "2022",
@@ -616,12 +616,12 @@
    "otherIncome": 1.84,
    "funded": 209.0,
    "netNew": 41.0,
-   "assets": 306.7,
+   "assets": 3067.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000008/0001381197-23-000008.txt",
-   "netNewAum": -67.1
+   "netNewAum": -671.0
   },
   {
    "p": "2023",
@@ -657,12 +657,12 @@
    "otherIncome": 1.97,
    "funded": 256.0,
    "netNew": 47.0,
-   "assets": 426.0,
+   "assets": 4260.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000050/0001381197-24-000050.txt",
-   "netNewAum": 119.3
+   "netNewAum": 1193.0
   },
   {
    "p": "2024",
@@ -698,12 +698,12 @@
    "otherIncome": 2.8,
    "funded": 334.0,
    "netNew": 78.0,
-   "assets": 568.2,
+   "assets": 5682.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000027/0001381197-25-000027.txt",
-   "netNewAum": 142.2
+   "netNewAum": 1422.0
   },
   {
    "p": "2025",
@@ -739,12 +739,12 @@
    "otherIncome": 2.91,
    "funded": 440.0,
    "netNew": 106.0,
-   "assets": 779.9,
+   "assets": 7799.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000119312526016540/0001193125-26-016540.txt",
-   "netNewAum": 211.7
+   "netNewAum": 2117.0
   }
  ],
  "quarterly": [
@@ -1145,7 +1145,7 @@
    "otherIncome": 2.0041,
    "funded": null,
    "netNew": null,
-   "assets": 15.2,
+   "assets": 152.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
@@ -1257,7 +1257,7 @@
    "otherIncome": 1.8626,
    "funded": null,
    "netNew": null,
-   "assets": 22.1,
+   "assets": 221.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
@@ -1291,12 +1291,12 @@
    "otherIncome": 3.6789,
    "funded": null,
    "netNew": null,
-   "assets": 24.8,
+   "assets": 248.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000110465911021525/0001104659-11-021525.txt",
-   "netNewAum": 2.7
+   "netNewAum": 27.0
   },
   {
    "p": "11Q2",
@@ -1326,12 +1326,12 @@
    "otherIncome": 2.9694,
    "funded": null,
    "netNew": null,
-   "assets": 25.7,
+   "assets": 257.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000026/0001381197-11-000026.txt",
-   "netNewAum": 0.9
+   "netNewAum": 9.0
   },
   {
    "p": "11Q3",
@@ -1361,12 +1361,12 @@
    "otherIncome": 3.8553,
    "funded": null,
    "netNew": null,
-   "assets": 23.3,
+   "assets": 233.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119711000050/0001381197-11-000050.txt",
-   "netNewAum": -2.4
+   "netNewAum": -24.0
   },
   {
    "p": "11Q4",
@@ -1396,12 +1396,12 @@
    "otherIncome": 3.0796,
    "funded": null,
    "netNew": null,
-   "assets": 25.1,
+   "assets": 251.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000002/0001381197-12-000002.txt",
-   "netNewAum": 1.8
+   "netNewAum": 18.0
   },
   {
    "p": "12Q1",
@@ -1431,12 +1431,12 @@
    "otherIncome": 3.0392,
    "funded": null,
    "netNew": null,
-   "assets": 28.9,
+   "assets": 289.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000027/0001381197-12-000027.txt",
-   "netNewAum": 3.8
+   "netNewAum": 38.0
   },
   {
    "p": "12Q2",
@@ -1466,12 +1466,12 @@
    "otherIncome": 2.6089,
    "funded": null,
    "netNew": null,
-   "assets": 28.6,
+   "assets": 286.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000045/0001381197-12-000045.txt",
-   "netNewAum": -0.3
+   "netNewAum": -3.0
   },
   {
    "p": "12Q3",
@@ -1501,12 +1501,12 @@
    "otherIncome": 3.186,
    "funded": null,
    "netNew": null,
-   "assets": 31.5,
+   "assets": 315.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119712000069/0001381197-12-000069.txt",
-   "netNewAum": 2.9
+   "netNewAum": 29.0
   },
   {
    "p": "12Q4",
@@ -1536,12 +1536,12 @@
    "otherIncome": 2.4711,
    "funded": null,
    "netNew": null,
-   "assets": 32.9,
+   "assets": 329.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000003/0001381197-13-000003.txt",
-   "netNewAum": 1.4
+   "netNewAum": 14.0
   },
   {
    "p": "13Q1",
@@ -1571,12 +1571,12 @@
    "otherIncome": 2.161,
    "funded": 21.7,
    "netNew": null,
-   "assets": 35.6,
+   "assets": 356.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000019/0001381197-13-000019.txt",
-   "netNewAum": 2.7
+   "netNewAum": 27.0
   },
   {
    "p": "13Q2",
@@ -1606,12 +1606,12 @@
    "otherIncome": 2.839,
    "funded": 22.4,
    "netNew": 0.7,
-   "assets": 37.4,
+   "assets": 374.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000032/0001381197-13-000032.txt",
-   "netNewAum": 1.8
+   "netNewAum": 18.0
   },
   {
    "p": "13Q3",
@@ -1641,12 +1641,12 @@
    "otherIncome": 3.263,
    "funded": 23.1,
    "netNew": 0.7,
-   "assets": 41.4,
+   "assets": 414.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119713000042/0001381197-13-000042.txt",
-   "netNewAum": 4.0
+   "netNewAum": 40.0
   },
   {
    "p": "13Q4",
@@ -1676,12 +1676,12 @@
    "otherIncome": 2.499,
    "funded": null,
    "netNew": null,
-   "assets": 45.7,
+   "assets": 457.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000002/0001381197-14-000002.txt",
-   "netNewAum": 4.3
+   "netNewAum": 43.0
   },
   {
    "p": "14Q1",
@@ -1711,12 +1711,12 @@
    "otherIncome": 3.549,
    "funded": 25.2,
    "netNew": null,
-   "assets": 49.0,
+   "assets": 490.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000030/0001381197-14-000030.txt",
-   "netNewAum": 3.3
+   "netNewAum": 33.0
   },
   {
    "p": "14Q2",
@@ -1746,12 +1746,12 @@
    "otherIncome": 3.093,
    "funded": 26.2,
    "netNew": 1.0,
-   "assets": 53.9,
+   "assets": 539.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000045/0001381197-14-000045.txt",
-   "netNewAum": 4.9
+   "netNewAum": 49.0
   },
   {
    "p": "14Q3",
@@ -1781,12 +1781,12 @@
    "otherIncome": 1.71,
    "funded": 27.2,
    "netNew": 1.0,
-   "assets": 54.9,
+   "assets": 549.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119714000054/0001381197-14-000054.txt",
-   "netNewAum": 1.0
+   "netNewAum": 10.0
   },
   {
    "p": "14Q4",
@@ -1816,12 +1816,12 @@
    "otherIncome": 2.081,
    "funded": 28.1,
    "netNew": 0.9,
-   "assets": 56.7,
+   "assets": 567.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000002/0001381197-15-000002.txt",
-   "netNewAum": 1.8
+   "netNewAum": 18.0
   },
   {
    "p": "15Q1",
@@ -1851,12 +1851,12 @@
    "otherIncome": 1.72,
    "funded": 29.6,
    "netNew": 1.5,
-   "assets": 61.2,
+   "assets": 612.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000011/0001381197-15-000011.txt",
-   "netNewAum": 4.5
+   "netNewAum": 45.0
   },
   {
    "p": "15Q2",
@@ -1886,12 +1886,12 @@
    "otherIncome": 3.87,
    "funded": 31.0,
    "netNew": 1.4,
-   "assets": 66.0,
+   "assets": 660.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000023/0001381197-15-000023.txt",
-   "netNewAum": 4.8
+   "netNewAum": 48.0
   },
   {
    "p": "15Q3",
@@ -1921,12 +1921,12 @@
    "otherIncome": 3.59,
    "funded": 32.2,
    "netNew": 1.2,
-   "assets": 62.1,
+   "assets": 621.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119715000037/0001381197-15-000037.txt",
-   "netNewAum": -3.9
+   "netNewAum": -39.0
   },
   {
    "p": "15Q4",
@@ -1956,12 +1956,12 @@
    "otherIncome": 2.71,
    "funded": 33.1,
    "netNew": 0.9,
-   "assets": 67.4,
+   "assets": 674.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000049/0001381197-16-000049.txt",
-   "netNewAum": 5.3
+   "netNewAum": 53.0
   },
   {
    "p": "16Q1",
@@ -1988,12 +1988,12 @@
    "netMargin": 85.4,
    "funded": 34.5,
    "netNew": 1.4,
-   "assets": 70.1,
+   "assets": 701.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000060/0001381197-16-000060.txt",
-   "netNewAum": 2.7
+   "netNewAum": 27.0
   },
   {
    "p": "16Q2",
@@ -2020,12 +2020,12 @@
    "netMargin": 60.61,
    "funded": 35.7,
    "netNew": 1.2,
-   "assets": 73.7,
+   "assets": 737.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000068/0001381197-16-000068.txt",
-   "netNewAum": 3.6
+   "netNewAum": 36.0
   },
   {
    "p": "16Q3",
@@ -2052,12 +2052,12 @@
    "netMargin": 49.56,
    "funded": 37.0,
    "netNew": 1.3,
-   "assets": 82.7,
+   "assets": 827.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119716000089/0001381197-16-000089.txt",
-   "netNewAum": 9.0
+   "netNewAum": 90.0
   },
   {
    "p": "16Q4",
@@ -2107,7 +2107,7 @@
    "netMargin": 58.56,
    "funded": 40.6,
    "netNew": null,
-   "assets": 96.8,
+   "assets": 968.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
@@ -2138,12 +2138,12 @@
    "netMargin": 49.34,
    "funded": 42.8,
    "netNew": 2.2,
-   "assets": 104.8,
+   "assets": 1048.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000114036117028116/0001140361-17-028116.txt",
-   "netNewAum": 8.0
+   "netNewAum": 80.0
   },
   {
    "p": "17Q3",
@@ -2170,12 +2170,12 @@
    "netMargin": 59.23,
    "funded": 45.7,
    "netNew": 2.9,
-   "assets": 115.7,
+   "assets": 1157.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119717000032/0001381197-17-000032.txt",
-   "netNewAum": 10.9
+   "netNewAum": 109.0
   },
   {
    "p": "17Q4",
@@ -2202,12 +2202,12 @@
    "netMargin": 35.19,
    "funded": 48.3,
    "netNew": 2.6,
-   "assets": 124.8,
+   "assets": 1248.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000003/0001381197-18-000003.txt",
-   "netNewAum": 9.1
+   "netNewAum": 91.0
   },
   {
    "p": "18Q1",
@@ -2234,12 +2234,12 @@
    "netMargin": 58.64,
    "funded": 51.7,
    "netNew": 3.4,
-   "assets": 129.2,
+   "assets": 1292.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000009/0001381197-18-000009.txt",
-   "netNewAum": 4.4
+   "netNewAum": 44.0
   },
   {
    "p": "18Q2",
@@ -2266,12 +2266,12 @@
    "netMargin": 48.68,
    "funded": 54.2,
    "netNew": 2.5,
-   "assets": 134.7,
+   "assets": 1347.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000020/0001381197-18-000020.txt",
-   "netNewAum": 5.5
+   "netNewAum": 55.0
   },
   {
    "p": "18Q3",
@@ -2298,12 +2298,12 @@
    "netMargin": 48.04,
    "funded": 57.6,
    "netNew": 3.4,
-   "assets": 142.5,
+   "assets": 1425.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119718000056/0001381197-18-000056.txt",
-   "netNewAum": 7.8
+   "netNewAum": 78.0
   },
   {
    "p": "18Q4",
@@ -2330,12 +2330,12 @@
    "netMargin": 41.08,
    "funded": 59.8,
    "netNew": 2.2,
-   "assets": 128.4,
+   "assets": 1284.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000008/0001381197-19-000008.txt",
-   "netNewAum": -14.1
+   "netNewAum": -141.0
   },
   {
    "p": "19Q1",
@@ -2362,12 +2362,12 @@
    "netMargin": 52.6,
    "funded": 62.3,
    "netNew": 2.5,
-   "assets": 147.6,
+   "assets": 1476.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000019/0001381197-19-000019.txt",
-   "netNewAum": 19.2
+   "netNewAum": 192.0
   },
   {
    "p": "19Q2",
@@ -2394,12 +2394,12 @@
    "netMargin": 32.56,
    "funded": 64.5,
    "netNew": 2.2,
-   "assets": 153.1,
+   "assets": 1531.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000042/0001381197-19-000042.txt",
-   "netNewAum": 5.5
+   "netNewAum": 55.0
   },
   {
    "p": "19Q3",
@@ -2426,12 +2426,12 @@
    "netMargin": 37.83,
    "funded": 66.6,
    "netNew": 2.1,
-   "assets": 156.6,
+   "assets": 1566.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119719000084/0001381197-19-000084.txt",
-   "netNewAum": 3.5
+   "netNewAum": 35.0
   },
   {
    "p": "19Q4",
@@ -2458,12 +2458,12 @@
    "netMargin": 47.27,
    "funded": 69.0,
    "netNew": 2.4,
-   "assets": 174.1,
+   "assets": 1741.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000003/0001381197-20-000003.txt",
-   "netNewAum": 17.5
+   "netNewAum": 175.0
   },
   {
    "p": "20Q1",
@@ -2490,12 +2490,12 @@
    "netMargin": 42.9,
    "funded": 76.0,
    "netNew": 7.0,
-   "assets": 160.7,
+   "assets": 1607.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000013/0001381197-20-000013.txt",
-   "netNewAum": -13.4
+   "netNewAum": -134.0
   },
   {
    "p": "20Q2",
@@ -2522,12 +2522,12 @@
    "netMargin": 36.96,
    "funded": 87.6,
    "netNew": 11.6,
-   "assets": 203.2,
+   "assets": 2032.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000026/0001381197-20-000026.txt",
-   "netNewAum": 42.5
+   "netNewAum": 425.0
   },
   {
    "p": "20Q3",
@@ -2554,12 +2554,12 @@
    "netMargin": 53.55,
    "funded": 98.1,
    "netNew": 10.5,
-   "assets": 232.7,
+   "assets": 2327.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119720000054/0001381197-20-000054.txt",
-   "netNewAum": 29.5
+   "netNewAum": 295.0
   },
   {
    "p": "20Q4",
@@ -2586,12 +2586,12 @@
    "netMargin": 61.29,
    "funded": 107.0,
    "netNew": 8.9,
-   "assets": 288.6,
+   "assets": 2886.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000004/0001381197-21-000004.txt",
-   "netNewAum": 55.9
+   "netNewAum": 559.0
   },
   {
    "p": "21Q1",
@@ -2618,12 +2618,12 @@
    "netMargin": 68.3,
    "funded": 133.0,
    "netNew": 26.0,
-   "assets": 330.6,
+   "assets": 3306.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000011/0001381197-21-000011.txt",
-   "netNewAum": 42.0
+   "netNewAum": 420.0
   },
   {
    "p": "21Q2",
@@ -2650,12 +2650,12 @@
    "netMargin": 75.64,
    "funded": 141.0,
    "netNew": 8.0,
-   "assets": 363.5,
+   "assets": 3635.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000024/0001381197-21-000024.txt",
-   "netNewAum": 32.9
+   "netNewAum": 329.0
   },
   {
    "p": "21Q3",
@@ -2682,12 +2682,12 @@
    "netMargin": 30.07,
    "funded": 154.0,
    "netNew": 13.0,
-   "assets": 353.8,
+   "assets": 3538.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119721000041/0001381197-21-000041.txt",
-   "netNewAum": -9.7
+   "netNewAum": -97.0
   },
   {
    "p": "21Q4",
@@ -2723,12 +2723,12 @@
    "otherIncome": -19.94,
    "funded": 168.0,
    "netNew": 14.0,
-   "assets": 373.8,
+   "assets": 3738.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000006/0001381197-22-000006.txt",
-   "netNewAum": 20.0
+   "netNewAum": 200.0
   },
   {
    "p": "22Q1",
@@ -2764,12 +2764,12 @@
    "otherIncome": 0.14,
    "funded": 181.0,
    "netNew": 13.0,
-   "assets": 355.9,
+   "assets": 3559.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000015/0001381197-22-000015.txt",
-   "netNewAum": -17.9
+   "netNewAum": -179.0
   },
   {
    "p": "22Q2",
@@ -2805,12 +2805,12 @@
    "otherIncome": -0.14,
    "funded": 192.0,
    "netNew": 11.0,
-   "assets": 294.8,
+   "assets": 2948.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000027/0001381197-22-000027.txt",
-   "netNewAum": -61.1
+   "netNewAum": -611.0
   },
   {
    "p": "22Q3",
@@ -2846,12 +2846,12 @@
    "otherIncome": -0.03,
    "funded": 201.0,
    "netNew": 9.0,
-   "assets": 287.1,
+   "assets": 2871.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119722000049/0001381197-22-000049.txt",
-   "netNewAum": -7.7
+   "netNewAum": -77.0
   },
   {
    "p": "22Q4",
@@ -2887,12 +2887,12 @@
    "otherIncome": 1.87,
    "funded": 209.0,
    "netNew": 8.0,
-   "assets": 306.7,
+   "assets": 3067.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000008/0001381197-23-000008.txt",
-   "netNewAum": 19.6
+   "netNewAum": 196.0
   },
   {
    "p": "23Q1",
@@ -2928,12 +2928,12 @@
    "otherIncome": 0.62,
    "funded": 220.0,
    "netNew": 11.0,
-   "assets": 343.1,
+   "assets": 3431.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000017/0001381197-23-000017.txt",
-   "netNewAum": 36.4
+   "netNewAum": 364.0
   },
   {
    "p": "23Q2",
@@ -2969,12 +2969,12 @@
    "otherIncome": 0.47,
    "funded": 229.0,
    "netNew": 9.0,
-   "assets": 365.0,
+   "assets": 3650.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000045/0001381197-23-000045.txt",
-   "netNewAum": 21.9
+   "netNewAum": 219.0
   },
   {
    "p": "23Q3",
@@ -3010,12 +3010,12 @@
    "otherIncome": 0.52,
    "funded": 243.0,
    "netNew": 14.0,
-   "assets": 369.8,
+   "assets": 3698.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119723000131/0001381197-23-000131.txt",
-   "netNewAum": 4.8
+   "netNewAum": 48.0
   },
   {
    "p": "23Q4",
@@ -3051,12 +3051,12 @@
    "otherIncome": 0.55,
    "funded": 256.0,
    "netNew": 13.0,
-   "assets": 426.0,
+   "assets": 4260.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000050/0001381197-24-000050.txt",
-   "netNewAum": 56.2
+   "netNewAum": 562.0
   },
   {
    "p": "24Q1",
@@ -3092,12 +3092,12 @@
    "otherIncome": 0.77,
    "funded": 275.0,
    "netNew": 19.0,
-   "assets": 465.9,
+   "assets": 4659.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000086/0001381197-24-000086.txt",
-   "netNewAum": 39.9
+   "netNewAum": 399.0
   },
   {
    "p": "24Q2",
@@ -3133,12 +3133,12 @@
    "otherIncome": 0.68,
    "funded": 292.0,
    "netNew": 17.0,
-   "assets": 497.2,
+   "assets": 4972.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000110/0001381197-24-000110.txt",
-   "netNewAum": 31.3
+   "netNewAum": 313.0
   },
   {
    "p": "24Q3",
@@ -3174,12 +3174,12 @@
    "otherIncome": 0.72,
    "funded": 312.0,
    "netNew": 20.0,
-   "assets": 541.5,
+   "assets": 5415.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000135/0001381197-24-000135.txt",
-   "netNewAum": 44.3
+   "netNewAum": 443.0
   },
   {
    "p": "24Q4",
@@ -3215,12 +3215,12 @@
    "otherIncome": 0.81,
    "funded": 334.0,
    "netNew": 22.0,
-   "assets": 568.2,
+   "assets": 5682.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000027/0001381197-25-000027.txt",
-   "netNewAum": 26.7
+   "netNewAum": 267.0
   },
   {
    "p": "25Q1",
@@ -3256,12 +3256,12 @@
    "otherIncome": 0.78,
    "funded": 362.0,
    "netNew": 28.0,
-   "assets": 573.5,
+   "assets": 5735.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000043/0001381197-25-000043.txt",
-   "netNewAum": 5.3
+   "netNewAum": 53.0
   },
   {
    "p": "25Q2",
@@ -3297,12 +3297,12 @@
    "otherIncome": 0.62,
    "funded": 387.0,
    "netNew": 25.0,
-   "assets": 664.6,
+   "assets": 6646.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000078/0001381197-25-000078.txt",
-   "netNewAum": 91.1
+   "netNewAum": 911.0
   },
   {
    "p": "25Q3",
@@ -3338,12 +3338,12 @@
    "otherIncome": 0.66,
    "funded": 413.0,
    "netNew": 26.0,
-   "assets": 757.5,
+   "assets": 7575.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119725000143/0001381197-25-000143.txt",
-   "netNewAum": 92.9
+   "netNewAum": 929.0
   },
   {
    "p": "25Q4",
@@ -3379,12 +3379,12 @@
    "otherIncome": 0.85,
    "funded": 440.0,
    "netNew": 27.0,
-   "assets": 779.9,
+   "assets": 7799.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000119312526016540/0001193125-26-016540.txt",
-   "netNewAum": 22.4
+   "netNewAum": 224.0
   },
   {
    "p": "26Q1",
@@ -3420,12 +3420,12 @@
    "otherIncome": 0.86,
    "funded": 475.0,
    "netNew": 35.0,
-   "assets": 789.4,
+   "assets": 7894.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000078/0001381197-26-000078.txt",
-   "netNewAum": 9.5
+   "netNewAum": 95.0
   },
   {
    "p": "26Q2",
@@ -3461,12 +3461,12 @@
    "otherIncome": 0.87,
    "funded": 519.0,
    "netNew": 44.0,
-   "assets": 930.3,
+   "assets": 9303.0,
    "assetsBasis": "customer_equity",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000118/0001381197-26-000118.txt",
-   "netNewAum": 140.9
+   "netNewAum": 1409.0
   }
  ],
  "valuation": {

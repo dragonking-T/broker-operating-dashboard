@@ -346,7 +346,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
         <span class="badge">对比年度：
           <select id="cmpYear" onchange="renderCompare()" style="background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:3px 8px;font-weight:700"></select>
         </span>
-        <span class="badge">口径：年度 · 金额=亿<span id="cmpCur2">HKD</span> · 账户=万户 · AUM=十亿 · ROCA/EOCA=bps</span>
+        <span class="badge">口径：年度 · 金额=亿<span id="cmpCur2">HKD</span> · 账户=万户 · AUM=亿 · ROCA/EOCA=bps</span>
       </div>
       <div class="box report-card">
         <div class="report-head"><div><h3>综合计分表<span class="info" data-tip="每行一家公司；每列在同业中最优标绿、最差标红。金额已统一为当前显示币种。EOCA/PE/成本收入比 越低越好（低=绿）。">?</span></h3><div class="hint">绿=同业最优，红=最差；跟随顶部币种切换。</div></div></div>
@@ -394,7 +394,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
       <div class="insight" id="cmpInsightTrend"></div>
       <div class="grid2">
         <div class="box"><h3>营收趋势<span class="info" data-tip="各家营收（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendRev"></canvas></div></div>
-        <div class="box"><h3>客户资产趋势<span class="info" data-tip="各家客户资产（十亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendAum"></canvas></div></div>
+        <div class="box"><h3>客户资产趋势<span class="info" data-tip="各家客户资产（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendAum"></canvas></div></div>
       </div>
       <div class="grid2">
         <div class="box"><h3>账户数趋势<span class="info" data-tip="各家账户数（万户）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendFunded"></canvas></div></div>
@@ -522,13 +522,13 @@ function metricVal(r,key){if(!r)return null; if(key==='arpu')return arpu(r); if(
 function growthFor(key){const arr=rows();const idx=currentIndex();const cur=arr[idx];const cv=metricVal(cur,key);if(cv==null)return {pop:null,yoy:null};const prev=arr[idx-1];const yoyRow=state.period==='annual'?arr[idx-1]:arr[idx-4];const pv=metricVal(prev,key);const yv=metricVal(yoyRow,key);return {pop:pv==null?null:(cv/pv-1)*100,yoy:yv==null?null:(cv/yv-1)*100}}
 function yoy(arr,key){return growthFor(key).yoy}
 function arpu(r){return r.revenue&&r.funded? r.revenue*100000000/(r.funded*10000):null}
-function assetsPer(r){return r.assets&&r.funded? r.assets*10/r.funded:null}
+function assetsPer(r){return r.assets&&r.funded? r.assets/r.funded:null}
 function revPart(r,k){return r.revenue&&r.mix? r.revenue*r.mix[k]/100:null}
 function arpuPart(r,k){return r.funded&&revPart(r,k)!=null? revPart(r,k)*100000000/(r.funded*10000):null}
 function takeRate(r){return r.trading&&revPart(r,'comm')? revPart(r,'comm')/r.trading*10:null} // bps: commission(HKD bn) / trading(HKD tn) * 10
-// 客户资产单位经济学：分母用期末AUM(十亿)->亿；ROCA/EOCA 因分子分母同币种，换币不变
+// 客户资产单位经济学：分母用期末AUM(亿)->亿；ROCA/EOCA 因分子分母同币种，换币不变
 function gaapExpense(r){return (r.revenue!=null&&r.op!=null)? (r.revenue-r.op):null} // 总费用=收入-经营利润
-function aumYi(r){return r.assets!=null? r.assets*10:null} // 十亿 -> 亿
+function aumYi(r){return r.assets!=null? r.assets:null} // 客户资产已为亿
 function roca(r){const a=aumYi(r);return (a&&r.revenue!=null)? r.revenue/a*10000:null} // bps
 function eoca(r){const a=aumYi(r);const e=gaapExpense(r);return (a&&e!=null)? e/a*10000:null} // bps
 function rocaSpread(r){const a=roca(r),b=eoca(r);return (a!=null&&b!=null)? a-b:null}
@@ -560,7 +560,7 @@ function fmtPctCell(v){if(v==null||!Number.isFinite(v))return '<span class="mute
 function reportYoY(data,i,key){const cur=data[i]?.[key];if(cur==null)return null;const prev=state.period==='annual'?data[i-1]?.[key]:data[i-4]?.[key];if(prev==null||prev===0)return null;return (cur/prev-1)*100}
 function renderFinancialReportTable(){
  const el=document.getElementById('financialReportTable');if(!el)return;
- const CU=cur();const YI='亿'+CU,SB='十亿'+CU;
+ const CU=cur();const YI='亿'+CU,SB='亿'+CU;
  const pill=document.getElementById('reportUnitPill');if(pill)pill.textContent='单位：亿'+CU+' / % / '+CU;
  const source=rows(); // chronological: old -> new, used for YoY calculation
  const d=[...source].reverse(); // display: new -> old
@@ -602,15 +602,15 @@ function renderFinancialReportTable(){
 }
 function renderKpis(){const r=currentRow();const data=rows();const revenueYoy=growthFor('revenue').yoy;const fundedYoy=growthFor('funded').yoy;const arpuNow=arpu(r);const CU=cur();const guideLo=Math.round(2500*fxRate()),guideHi=Math.round(3000*fxRate());const items=[
  {k:'Funded Accounts（PC）',tip:'Funded Accounts（PC）',v:fmt(r.funded,' 万'),d:'口径：'+periodNote(r)+(r.netNew?' · 净新增 '+fmt(r.netNew,' 万'):''),cls:'blue',dcls:'up',...growthFor('funded')},
- {k:'Total AUM',tip:'Client Assets（AUM）',v:fmt(r.assets,' 十亿'+CU),d:'期末客户资产总量',cls:'blue',dcls:'up',...growthFor('assets')},
+ {k:'Total AUM',tip:'Client Assets（AUM）',v:fmt(r.assets,' 亿'+CU),d:'期末客户资产总量',cls:'blue',dcls:'up',...growthFor('assets')},
  {k:'户均资产',tip:'AUM per Funded Account',v:fmt(assetsPer(r),' 万'+CU),d:'客户资产 / 账户数（AUM per PC）',cls:'blue',dcls:'up',...growthFor('assetsPer')},
- {k:'Net New AUM',tip:'Net New AUM',v:metricVal(r,'netNewAum')==null?'待披露':fmt(metricVal(r,'netNewAum'),' 十亿'+CU),d:'本期 AUM 差分 proxy，非官方净入金',cls:metricVal(r,'netNewAum')>=0?'green':'down',dcls:'warn',...growthFor('netNewAum')},
+ {k:'Net New AUM',tip:'Net New AUM',v:metricVal(r,'netNewAum')==null?'待披露':fmt(metricVal(r,'netNewAum'),' 亿'+CU),d:'本期 AUM 差分 proxy，非官方净入金',cls:metricVal(r,'netNewAum')>=0?'green':'down',dcls:'warn',...growthFor('netNewAum')},
  {k:'Revenue',tip:'Revenue',v:fmt(r.revenue,' 亿'+CU),d:'口径：'+periodNote(r),cls:'accent',dcls:revenueYoy==null?'warn':(revenueYoy>=0?'up':'down'),periodTag:periodTag(r),...growthFor('revenue')},
  {k:'Net Income',tip:'Net Income',v:fmt(r.net,' 亿'+CU),d:'净利率 '+fmt(r.netMargin,'%'),cls:r.netMargin<25?'down':'green',dcls:'up',...growthFor('net')},
  {k:'ARPU',tip:'ARPU',v:fmt(arpuNow,' '+CU),d:'Revenue / Funded Accounts',cls:'green',dcls:'up',...growthFor('arpu')},
  {k:'CAC',tip:'CAC',v:metricVal(r,'cac')?fmt(metricVal(r,'cac'),' '+CU):'待披露',d:metricVal(r,'cac')?`对比指引 ${guideLo.toLocaleString()}–${guideHi.toLocaleString()} ${CU}`:'该周期暂无披露',cls:metricVal(r,'cac')?'warn':'',dcls:metricVal(r,'cac')&&metricVal(r,'cac')<=guideHi?'warn':'down',...growthFor('cac')},
  {k:'Trading Volume',tip:'Trading Volume',v:fmt(r.trading,' 万亿'+CU),d:r.trading?'交易活跃度':'该周期暂无完整披露',cls:'purple',...growthFor('trading')},
- {k:'Margin Balance',tip:'Margin Balance',v:fmt(r.margin,' 十亿'+CU),d:r.margin?'利息收入弹性':'该周期暂无完整披露',cls:'green',...growthFor('margin')},
+ {k:'Margin Balance',tip:'Margin Balance',v:fmt(r.margin,' 亿'+CU),d:r.margin?'利息收入弹性':'该周期暂无完整披露',cls:'green',...growthFor('margin')},
  {k:'Operating Margin',tip:'Operating Margin',v:fmt(r.opMargin,'%'),d:'经营杠杆结果',cls:'green',...growthFor('opMargin')},
  {k:'Net Margin',tip:'Net Margin',v:fmt(r.netMargin,'%'),d:r.p==='26Q1'?'受一次性罚没影响':'盈利质量',cls:r.netMargin<25?'down':'green',...growthFor('netMargin')}
 ];
@@ -618,24 +618,24 @@ function renderKpis(){const r=currentRow();const data=rows();const revenueYoy=gr
 }
 function renderCharts(){const d=rows();const labels=d.map(x=>x.p);const U=cur();
  chart('cFunded',{data:{labels,datasets:[ds('Funded Accounts(万)',d.map(x=>x.funded),C.blue,'line','y'),ds('Net New(万)',d.map(x=>x.netNew),C.green,'bar','y1')]},options:baseOpt('万户','净新增万户')});
- chart('cAssets',{data:{labels,datasets:[ds('Total AUM(十亿)',d.map(x=>x.assets),C.green,'bar','y'),ds('Net New AUM proxy(十亿)',d.map(x=>netNewAum(x)),C.yellow,'bar','y'),ds('AUM/PC(万)',d.map(x=>assetsPer(x)),C.purple,'line','y1')]},options:baseOpt('十亿','万/户')});
- chart('cActivity',{data:{labels,datasets:[ds('Trading Volume(万亿)',d.map(x=>x.trading),C.accent,'bar','y'),ds('Margin Balance(十亿)',d.map(x=>x.margin),C.cyan,'line','y1')]},options:baseOpt('万亿','十亿')});
+ chart('cAssets',{data:{labels,datasets:[ds('Total AUM(亿)',d.map(x=>x.assets),C.green,'bar','y'),ds('Net New AUM proxy(亿)',d.map(x=>netNewAum(x)),C.yellow,'bar','y'),ds('AUM/PC(万)',d.map(x=>assetsPer(x)),C.purple,'line','y1')]},options:baseOpt('亿','万/户')});
+ chart('cActivity',{data:{labels,datasets:[ds('Trading Volume(万亿)',d.map(x=>x.trading),C.accent,'bar','y'),ds('Margin Balance(亿)',d.map(x=>x.margin),C.cyan,'line','y1')]},options:baseOpt('万亿','亿')});
  chart('cMixAmount',{type:'bar',data:{labels,datasets:[ds('Commission Revenue',d.map(x=>revPart(x,'comm')),C.accent,'bar','y',{stack:'revamt'}),ds('Interest Income',d.map(x=>revPart(x,'int')),C.blue,'bar','y',{stack:'revamt'}),ds('Other Income',d.map(x=>revPart(x,'oth')),C.purple,'bar','y',{stack:'revamt'})]},options:{...baseOpt('亿'),scales:{x:{...axis,stacked:true},y:{...axis,stacked:true,title:{display:true,text:'亿',color:C.muted}}}}});
 chart('cMix',{type:'line',data:{labels,datasets:pctStackArea(labels,[{label:'Commission %',data:d.map(x=>x.mix?.comm),color:C.accent},{label:'Interest %',data:d.map(x=>x.mix?.int),color:C.blue},{label:'Other %',data:d.map(x=>x.mix?.oth),color:C.purple}])},options:pctAreaOptions});
  chart('cRevArpu',{data:{labels,datasets:[ds('Revenue(亿)',d.map(x=>x.revenue),C.accent,'bar','y'),ds('Funded Accounts(万)',d.map(x=>x.funded),C.blue,'line','y1'),ds('ARPU(HKD)',d.map(x=>arpu(x)),C.green,'line','y1')]},options:baseOpt('亿','万户 / HKD')});
  chart('cArpuMix',{type:'bar',data:{labels,datasets:[ds('Commission ARPU',d.map(x=>arpuPart(x,'comm')),C.accent,'bar','y',{stack:'a'}),ds('Interest ARPU',d.map(x=>arpuPart(x,'int')),C.blue,'bar','y',{stack:'a'}),ds('Other ARPU',d.map(x=>arpuPart(x,'oth')),C.purple,'bar','y',{stack:'a'})]},options:{...baseOpt('HKD/户'),scales:{x:{...axis,stacked:true},y:{...axis,stacked:true,title:{display:true,text:'HKD/户',color:C.muted}}}}});
  chart('cTakeRate',{data:{labels,datasets:[ds('Commission Revenue(亿)',d.map(x=>revPart(x,'comm')),C.accent,'bar','y'),ds('Trading Volume(万亿)',d.map(x=>x.trading),C.blue,'line','y1'),ds('Implied Take Rate (bps)',d.map(x=>takeRate(x)),C.red,'line','y1')]},options:baseOpt('亿','万亿 / proxy')});
- chart('cInterest',{data:{labels,datasets:[ds('Interest Income(亿)',d.map(x=>revPart(x,'int')),C.blue,'bar','y'),ds('Interest Expense / Cost proxy(亿)',d.map(x=>null),C.red,'bar','y'),ds('Margin Balance(十亿)',d.map(x=>x.margin),C.green,'line','y1')]},options:baseOpt('亿','十亿')});
- chart('cRoca',{data:{labels,datasets:[ds('Total Client Assets(十亿'+U+')',d.map(x=>x.assets),C.blue,'bar','y'),ds('ROCA(bps)',d.map(x=>roca(x)),C.accent,'line','y1'),ds('EOCA(bps)',d.map(x=>eoca(x)),C.cyan,'line','y1')]},options:baseOpt('十亿'+U,'bps')},d.every(x=>x.assets==null)?'该公司未接入客户资产(AUM)，无法计算 ROCA/EOCA':null);
+ chart('cInterest',{data:{labels,datasets:[ds('Interest Income(亿)',d.map(x=>revPart(x,'int')),C.blue,'bar','y'),ds('Interest Expense / Cost proxy(亿)',d.map(x=>null),C.red,'bar','y'),ds('Margin Balance(亿)',d.map(x=>x.margin),C.green,'line','y1')]},options:baseOpt('亿','亿')});
+ chart('cRoca',{data:{labels,datasets:[ds('Total Client Assets(亿'+U+')',d.map(x=>x.assets),C.blue,'bar','y'),ds('ROCA(bps)',d.map(x=>roca(x)),C.accent,'line','y1'),ds('EOCA(bps)',d.map(x=>eoca(x)),C.cyan,'line','y1')]},options:baseOpt('亿'+U,'bps')},d.every(x=>x.assets==null)?'该公司未接入客户资产(AUM)，无法计算 ROCA/EOCA':null);
  chart('cRocaSpread',{data:{labels,datasets:[ds('ROCA(bps)',d.map(x=>roca(x)),C.accent,'line','y'),ds('EOCA(bps)',d.map(x=>eoca(x)),C.cyan,'line','y'),ds('净利差 ROCA−EOCA(bps)',d.map(x=>rocaSpread(x)),C.green,'bar','y')]},options:baseOpt('bps')},d.every(x=>x.assets==null)?'该公司未接入客户资产(AUM)':null);
  chart('cCac',{data:{labels,datasets:[ds('CAC('+U+')',d.map(x=>x.cac),C.yellow,'bar','y'),ds('Guidance Low',d.map(x=>2500*fxRate()),C.green,'line','y',{dash:[6,4]}),ds('Guidance High',d.map(x=>3000*fxRate()),C.red,'line','y',{dash:[6,4]})]},options:baseOpt(U)});
  chart('cSellNet',{data:{labels,datasets:[ds('Selling & Marketing(亿)',d.map(x=>x.sell),C.red,'bar','y'),ds('Net New Funded Accounts(万)',d.map(x=>x.netNew),C.blue,'line','y1')]},options:baseOpt('亿','万户')});
  chart('cCosts',{type:'bar',data:{labels,datasets:[ds('Total Costs',d.map(x=>x.cost),C.red,'bar','y',{stack:'amount'}),ds('R&D',d.map(x=>x.rd),C.blue,'bar','y',{stack:'amount'}),ds('S&M',d.map(x=>x.sell),C.yellow,'bar','y',{stack:'amount'}),ds('G&A',d.map(x=>x.admin),C.purple,'bar','y',{stack:'amount'})]},options:{...baseOpt('亿'),scales:{x:{...axis,stacked:true},y:{...axis,stacked:true,title:{display:true,text:'亿',color:C.muted}}}}});
 chart('cCostMixPct',{type:'line',data:{labels,datasets:pctStackArea(labels,[{label:'营业成本占比',data:d.map(x=>costShare(x,'cost')),color:C.red},{label:'研发费用占比',data:d.map(x=>costShare(x,'rd')),color:C.blue},{label:'销售费用占比',data:d.map(x=>costShare(x,'sell')),color:C.yellow},{label:'管理费用占比',data:d.map(x=>costShare(x,'admin')),color:C.purple}])},options:pctAreaOptions});
  chart('cLeverage',{data:{labels,datasets:[ds('Revenue',d.map(x=>x.revenue),C.accent,'bar','y'),ds('Operating Margin %',d.map(x=>x.opMargin),C.green,'line','y1'),ds('Net Margin %',d.map(x=>x.netMargin),C.blue,'line','y1')]},options:baseOpt('亿','%')});
- chart('iGrowth',{data:{labels,datasets:[ds('Revenue',d.map(x=>x.revenue),C.accent,'bar','y'),ds('Client Assets',d.map(x=>x.assets),C.green,'line','y1'),ds('Funded Accounts',d.map(x=>x.funded),C.blue,'line','y1')]},options:baseOpt('亿','十亿 / 万户')});
+ chart('iGrowth',{data:{labels,datasets:[ds('Revenue',d.map(x=>x.revenue),C.accent,'bar','y'),ds('Client Assets',d.map(x=>x.assets),C.green,'line','y1'),ds('Funded Accounts',d.map(x=>x.funded),C.blue,'line','y1')]},options:baseOpt('亿','亿 / 万户')});
 chart('iQuality',{data:{labels,datasets:[ds('ARPU(HKD)',d.map(x=>arpu(x)),C.green,'line','y'),ds('AUM/PC(万)',d.map(x=>assetsPer(x)),C.purple,'line','y1'),ds('CAC(HKD)',d.map(x=>metricVal(x,'cac')),C.yellow,'bar','y')]},options:baseOpt('HKD / CAC','万/户')});
-chart('iActivity',{data:{labels,datasets:[ds('Trading Volume(万亿)',d.map(x=>x.trading),C.accent,'bar','y'),ds('Margin Balance(十亿)',d.map(x=>x.margin),C.cyan,'line','y1')]},options:baseOpt('万亿','十亿')});
+chart('iActivity',{data:{labels,datasets:[ds('Trading Volume(万亿)',d.map(x=>x.trading),C.accent,'bar','y'),ds('Margin Balance(亿)',d.map(x=>x.margin),C.cyan,'line','y1')]},options:baseOpt('万亿','亿')});
 chart('iMargins',{type:'line',data:{labels,datasets:[ds('Gross Margin %',d.map(x=>x.grossMargin),C.green),ds('Operating Margin %',d.map(x=>x.opMargin),C.accent),ds('Net Margin %',d.map(x=>x.netMargin),C.blue)]},options:baseOpt('%')});
 chart('iProfit',{data:{labels,datasets:[ds('Net Income',d.map(x=>x.net),C.green,'bar','y'),ds('Revenue',d.map(x=>x.revenue),C.accent,'line','y1')]},options:baseOpt('亿','亿')});
 chart('iOperatingLeverage',{data:{labels,datasets:[ds('Revenue',d.map(x=>x.revenue),C.accent,'bar','y'),ds('Opex(R&D+S&M+G&A)',d.map(x=>(x.rd||0)+(x.sell||0)+(x.admin||0)),C.red,'bar','y'),ds('Operating Income',d.map(x=>x.op),C.green,'line','y1')]},options:baseOpt('亿','亿')});
@@ -647,7 +647,7 @@ chart('iTakeRate',{data:{labels,datasets:[ds('Commission Revenue(亿)',d.map(x=>
 function renderInsights(){const r=latest();const period=state.period==='annual'?'年度':'季度';const isFutu=state.ticker==='US.FUTU';const cu=cur();
  const g=document.getElementById('bossGrowthInsight');
  if(document.body.dataset.hasOperational==='1'){
-   g.innerHTML=`<b>${period}增长飞轮：</b>${r.p} funded accounts ${fmt(r.funded,'万')}，AUM ${fmt(r.assets,'十亿'+cu)}，交易量 ${fmt(r.trading,'万亿'+cu)}。管理层叙事：先看客户，再看资产，再看交易/融资活跃，最后落到收入与利润。`;
+   g.innerHTML=`<b>${period}增长飞轮：</b>${r.p} funded accounts ${fmt(r.funded,'万')}，AUM ${fmt(r.assets,'亿'+cu)}，交易量 ${fmt(r.trading,'万亿'+cu)}。管理层叙事：先看客户，再看资产，再看交易/融资活跃，最后落到收入与利润。`;
  }else{
    g.innerHTML=`<b>${period}概览：</b>${r.p} 收入 ${fmt(r.revenue,' 亿'+cu)}，净利 ${fmt(r.net,' 亿'+cu)}，净利率 ${fmt(r.netMargin,'%')}。该公司未接入券商运营指标（Funded/AUM/交易量），飞轮模块留空。`;
  }
@@ -768,7 +768,7 @@ function renderCompare(){
     {t:'费用率',u:'%',g:opexRat,d1:1,better:'l',tip:'含义：营业费用占营收比重（研发+销售+管理）。\n计算：营业费用 / 营收；营业费用≈毛利−经营利润（更稳健，兼容未拆分 R&D/销售的公司）。\n越低越好。'},
     {t:'账户数',u:'万',g:d=>d.row&&d.row.funded,d1:1,better:'h',tip:'含义：有资产/入金账户数。\n口径：富途=Funded Accounts；同业口径各异（老虎=customers with deposits、盈透=customer accounts、Robinhood=Funded Customers、嘉信=active brokerage accounts）。\n单位：万户。'},
     {t:'账户数 YoY',u:'%',g:d=>cmpYoY(d,'funded'),d1:1,better:'h',pct:1,grow:1,tip:'含义：账户数同比增速（获客动能）。\n计算：本年末账户数 / 上年末 − 1。'},
-    {t:'客户资产',u:'十亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h',tip:'含义：期末客户总资产(AUM)。\n口径：各公司披露口径不同（如嘉信含 RIA 托管/投顾资产），横比需注意。\n单位：十亿(当前币种)。'},
+    {t:'客户资产',u:'亿'+CU,g:d=>d.row&&d.row.assets,d1:0,better:'h',tip:'含义：期末客户总资产(AUM)。\n口径：各公司披露口径不同（如嘉信含 RIA 托管/投顾资产），横比需注意。\n单位：亿(当前币种)。'},
     {t:'客户资产 YoY',u:'%',g:d=>cmpYoY(d,'assets'),d1:1,better:'h',pct:1,grow:1,tip:'含义：客户资产同比增速。\n计算：本年末 AUM / 上年末 − 1（含市值涨跌+净入金）。'},
     {t:'客户资产3年CAGR',u:'%',g:d=>cagrOf(d,'assets'),d1:1,better:'h',pct:1,grow:1,tip:'含义：客户资产近3年复合年增长率。\n计算：(末期/起期)^(1/年数) − 1。\n看资产沉淀的可持续斜率。'},
     {t:'ARPU',u:CU,g:arpuOf,d1:0,better:'h',tip:'含义：单客收入（客户变现能力）。\n计算：营收 / 账户数。\n恒等式：ARPU = ROCA × 户均资产。\n单位：当前币种/户。'},
@@ -821,7 +821,7 @@ function renderCompare(){
     chart(id,{data:{labels:years,datasets:dss},options:baseOpt(yt)});
   };
   trend('cmpTrendRev','revenue','亿'+CU);
-  trend('cmpTrendAum','assets','十亿'+CU);
+  trend('cmpTrendAum','assets','亿'+CU);
   trend('cmpTrendFunded','funded','万户');
   trend('cmpTrendNM','netMargin','%');
   renderCompareInsights(list, year, CU, {arpuOf, aumPerOf, costInc, opexRat});

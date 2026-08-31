@@ -9,7 +9,7 @@
 金额规范化：
   - 报表原始单位是"元"（HKD 或 USD）。看板沿用富途口径"亿"(1e8)。
   - 统一把利润表金额转成 "亿(报告币)"；AUM/交易量/融资余额转成看板单位：
-      client assets -> 十亿(报告币)   trading volume -> 万亿   margin -> 十亿
+      client assets -> 亿(报告币)   trading volume -> 万亿   margin -> 亿
     （与旧看板 dashboard_data.js 的量纲一致，前端无需改换算）
   - funded accounts -> 万户
 """
@@ -176,16 +176,16 @@ def to_dashboard_row(inc, bd_entry, op_entry, ticker):
         nn = op_entry.get("net_new_funded_accounts")
         row["netNew"] = round(nn / 10000, 4) if nn is not None else None
         ca = op_entry.get("client_assets_mn")
-        row["assets"] = round(ca / 1000, 3) if ca is not None else None  # 百万->十亿
+        row["assets"] = round(ca / 100, 2) if ca is not None else None  # 百万->亿
         row["assetsBasis"] = op_entry.get("assets_basis")  # HOOD: auc / total_platform_assets
         tv = op_entry.get("trading_volume_mn")
         row["trading"] = round(tv / 1_000_000, 4) if tv is not None else None  # 百万->万亿
         mb = op_entry.get("margin_balance_mn")
-        row["margin"] = round(mb / 1000, 3) if mb is not None else None  # 百万->十亿
+        row["margin"] = round(mb / 100, 2) if mb is not None else None  # 百万->亿
         # 官方净入金（如 HOOD Net Deposits），优先作为 Net New AUM，比差分 proxy 更真
         nna = op_entry.get("net_new_aum_mn")
         if nna is not None:
-            row["netNewAum"] = round(nna / 1000, 3)  # 百万->十亿
+            row["netNewAum"] = round(nna / 100, 2)  # 百万->亿
             row["netNewAumOfficial"] = True
         row["_src"]["operational"] = op_entry.get("source_url") and "disclosure" or "pdf"
         row["_opsrc"] = op_entry.get("source_url") or op_entry.get("source_file")
@@ -294,7 +294,7 @@ def process_company(comp):
             "industry": comp["industry"], "listing": comp.get("listing"),
             "hk_listing": comp.get("hk_listing"),
             "currency": comp["report_currency"],
-            "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
+            "unit_note": "利润表金额=亿(报告币); AUM=亿; 交易量=万亿; 融资余额=亿; funded=万户; CAC=报告币/户",
             "generated_at": now_iso(),
             "sources": ["futu_openapi"] + ([op_source] if op_source else []),
             "has_operational": bool(op_records),

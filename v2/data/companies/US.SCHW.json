@@ -7,8 +7,8 @@
   "listing": "NYSE:SCHW",
   "hk_listing": null,
   "currency": "USD",
-  "unit_note": "利润表金额=亿(报告币); AUM=十亿; 交易量=万亿; 融资余额=十亿; funded=万户; CAC=报告币/户",
-  "generated_at": "2026-08-31T09:35:59+08:00",
+  "unit_note": "利润表金额=亿(报告币); AUM=亿; 交易量=万亿; 融资余额=亿; funded=万户; CAC=报告币/户",
+  "generated_at": "2026-08-31T16:33:07+08:00",
   "sources": [
    "futu_openapi",
    "SEC EDGAR 8-K exhibit 99.1"
@@ -918,7 +918,7 @@
    "otherIncome": 239.21,
    "funded": 3850.6,
    "netNew": null,
-   "assets": 11900.0,
+   "assets": 119000.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
@@ -3048,7 +3048,7 @@
    "otherIncome": 50.93,
    "funded": null,
    "netNew": null,
-   "assets": 6600.0,
+   "assets": 66000.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
@@ -3372,7 +3372,7 @@
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "netNewAum": 137.7,
+   "netNewAum": 1377.0,
    "netNewAumOfficial": true,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000019/0000316709-25-000019.txt"
   },
@@ -3402,11 +3402,11 @@
    "otherIncome": 58.51,
    "funded": 3747.6,
    "netNew": 46.5,
-   "assets": 10760.0,
+   "assets": 107600.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "netNewAum": 80.3,
+   "netNewAum": 803.0,
    "netNewAumOfficial": true,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000033/0000316709-25-000033.txt"
   },
@@ -3436,11 +3436,11 @@
    "otherIncome": 61.35,
    "funded": 3796.3,
    "netNew": 48.7,
-   "assets": 11590.0,
+   "assets": 115900.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "netNewAum": 137.5,
+   "netNewAum": 1375.0,
    "netNewAumOfficial": true,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000046/0000316709-25-000046.txt"
   },
@@ -3470,12 +3470,12 @@
    "otherIncome": 63.36,
    "funded": 3850.6,
    "netNew": 54.3,
-   "assets": 11900.0,
+   "assets": 119000.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt",
-   "netNewAum": 310.0
+   "netNewAum": 3100.0
   },
   {
    "p": "26Q1",
@@ -3503,12 +3503,12 @@
    "otherIncome": 64.82,
    "funded": 3909.9,
    "netNew": 59.3,
-   "assets": 11770.0,
+   "assets": 117700.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000016/0000316709-26-000016.txt",
-   "netNewAum": -130.0
+   "netNewAum": -1300.0
   },
   {
    "p": "26Q2",
@@ -3536,12 +3536,12 @@
    "otherIncome": 70.72,
    "funded": 3980.2,
    "netNew": 70.3,
-   "assets": 13080.0,
+   "assets": 130800.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000027/0000316709-26-000027.txt",
-   "netNewAum": 1310.0
+   "netNewAum": 13100.0
   },
   {
    "p": "87Q1",
