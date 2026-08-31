@@ -581,10 +581,12 @@ function renderFinancialReportTable(){
  html+=row('利息收入',r=>fmtCell(revPart(r,'int')),{cls:'sub-row',indent:true,unit:YI});
  html+=row('其他收入',r=>fmtCell(revPart(r,'oth')),{cls:'sub-row',indent:true,unit:YI});
  html+=row('成本费用',()=>'',{cls:'section-row'});
- html+=row('总成本',r=>fmtCell(r.cost),{cls:'group-row',unit:YI});
+ html+=row('营业总成本',r=>fmtCell(r.cost),{cls:'group-row',unit:YI});
+ html+=row('营业费用',r=>fmtCell((r.rd!=null||r.sell!=null||r.admin!=null)?((r.rd||0)+(r.sell||0)+(r.admin||0)):null),{cls:'group-row',unit:YI});
  html+=row('研发费用',r=>fmtCell(r.rd),{cls:'sub-row',indent:true,unit:YI});
  html+=row('销售费用',r=>fmtCell(r.sell),{cls:'sub-row',indent:true,unit:YI});
  html+=row('管理费用',r=>fmtCell(r.admin),{cls:'sub-row',indent:true,unit:YI});
+ html+=row('成本费用合计',r=>fmtCell((r.cost!=null||r.rd!=null||r.sell!=null||r.admin!=null)?((r.cost||0)+(r.rd||0)+(r.sell||0)+(r.admin||0)):null),{cls:'group-row',unit:YI});
  html+=row('利润',()=>'',{cls:'section-row'});
  html+=row('毛利',r=>fmtCell(r.gp),{unit:YI});
  html+=row('毛利率',r=>fmtCell(r.grossMargin,1,'%'),{cls:'ratio-row'});
