@@ -1,210 +1,546 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+
+<html data-direction="terminal" lang="zh-CN">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>券商经营看板 V2 · 2026 Q3</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>券商经营看板 V2｜经营终端</title>
 <script src="vendor/chart.umd.js"></script>
 <script src="data/dashboard_db.js?v=2026Q3-20261209"></script>
-<style>
-:root{
-  --bg:#080b12;--bg2:#0e1320;--panel:#141b2a;--panel2:#192235;--panel3:#101827;--line:#26334f;
-  --txt:#e8eefb;--muted:#93a1ba;--weak:#65738c;--accent:#f5a623;--blue:#5b9bff;--green:#4dd4ac;
-  --red:#ff6b6b;--purple:#b18cff;--cyan:#50d5ff;--yellow:#ffd166;--shadow:0 20px 70px rgba(0,0,0,.35)
+<style>@font-face{font-family:"Instrument Sans";font-weight:400 800;font-style:normal;font-display:swap;src:url(vendor/fonts/instrument-sans.woff2) format("woff2");}@font-face{font-family:"IBM Plex Mono";font-weight:500;font-style:normal;font-display:swap;src:url(vendor/fonts/ibm-plex-mono.woff2) format("woff2");}
+:root {
+  color-scheme: light;
+  --font: "Instrument Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --numeric: "Instrument Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --mono: "IBM Plex Mono", "PingFang SC", monospace;
+  --bg: #edf1f6;
+  --panel: #ffffff;
+  --panel2: #f2f5f9;
+  --panel3: #e6edf5;
+  --row-alt: #f7f9fc;
+  --header: #ffffff;
+  --rule: #d5dfe8;
+  --line: #d5dfe8;
+  --text: #132332;
+  --txt: var(--text);
+  --muted: #516475;
+  --weak: #5e7081;
+  --accent: #2454a3;
+  --focus: #1e4f9b;
+  --on-accent: #ffffff;
+  --selected-bg: #e4edfb;
+  --selected-text: #173f85;
+  --green: #075d47;
+  --red: #a23531;
+  --yellow: #855009;
+  --blue: #2154a4;
+  --purple: #624992;
+  --cyan: #146473;
+  --chart-accent: #2859b1;
+  --chart-blue: #5884c5;
+  --chart-green: #087a61;
+  --chart-red: #b34441;
+  --chart-purple: #785495;
+  --chart-cyan: #197686;
+  --chart-yellow: #8d570c;
+  --chart-grid: #dfe7ee;
+  --chart-muted: #526677;
+  --chart-text: #152b3b;
+  --radius: 9px;
+  --container: 1420px;
+  --gutter: clamp(18px, 3.1vw, 48px);
+  --page-header-h: 153px;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:radial-gradient(circle at 15% -10%,#182744 0,#080b12 36%),var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Segoe UI,Roboto,sans-serif;line-height:1.55}
-.wrap{max-width:1380px;margin:0 auto;padding:28px 22px 80px}
-header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,rgba(8,11,18,.96),rgba(8,11,18,.86));backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:18px 0 16px;margin-bottom:22px}
-.top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap}
-h1{font-size:25px;letter-spacing:.2px;line-height:1.25}.tick{color:var(--accent)}
-.sub{color:var(--muted);font-size:13px;margin-top:7px;max-width:920px}.sub b{color:#fff}
-.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:var(--shadow)}
-.seg button{border:0;background:transparent;color:var(--muted);padding:8px 13px;border-radius:999px;cursor:pointer;font-weight:700;font-size:13px}.seg button.active{background:var(--accent);color:#111}
-.badges{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.badge{font-size:12px;color:var(--muted);border:1px solid var(--line);background:rgba(20,27,42,.78);border-radius:999px;padding:5px 10px}.badge strong{color:#fff}
-.section{margin-top:30px}.section-title{display:flex;align-items:center;gap:10px;margin-bottom:8px}.section-title:before{content:"";width:4px;height:19px;border-radius:3px;background:var(--accent)}
-h2{font-size:20px}.note{font-size:13px;color:var(--muted);margin:3px 0 13px}.note b{color:#fff}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.kpis.investor-kpis{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.kpi{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;min-height:140px;box-shadow:var(--shadow);overflow:visible}
-.kpi .k{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:6px}.kpi .v{font-size:25px;font-weight:800;margin-top:7px;letter-spacing:.2px}.kpi .d{font-size:12px;color:var(--muted);margin-top:7px}.up{color:var(--green)!important}.down{color:var(--red)!important}.warn{color:var(--yellow)!important}.blue{color:var(--blue)!important}.accent{color:var(--accent)!important}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.box{background:rgba(20,27,42,.92);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);min-height:160px}.box h3{font-size:15px;margin-bottom:4px}.box .cnote{font-size:12.5px;color:var(--muted);margin-bottom:10px}.chart{height:315px}.chart.sm{height:260px}.chart.tall{height:360px}
-.insight{border-left:4px solid var(--blue);background:rgba(91,155,255,.07);border-radius:0 12px 12px 0;padding:14px 16px;margin-top:14px;color:#cfdaee;font-size:13.5px}.insight b{color:#fff}.good{border-left-color:var(--green);background:rgba(77,212,172,.07)}.risk{border-left-color:var(--red);background:rgba(255,107,107,.065)}
-.summary{display:grid;grid-template-columns:1fr 1fr;gap:16px}.summary ul{list-style:none}.summary li{position:relative;margin:9px 0;padding-left:18px;color:#d5dfef;font-size:13.5px}.summary li:before{content:"▸";position:absolute;left:0;color:var(--accent)}
-.flow{display:grid;grid-template-columns:minmax(150px,1fr) 28px minmax(150px,1fr) 28px minmax(150px,1fr) 28px minmax(150px,1fr) 28px minmax(150px,1fr);gap:8px;align-items:stretch;margin:14px 0}.flow .node{background:linear-gradient(160deg,#172035,#111827);border:1px solid var(--line);border-radius:14px;padding:13px;text-align:center;min-height:82px;display:flex;flex-direction:column;justify-content:center}.flow .arrow{display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:22px;font-weight:900;text-shadow:0 0 12px rgba(245,166,35,.35);min-width:28px}.flow .node b{display:block;color:#fff;font-size:14px}.flow .node span{display:block;color:var(--muted);font-size:12px;margin-top:5px}
-table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line);padding:8px 9px}td{border-bottom:1px solid rgba(38,51,79,.7);padding:9px;color:#d8e2f2;vertical-align:top}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-size:12px;color:var(--muted);background:#111827}.tag.ok{color:var(--green);border-color:rgba(77,212,172,.4)}.tag.warn{color:var(--yellow);border-color:rgba(255,209,102,.4)}.tag.risk{color:var(--red);border-color:rgba(255,107,107,.4)}
-.hidden{display:none!important}.footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-.empty{min-height:315px;height:auto;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--weak);border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.015);padding:18px;overflow:visible}.investor-profit-grid{align-items:start}.investor-profit-grid>.box{height:auto;min-height:0}.buyback-card{min-height:315px;height:auto;display:block;text-align:left;color:#d8e2f2;border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.018);padding:24px;overflow:visible}.buyback-card .big{font-size:30px;font-weight:800;color:var(--purple);line-height:1.15}.buyback-card .desc{color:var(--muted);margin-top:12px;font-size:13px;line-height:1.75}.buyback-card .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.buyback-card .mini div{background:rgba(255,255,255,.035);border:1px solid rgba(38,51,79,.7);border-radius:10px;padding:10px}.buyback-card .mini b{display:block;color:#fff;font-size:14px}.buyback-card .mini span{display:block;color:var(--muted);font-size:12px;margin-top:3px}.investor-risk-box{clear:both;position:relative;z-index:1}
 
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--page-header-h) + 18px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.55 var(--font);
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+h1, h2, h3, p, ul { margin: 0; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+[hidden], .hidden { display: none !important; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 
-.info{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border:1px solid rgba(147,161,186,.55);border-radius:50%;font-size:10px;color:var(--muted);margin-left:6px;cursor:help;vertical-align:middle;background:rgba(255,255,255,.035);font-weight:900;line-height:1;flex:0 0 auto}
-.info:hover{color:#111;background:var(--accent);border-color:var(--accent)}
-.growths{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.growth{font-size:11px;border:1px solid rgba(147,161,186,.28);border-radius:999px;padding:2px 7px;color:var(--muted);background:rgba(255,255,255,.025)}.growth.up{color:var(--green);border-color:rgba(77,212,172,.35)}.growth.down{color:var(--red);border-color:rgba(255,107,107,.35)}.growth.warn{color:var(--yellow);border-color:rgba(255,209,102,.35)}
-.kpi .k .left{display:flex;align-items:center;min-width:0}.kpi .k .left span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.box h3{display:flex;align-items:center;gap:2px}.box h3 .info{flex:0 0 auto}
-.tooltip-pop{position:fixed;z-index:9999;max-width:340px;min-width:240px;white-space:pre-line;text-align:left;background:#0f1726;border:1px solid #34415f;color:#e8eefb;border-radius:12px;padding:11px 13px;box-shadow:0 18px 60px rgba(0,0,0,.62);font-size:12px;line-height:1.55;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .08s ease,transform .08s ease}.tooltip-pop.show{opacity:1;transform:translateY(0)}
-@media(max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.grid3,.summary{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);min-height:20px}}
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--header);
+  border-bottom: 1px solid var(--rule);
+}
+.header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+.masthead, .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.masthead { min-height: 65px; border-bottom: 1px solid var(--rule); }
+.identity { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.identity-logo, .issuer-mark { display: block; object-fit: cover; flex: none; background: var(--panel); }
+.identity-logo { width: 34px; height: 34px; border-radius: 7px; }
+.identity h1 { display: flex; align-items: baseline; gap: 10px; font-size: 17px; letter-spacing: -.015em; line-height: 1.4; }
+.identity small { color: var(--muted); font-size: 12px; font-weight: 500; }
+.header-meta { display: flex; align-items: center; gap: 20px; color: var(--muted); white-space: nowrap; font-size: 12px; }
+.toolbar { min-height: 59px; }
+.company-picker { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.company-picker button, .seg button {
+  min-height: 44px;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0 11px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 650;
+}
+.company-picker button { display: flex; align-items: center; gap: 8px; }
+.company-picker button:hover, .seg button:hover, .section-links a:hover { background: var(--panel2); color: var(--text); }
+.company-picker .active { background: var(--selected-bg); border-color: var(--line); color: var(--selected-text); }
+.company-picker .peer-toggle { margin-left: 6px; border-color: var(--line); }
+.mobile-company, .mobile-nav { display: none; }
+.issuer-mark { width: 22px; height: 22px; border-radius: 4px; }
+.controls, .seg { display: flex; align-items: center; gap: 2px; flex-shrink: 0; }
+.controls { gap: 8px; }
+.seg { border: 1px solid var(--line); border-radius: 7px; padding: 2px; }
+.seg button { border-radius: 4px; padding-inline: 9px; }
+.seg button.active { color: var(--on-accent); background: var(--accent); }
+.period-select {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 0 8px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+}
+#singleQuarterControl { display: flex; align-items: center; gap: 7px; padding: 0; border: 0; }
+.control-label { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.section-links { display: flex; align-items: center; gap: 20px; }
+.section-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.section-links a[aria-current] { color: var(--selected-text); font-weight: 750; }
+[data-mode="single"] .section-links[data-nav="compare"],
+[data-mode="compare"] .section-links[data-nav="single"] { display: none; }
 
-/* Investor view layout reset: keep buyback and risk table in separate normal-flow blocks */
-.investor-profit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin-bottom:0!important}
-.investor-profit-grid>.box{min-height:0!important;height:auto!important;overflow:visible}
-.investor-risk-box{margin-top:0!important;clear:both;position:relative;z-index:1}
-.investor-spacer{height:0;display:block;clear:both}
-.buyback-card{height:auto!important;min-height:0!important;display:block;text-align:left;color:#d8e2f2;border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.018);padding:22px;overflow:visible}
-.buyback-card .big{font-size:30px;font-weight:800;color:var(--purple);line-height:1.15}
-.buyback-card .desc{color:var(--muted);margin-top:12px;font-size:13px;line-height:1.75}
-.buyback-card .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.buyback-card .mini div{background:rgba(255,255,255,.035);border:1px solid rgba(38,51,79,.7);border-radius:10px;padding:10px}
-.buyback-card .mini b{display:block;color:#fff;font-size:14px}.buyback-card .mini span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-@media(max-width:1100px){.investor-profit-grid{grid-template-columns:1fr}.investor-spacer{height:28px}}
+.workspace {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+main, section, article, .box, .insight, .chart { min-width: 0; }
+.section { margin: 34px 0 60px; }
+.section-title { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.section-title h2 { font-size: clamp(20px, 2.15vw, 31px); font-weight: 750; letter-spacing: -.025em; line-height: 1.2; }
+.overview-section > .section-title h2 { font-size: clamp(25px, 3vw, 43px); }
+.review-period { flex: none; color: var(--muted); font-weight: 650; font-size: 13px; }
+.note, .cnote, .hint, .kpi .d { color: var(--muted); }
+.note { margin-bottom: 14px; }
+.cnote { margin-top: 5px; }
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.badge { padding: 5px 9px; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); font-size: 12px; }
+.box, .snapshot, .lead-formula {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.box, .snapshot { padding: 20px; }
+.box h3, .snapshot h3, .lead-formula h3 { font-size: 16px; font-weight: 720; line-height: 1.3; }
+.box h3 { display: flex; align-items: center; gap: 6px; }
+.box > ul { margin-top: 10px; padding-left: 1.25em; }
+.box > ul li { margin-bottom: 8px; }
+.grid2, .grid3, .summary { display: grid; gap: 16px; margin: 16px 0; }
+.grid2, .summary { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.grid3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.grid2 > .box:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.chart { position: relative; height: 314px; margin-top: 13px; }
+.chart.sm { height: 256px; }
+.chart.tall { height: 360px; }
+.chart canvas { display: block; }
+.chart-empty, .empty { display: grid; place-items: center; color: var(--muted); min-height: 150px; padding: 16px; text-align: center; }
+.opening-grid { display: grid; gap: 16px; align-items: stretch; }
+.hero-chart .chart { height: 280px; }
+.lead-formula { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(17px,2vw,30px); min-width: 0; }
+.lead-formula h3 { margin-bottom: 14px; }
+.equation { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: end; gap: 10px; margin-top: 16px; }
+.lead-number { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.lead-label, .factor-label { display: block; color: var(--muted); font-size: 13px; }
+.lead-value, .factor-value { font-family: var(--numeric); font-weight: 650; letter-spacing: -.04em; line-height: 1.05; }
+.lead-value { font-size: clamp(36px, 5vw, 72px); }
+.lead-unit, .factor-unit { display: inline-block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+.lead-sub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 14px; margin-top: 8px; color: var(--muted); font-size: 13px; }
+.factor { min-width: 0; }
+.factor-value { display: block; margin-top: 5px; font-size: clamp(22px, 2.6vw, 38px); }
+.times { color: var(--muted); align-self: center; font: 500 19px var(--mono); }
+.formula-divider { margin-top: 16px; border-top: 1px solid var(--line); }
+.context-grid { display: grid; gap: 16px; margin-top: 18px; }
+.snapshot-disclosure { display: flex; flex-wrap: wrap; gap: 2px 10px; margin-top: 5px; color: var(--muted); }
+.snapshot-metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 14px; color: var(--muted); font-size: 13px; }
+.snapshot-metrics .snapshot-stat { min-width: 0; }
+.snapshot-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 7px; }
+.snapshot-change { font-size: 12px; white-space: nowrap; }
+.snapshot-metrics strong { display: block; color: var(--text); font-family: var(--numeric); font-size: 15px; overflow-wrap: anywhere; }
+.snapshot > .cnote { margin-top: 10px; }
+#quarterUpdate { margin: 0 !important; }
+#quarterUpdate a, #futuMarketPeriod a { color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 0; margin-top: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.kpi { padding: 17px 16px; min-width: 0; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); }
+.kpi .k { display: flex; align-items: center; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 12px; }
+.kpi .k .left { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.kpi .k > span:last-child { white-space: nowrap; }
+.kpi .v { margin: 6px 0 4px; font: 650 clamp(20px,2.6vw,34px)/1.15 var(--numeric); letter-spacing: -.035em; overflow-wrap: anywhere; }
+.growths { display: flex; flex-wrap: wrap; gap: 7px 10px; margin-top: 7px; }
+.growth { font-size: 12px; font-weight: 650; color: var(--muted); }
+.up, .num-pos { color: var(--green) !important; }
+.down, .num-neg { color: var(--red) !important; }
+.warn, .accent { color: var(--accent); }
+.blue { color: var(--blue); }
+.kpi .v.green { color: var(--text); }
+.kpi .d.up, .kpi .d.down { color: var(--muted) !important; }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.flow .node { border: 1px solid var(--line); padding: 9px 11px; }
+.flow .node b { display: block; font-size: 12px; color: var(--text); }
+.flow .node span, .flow .arrow { color: var(--muted); font-size: 12px; }
+#thesisCard { margin: 0 !important; border-color: var(--line) !important; }
+#thesisCard h3 > span { display: none; }
 
-@media(max-width:620px){.kpis{grid-template-columns:1fr}.wrap{padding:18px 12px 60px}h1{font-size:20px}.chart{height:280px}}
+.insight { background: var(--panel2); border: 1px solid var(--line); border-radius: var(--radius); padding: 17px 20px; margin: 15px 0; color: var(--text); }
+.insight.good { background: var(--panel2); }
+.insight.risk { background: var(--row-alt); }
+.insight b { color: var(--text); }
+#bossRiskInsight p, #bossFinalGood p { margin-top: 5px; }
+.period-summary h3 { font-size: 16px; margin-bottom: 9px; }
+.period-summary p { margin-top: 10px; }
+.period-summary .report-scroll { border: 1px solid var(--line); border-radius: 4px; }
+.info { display: inline-flex; width: 17px; height: 17px; flex: none; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--weak); color: var(--muted); font: 600 12px/1 var(--font); cursor: help; }
+.tooltip-pop { position: fixed; opacity: 0; transition: opacity .12s; z-index: 9000; pointer-events: none; max-width: min(355px,calc(100vw - 26px)); min-width: 210px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); color: var(--text); white-space: pre-line; box-shadow: 0 8px 24px #0a1a3220; }
+.tooltip-pop.show { opacity: 1; }
 
-/* hard reset for investor profit/risk block */
-#investorView #buybackBox.buyback-card{display:block!important;position:relative!important;width:100%!important;min-height:0!important;height:auto!important;margin:0!important;padding:22px!important;overflow:visible!important;text-align:left!important;align-items:initial!important;justify-content:initial!important}
-#investorView #buybackBox .big{font-size:30px;font-weight:800;color:var(--purple);line-height:1.15}
-#investorView #buybackBox .desc{color:var(--muted);margin-top:12px;font-size:13px;line-height:1.75}
-#investorView #buybackBox .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-#investorView #buybackBox .mini div{background:rgba(255,255,255,.035);border:1px solid rgba(38,51,79,.7);border-radius:10px;padding:10px}
-#investorView #buybackBox .mini b{display:block;color:#fff;font-size:14px}
-#investorView #buybackBox .mini span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+table { width: 100%; border-spacing: 0; font-size: 13px; }
+th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+th { font-weight: 700; }
+.report-card { margin: 26px 0 18px; padding: 0 !important; overflow: hidden; }
+.report-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 17px 20px; border-bottom: 1px solid var(--line); }
+.report-head h3 { margin-bottom: 3px; }
+.report-legend { display: flex; flex-wrap: wrap; gap: 5px 10px; flex: none; }
+.report-pill { color: var(--muted); font-size: 12px; }
+.peer-basis { display: flex; flex-wrap: wrap; gap: 3px 12px; color: var(--muted); }
+.report-scroll { overflow-x: auto; position: relative; background: var(--panel); }
+.report-table { min-width: 1120px; border-collapse: separate; }
+.report-table td, .report-table th { text-align: right; white-space: nowrap; }
+.report-table th { background: var(--panel2); color: var(--muted); }
+.report-table td { background: var(--panel); }
+.report-table tr:nth-child(even) td { background: var(--row-alt); }
+.report-table :is(th,td):first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  min-width: 158px;
+  width: 158px;
+  border-right: 1px solid var(--line);
+  font-weight: 700;
+}
+.report-table thead th:first-child { z-index: 6; }
+.report-table .group-row td { background: var(--panel2); font-weight: 700; }
+.report-table .section-row td { background: var(--panel3); font-weight: 700; }
+.report-table .sub-row td:first-child { padding-left: 22px; font-weight: 550; }
+.report-table .muted, .report-table .unit { color: var(--muted); font-size: 12px; }
+.report-table .unit { font-weight: 500; margin-left: 3px; }
+.report-table .metric-name { display: flex; align-items: center; gap: 3px; }
+.report-table :is(th,td).period-focus { background: var(--selected-bg); color: var(--selected-text); }
+.period-summary-table { min-width: 540px; }
+.period-summary-table :is(th,td):first-child { min-width: 144px; width: 144px; }
+#financialReportTable thead th { position: relative; transform: translateY(var(--financial-header-shift,0px)); z-index: 5; }
+#financialReportTable thead th:first-child { position: sticky; z-index: 6; }
+.footer { max-width: var(--container); margin: 28px auto 0; padding: 18px var(--gutter) 36px; color: var(--muted); border-top: 1px solid var(--line); }
+.footer-source { display: inline-block; margin-right: 7px; }
+.market-box { overflow-x: auto; }
 
+@media (min-width: 960px) {
+  .kpi:nth-child(4n) { border-right: 0; }
+  .kpi:nth-last-child(-n+4) { border-bottom: 0; }
+}
+@media (max-width: 1150px) {
+  .toolbar { flex-wrap: wrap; gap: 6px 12px; padding-block: 6px; }
+  .company-picker { max-width: 100%; }
+}
+@media (max-width: 959px) {
+  .grid3 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .kpis { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .kpi:nth-child(2n) { border-right: 0; }
+  .kpi:nth-last-child(-n+2) { border-bottom: 0; }
+}
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .toolbar { display: grid; gap: 7px; justify-content: stretch; padding: 6px 0; }
+  .company-picker, .header-inner > .section-links { display: none; }
+  .mobile-nav { display: block; }
+  .mobile-company { display: flex; gap: 8px; }
+  .mobile-company select { flex: 1; padding: 0 10px; font: 650 14px var(--font); }
+  .mobile-company button { min-height: 44px; border: 1px solid var(--line); border-radius: 7px; padding: 0 11px; background: var(--panel); color: var(--text); font-weight: 650; font-size: 13px; }
+  .mobile-company .active { background: var(--selected-bg); color: var(--selected-text); }
+  .section-links { overflow-x: auto; scrollbar-width: thin; }
+  .controls { flex-wrap: wrap; gap: 6px; }
+  .company-picker button { padding-inline: 8px; }
+  .header-meta > :last-child { display: none; }
+  .masthead { min-height: 54px; gap: 8px; }
+  .identity h1 { font-size: 15px; gap: 7px; }
+  .identity small { display: none; }
+  .identity-logo { width: 26px; height: 26px; border-radius: 5px; }
+  .section-links { gap: 13px; }
+  .section-links a { min-height: 44px; }
+  .section { margin: 25px 0 37px; }
+  .grid2, .grid3, .summary { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .box, .snapshot { padding: 15px; }
+  .chart, .hero-chart .chart { height: 252px; }
+  .factor-value { font-size: 22px; }
+  .report-head { flex-direction: column; padding: 13px 15px; }
+  .market-box table { min-width: 500px; }
+  .insight { padding: 13px; }
+  .kpi { padding: 15px 10px; }
+  .kpi .k > span:last-child { display: none; }
+  .kpi .v { font-size: 22px; }
+  .control-label { display: none; }
+  .report-table :is(th,td):first-child { min-width: 132px; width: 132px; }
+}
+@media (max-width: 385px) {
+  .seg button { padding-inline: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
 
-/* investor two-column rollback */
-.investor-profit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin-bottom:12px!important}
-.investor-profit-grid>.box{min-height:0!important;height:auto!important;overflow:visible!important}
-.investor-risk-box{margin-top:12px!important;clear:both;position:relative;z-index:1}
-.buyback-card{min-height:0!important;height:auto!important;display:block!important;text-align:left!important;color:#d8e2f2;border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.018);padding:22px;overflow:visible!important}
-.buyback-card .big{font-size:30px;font-weight:800;color:var(--purple);line-height:1.15}.buyback-card .desc{color:var(--muted);margin-top:12px;font-size:13px;line-height:1.75}.buyback-card .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.buyback-card .mini div{background:rgba(255,255,255,.035);border:1px solid rgba(38,51,79,.7);border-radius:10px;padding:10px}.buyback-card .mini b{display:block;color:#fff;font-size:14px}.buyback-card .mini span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
-@media(max-width:1100px){.investor-profit-grid{grid-template-columns:1fr}}
+:root {
+  color-scheme: dark;
+  --bg: #0a101a;
+  --header: #0f1825;
+  --panel: #111c2b;
+  --panel2: #172438;
+  --panel3: #223147;
+  --row-alt: #152133;
+  --line: #29384e;
+  --rule: #29364a;
+  --text: #eef1f6;
+  --muted: #aab8cc;
+  --weak: #9aaac1;
+  --accent: #e7c99e;
+  --focus: #efd5af;
+  --on-accent: #211a13;
+  --selected-bg: #332b22;
+  --selected-text: #efd2a5;
+  --green: #79d1af;
+  --red: #f0a39e;
+  --yellow: #e7c99e;
+  --blue: #a8c5ee;
+  --purple: #cdbce3;
+  --cyan: #8ac9da;
+  --chart-accent: #6487b8;
+  --chart-blue: #b3bbec;
+  --chart-green: #78cbb7;
+  --chart-red: #e78c8d;
+  --chart-purple: #b998d4;
+  --chart-cyan: #7db9db;
+  --chart-yellow: #e7c99e;
+  --chart-selection: #b79668;
+  --chart-grid: #26344a;
+  --chart-muted: #aab8cc;
+  --chart-text: #eef1f6;
+  --container: 1540px;
+  --radius: 6px;
+  --numeric: "IBM Plex Mono", "PingFang SC", monospace;
+}
+[data-direction="terminal"] .company-picker .active,
+[data-direction="terminal"] .mobile-company .active,
+[data-direction="terminal"] :is(#curHKD, #curUSD, #curCNY).active {
+  background: var(--panel3);
+  border-color: #42546f;
+  color: var(--text);
+}
+[data-direction="terminal"] :is(.review-period, .section-links a[aria-current], #quarterSelect, #cmpYear) {
+  color: var(--selected-text);
+}
+[data-direction="terminal"] :is(#singlePeriodControls button.active, #quarterSelect, #cmpYear) {
+  border-color: #695439;
+}
+[data-direction="terminal"] #singlePeriodControls button.active {
+  background: var(--selected-bg);
+  color: var(--selected-text);
+}
+[data-direction="terminal"] .report-table td.period-focus {
+  background: #202c3c;
+  color: var(--text);
+}
+[data-direction="terminal"] .report-table .group-row td.period-focus { background: var(--panel2); }
+[data-direction="terminal"] .report-table .section-row td.period-focus { background: var(--panel3); }
+[data-direction="terminal"] .report-table thead th.period-focus { border-bottom-color: #987b53; }
+[data-direction="terminal"] .workspace { display: grid; grid-template-columns: 158px minmax(0,1fr); gap: 22px; }
+[data-direction="terminal"] .side-rail {
+  position: sticky;
+  top: calc(var(--page-header-h) + 25px);
+  border-left: 1px solid var(--line);
+  align-self: start;
+  margin-top: 34px;
+  color: var(--muted);
+  padding-left: 11px;
+}
+[data-direction="terminal"] .section-links { align-items: stretch; flex-direction: column; gap: 0; }
+[data-direction="terminal"] .section-links a { padding-inline: 7px; }
+[data-direction="terminal"] .opening-grid { grid-template-columns: minmax(0, 1.52fr) minmax(290px, .83fr); gap: 12px; }
+[data-direction="terminal"] .digest { display: grid; grid-template-rows: auto 1fr; gap: 12px; align-items: stretch; min-width: 0; }
+[data-direction="terminal"] .lead-formula {
+  padding: 16px 18px;
+  background: linear-gradient(145deg, #1b293e, #142032 60%, #111c2b);
+  border-color: #504638;
+  box-shadow: inset 0 1px #e7c99e1c;
+}
+[data-direction="terminal"] .lead-formula h3 { margin-bottom: 3px; }
+[data-direction="terminal"] .lead-value { font-size: clamp(34px,4.2vw,56px); color: var(--accent); }
+[data-direction="terminal"] .factor-value { font-size: clamp(19px,2.1vw,29px); font-weight: 500; }
+[data-direction="terminal"] .hero-chart { display: flex; flex-direction: column; }
+[data-direction="terminal"] .hero-chart .chart { flex: 1 1 370px; min-height: 370px; }
+[data-direction="terminal"] .formula-divider { margin-top: 10px; }
+[data-direction="terminal"] .equation { margin-top: 8px; }
+[data-direction="terminal"] .snapshot { padding: 14px 16px; }
+[data-direction="terminal"] .snapshot-metrics { gap: 6px 10px; }
+[data-direction="terminal"] .snapshot h3 { font-size: 14px; }
+[data-direction="terminal"] .kpi .v { font-weight: 500; font-size: clamp(19px,2.3vw,29px); }
+[data-direction="terminal"] .kpis { margin-top: 12px; }
 
-.investor-gap{height:0;width:100%;display:block;visibility:hidden;pointer-events:none;clear:both}
-
-/* FIX: small gap between investor summary KPI cards and the following growth charts */
-#investorKpis{margin-bottom:0!important;display:grid!important;position:relative!important;z-index:1!important}
-#investorView > section:first-child > .grid2{margin-top:0!important;position:relative!important;z-index:0!important;clear:both!important}
-
-/* Global vertical rhythm fix: every card row has enough breathing room */
-.section{margin-top:42px!important}
-.section>.grid2,.section>.grid3,.section>.summary,.section>.kpis,.section>#bossKpis,.section>#investorKpis{margin-bottom:26px!important}
-.grid2,.grid3,.summary,.kpis{row-gap:24px!important;column-gap:16px!important}
-.box{margin-bottom:0!important;padding-bottom:24px!important;overflow:visible!important}
-.chart{height:315px;margin-bottom:18px!important;padding-bottom:8px!important;position:relative}
-.chart canvas{display:block!important;margin-bottom:8px!important}
-.box+.box{margin-top:0!important}
-.insight{margin-top:22px!important;margin-bottom:14px!important}
-.flow{margin-top:18px!important;margin-bottom:28px!important}
-.investor-summary-real-gap{height:28px!important;display:block!important;clear:both!important;visibility:hidden!important;pointer-events:none!important}
-#investorView .section:first-child .grid2{margin-top:0!important;margin-bottom:32px!important}
-.investor-profit-grid{margin-bottom:28px!important}
-.investor-risk-box{margin-top:24px!important}
-
-/* Financial-report style overview table */
-.report-card{margin:24px 0 30px!important;padding:0!important;overflow:hidden!important}
-.report-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:18px 20px 10px;border-bottom:1px solid var(--line)}
-.report-head h3{font-size:16px;margin:0;display:flex;align-items:center}.report-head .hint{font-size:12px;color:var(--muted);margin-top:4px}
-.report-scroll{overflow-x:auto;padding:0 0 4px}.report-table{width:100%;min-width:1180px;border-collapse:separate;border-spacing:0;font-size:12.5px}
-.report-table th{position:sticky;top:0;background:#111827;color:#aab7cf;font-weight:800;text-align:right;padding:10px;border-bottom:1px solid #33415f;white-space:nowrap}.report-table th:first-child{text-align:left;left:0;z-index:2;background:#111827}
-.report-table td{padding:9px 10px;text-align:right;border-bottom:1px solid rgba(51,65,95,.6);white-space:nowrap;color:#d9e3f3}.report-table td:first-child{text-align:left;position:sticky;left:0;background:#141b2a;color:#fff;font-weight:800;z-index:1}
-.report-table tr:nth-child(even) td{background:rgba(255,255,255,.018)}.report-table tr:nth-child(even) td:first-child{background:#151e30}.report-table .num-pos{color:var(--green)}.report-table .num-neg{color:var(--red)}.report-table .muted{color:var(--muted)}
-.report-legend{display:flex;gap:8px;flex-wrap:wrap}.report-pill{border:1px solid var(--line);border-radius:999px;padding:3px 8px;font-size:12px;color:var(--muted);background:rgba(255,255,255,.025)}
-
-.report-table .group-row td{background:rgba(91,155,255,.08)!important;font-weight:800;color:#fff;border-top:1px solid rgba(91,155,255,.22)}
-.report-table .sub-row td:first-child{padding-left:28px;color:#b9c6dc;font-weight:600}
-.report-table .section-row td{background:rgba(245,166,35,.08)!important;color:#ffdca3;font-weight:900;border-top:1px solid rgba(245,166,35,.25)}
-.report-table .ratio-row td:first-child{color:#d9e3f3}
-.report-table .grow-row td{background:rgba(77,212,172,.06)!important}.report-table .grow-row td:first-child{background:#132a24!important;color:#8fe3c7}
-.report-table .metric-name{display:flex;align-items:center;gap:6px}.report-table .indent{display:inline-block;width:14px}.report-table .unit{color:var(--weak);font-weight:500;font-size:11px;margin-left:4px}
-
-/* Fix sticky first column bleed-through in financial report table */
-.report-table th:first-child,.report-table td:first-child{min-width:210px;width:210px;max-width:210px;box-shadow:10px 0 16px rgba(8,11,18,.55);clip-path:inset(0 -18px 0 0)}
-.report-table th:first-child{z-index:5!important;background:#111827!important}
-.report-table td:first-child{z-index:4!important;background:#141b2a!important}
-.report-table tr:nth-child(even) td:first-child{background:#151e30!important}
-.report-table .group-row td:first-child{background:#16243a!important}
-.report-table .section-row td:first-child{background:#2a2114!important}
-.report-scroll{position:relative;background:var(--panel)}
-#financialReportTable thead th{transform:translateY(var(--financial-header-shift,0px));z-index:5}
-#financialReportTable thead th:first-child{z-index:6!important}
-.period-select{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:3px 8px;font-weight:700}
-.report-table .period-focus{background:#2a2216!important;color:#ffdd9c}
-.period-summary-table{min-width:31rem}
-.period-summary-table :is(th,td):first-child{min-width:9.5rem;width:9.5rem}
-.period-summary h3{font-size:15px;margin-bottom:9px}
-.period-summary .report-scroll{border:1px solid var(--line);border-radius:9px}
-.period-summary p{margin-top:9px}
-
-/* Auto-span last odd card in two-column grids */
-.grid2 > .box:last-child:nth-child(odd){grid-column:1 / -1}
-#quarterUpdate a,#futuMarketPeriod a,.footer a{color:var(--blue)}
+@media (max-width: 1180px) {
+  [data-direction="terminal"] .workspace { grid-template-columns: 132px minmax(0,1fr); gap: 14px; }
+}
+@media (max-width: 980px) {
+  [data-direction="terminal"] .workspace { display: block; }
+  [data-direction="terminal"] .side-rail { position: static; padding: 0; border-left: 0; margin-top: 2px; }
+  [data-direction="terminal"] .section-links { align-items: center; flex-direction: row; gap: 9px; }
+}
+@media (max-width: 760px) {
+  [data-direction="terminal"] .opening-grid { grid-template-columns: minmax(0,1fr); }
+  [data-direction="terminal"] .digest { display: contents; }
+  [data-direction="terminal"] .digest > .lead-formula { grid-row: 1; }
+  [data-direction="terminal"] .opening-grid > .hero-chart { grid-row: 2; }
+  [data-direction="terminal"] .digest > .snapshot { grid-row: 3; }
+  [data-direction="terminal"] .hero-chart .chart { flex-basis: 272px; min-height: 272px; height: 272px; }
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="top">
-      <div>
-        <h1 id="coTitle">富途控股 <span class="tick" id="coTick">NASDAQ:FUTU</span> · 经营看板</h1>
-        <div class="sub" id="coSub">按管理层真实叙事重构：<b>经营飞轮</b>（Funded Accounts → Client Assets → Trading Volume / Margin Balance → Revenue Mix）+ <b>经营纪律</b>（CAC → Expense Ratio → Operating Leverage）。</div>
-        <div class="badges" id="coBadges">
-          <span class="badge">默认：<strong>年度</strong></span>
-          <span class="badge">支持：季度 / 年度切换</span>
-          <span class="badge" id="badgeLatest">最新季度：—</span>
-          <span class="badge" id="badgeUpdated">更新日期：—</span>
-          <span class="badge" id="badgeSource">数据源：Futu OpenAPI + 财报PDF</span>
-        </div>
-      </div>
-      <div class="controls">
-        <div class="seg" aria-label="公司切换" id="companySeg"></div>
-        <div class="seg" aria-label="币种切换">
-          <button id="curHKD" class="active" onclick="setCurrency('HKD')">HKD</button>
-          <button id="curUSD" onclick="setCurrency('USD')">USD</button>
-          <button id="curCNY" onclick="setCurrency('CNY')">CNY</button>
-        </div>
-        <div class="seg" id="singlePeriodControls" aria-label="周期切换">
-          <button id="annualBtn" class="active" aria-pressed="true" onclick="setPeriod('annual')">年度</button>
-          <button id="quarterlyBtn" aria-pressed="false" onclick="setPeriod('quarterly')">季度</button>
-        </div>
-        <label class="badge" id="singleQuarterControl" hidden>
-          报告期 <select class="period-select" id="quarterSelect" aria-label="单公司报告期" onchange="setQuarter(this.value)"></select>
-        </label>
-      </div>
-    </div>
-  </header>
+<div class="wrap" data-mode="single">
+<header class="app-header">
+<div class="header-inner">
+<div class="masthead">
+<div class="identity">
+<h1 id="coTitle">券商经营看板</h1>
+</div>
+<div class="header-meta"><span id="badgeLatest"></span><span id="badgeUpdated"></span></div>
+</div>
+<div class="toolbar">
+<div aria-label="公司切换" class="company-picker" id="companySeg"></div>
+<div class="mobile-company">
+<select aria-label="公司切换" class="period-select" id="mobileCompany" onchange="if(this.value)setCompany(this.value)"></select>
+<button aria-pressed="false" id="mobilePeer" onclick="setCompareMode()">同业对比</button>
+</div>
+<div class="controls">
+<div aria-label="币种切换" class="seg">
+<button class="active" id="curHKD" onclick="setCurrency('HKD')">HKD</button>
+<button id="curUSD" onclick="setCurrency('USD')">USD</button>
+<button id="curCNY" onclick="setCurrency('CNY')">CNY</button>
+</div>
+<div aria-label="周期切换" class="seg" id="singlePeriodControls">
+<button aria-pressed="true" class="active" id="annualBtn" onclick="setPeriod('annual')">年度</button>
+<button aria-pressed="false" id="quarterlyBtn" onclick="setPeriod('quarterly')">季度</button>
+</div>
+<label hidden="" id="singleQuarterControl">
+<span class="control-label">报告期</span>
+<select aria-label="单公司报告期" class="period-select" id="quarterSelect" onchange="setQuarter(this.value)"></select>
+</label>
+</div>
+</div>
+</div>
+</header>
 
-  <main id="bossView">
-    <section class="section">
-      <div class="section-title"><h2>一、经营健康度总览</h2></div>
-      <div class="box" id="quarterUpdate" style="margin-bottom:20px"></div>
-      <div class="box" id="thesisCard" style="margin-bottom:34px!important;border-color:rgba(245,166,35,.35)">
-        <h3 style="font-size:16px">看板思路：经营飞轮驱动 <span style="color:var(--muted);font-weight:600;font-size:13px">Operating Flywheel</span></h3>
-        <div class="cnote" style="margin-bottom:2px">本看板按管理层真实经营叙事组织，不先陷入财务科目：<b>客户规模</b>沉淀为<b>客户资产</b>，资产驱动<b>交易与融资活跃</b>，活跃转化为<b>收入结构</b>，最终由<b>经营杠杆</b>沉淀为利润。下方各章节沿这条主线依次展开——先看飞轮与单位经济，再看收入质量与成本纪律。</div>
-        <div class="flow">
-<div class="node"><b>Funded Accounts</b><span>客户规模 / 获客动能</span></div>
+
+<div class="workspace"><aside class="side-rail"><nav aria-label="章节导航" class="section-links" data-nav="single"><a href="#overview">经营总览</a><a href="#report">财报数据</a><a href="#growth">增长飞轮</a><a href="#income">收入质量</a><a href="#cost">成本纪律</a><a href="#futuMarkets">市场进展</a></nav><nav aria-label="章节导航" class="section-links" data-nav="compare"><a href="#peer">同业总览</a><a href="#peer-margin">盈利与成本</a><a href="#peer-growth">成长与单位经济</a><a href="#peer-valuation">估值</a><a href="#peer-trends">趋势对比</a></nav></aside><main id="bossView">
+<section class="section overview-section" id="overview">
+<div class="section-title"><h2>经营总览</h2><span class="review-period" id="reviewPeriod"></span></div><div class="opening-grid"><div class="box hero-chart"><h3>营收、账户数与 ARPU<span class="info" data-tip="含义：收入 = 客户数 × 单客收入。
+计算：ARPU = Revenue / Funded Accounts；季度为单季收入/期末客户数 proxy。
+用途：诊断单客变现能力。">?</span></h3><div class="chart"><canvas id="cRevArpu"></canvas></div></div><div class="digest"><article aria-labelledby="leadFormulaTitle" class="lead-formula">
+<h3 id="leadFormulaTitle">营收 = 期末账户数 × ARPU</h3>
+<div class="lead-result">
+<span class="lead-label">营业收入</span>
+<div class="lead-number">
+<strong class="lead-value" id="leadRevenue"></strong>
+<span class="lead-unit" id="leadRevenueUnit"></span>
+</div>
+<p class="lead-sub" id="leadPeriodGrowth"></p>
+</div>
+<div aria-hidden="true" class="formula-divider"></div>
+<div class="equation">
+<div class="factor">
+<span class="factor-label">期末账户数</span>
+<strong class="factor-value" id="leadAccounts"></strong>
+<span class="factor-unit">万户</span>
+</div>
+<span aria-hidden="true" class="times">×</span>
+<div class="factor">
+<span class="factor-label">ARPU</span>
+<strong class="factor-value" id="leadArpu"></strong>
+<span class="factor-unit" id="leadArpuUnit"></span>
+</div>
+</div>
+</article><div class="box snapshot" id="quarterUpdate" style="margin-bottom:20px"></div></div></div>
+
+
+<div class="kpis" id="bossKpis"></div>
+<div class="context-grid"><div class="box" id="thesisCard" style="margin-bottom:34px!important;border-color:rgba(245,166,35,.35)">
+<h3 style="font-size:16px">经营指标如何传导</h3>
+
+<div class="flow">
+<div class="node"><b>客户规模</b><span>客户规模 / 获客动能</span></div>
 <div class="arrow">→</div>
-<div class="node"><b>Client Assets</b><span>AUM / 资产沉淀</span></div>
+<div class="node"><b>客户资产</b><span>AUM / 资产沉淀</span></div>
 <div class="arrow">→</div>
-<div class="node"><b>Activity</b><span>交易量 / 融资融券</span></div>
+<div class="node"><b>交易与融资</b><span>交易量 / 融资融券</span></div>
 <div class="arrow">→</div>
-<div class="node"><b>Revenue Mix</b><span>佣金 / 利息 / 其他</span></div>
+<div class="node"><b>收入结构</b><span>佣金 / 利息 / 其他</span></div>
 <div class="arrow">→</div>
-<div class="node"><b>Operating Leverage</b><span>CAC / 费用率 / 利润率</span></div>
-        </div>
-      </div>
-      <div id="bossKpis" class="kpis"></div>
-<div class="box report-card">
-  <div class="report-head">
-    <div>
-      <h3>财报数据总览<span class="info" data-tip="含义：按当前周期展示所有年度/季度核心财报与经营指标。
+<div class="node"><b>经营杠杆</b><span>CAC / 费用率 / 利润率</span></div>
+</div>
+</div></div><div class="box report-card" id="report">
+<div class="report-head">
+<div>
+<h3>财报数据总览<span class="info" data-tip="含义：按当前周期展示所有年度/季度核心财报与经营指标。
 字段选择：收入、成本、费用、利润率、CAC、AUM 等。
 用途：像财报表一样快速横向比较历史趋势；年度/季度跟随顶部切换。">?</span></h3>
-      <div class="hint">年度显示完整财年。季度显示单季数据并高亮所选期间。缺失项以「—」显示。</div>
-    </div>
-    <div class="report-legend"><span class="report-pill" id="reportUnitPill">单位：亿(报告币) / % / 币</span><span class="report-pill">数据源：OpenAPI / 公司财报</span></div>
-  </div>
-  <div class="report-scroll"><table class="report-table" id="financialReportTable"></table></div>
+<div class="hint">年度显示完整财年。季度显示单季数据并高亮所选期间。缺失项以「—」显示。</div>
 </div>
-      <p class="note" id="annualReference" hidden></p>
-      <div class="insight good period-summary" id="rocaInsight" data-needs="operational"></div>
-      <div class="grid2" data-needs="operational">
-        <div class="box"><h3>客户资产单位经济学：ROCA / EOCA<span class="info" data-tip="含义：单位客户资产的创收与费用效率（对标富途投资者日 What's Unit Client Revenue 图）。
+<div class="report-legend"><span class="report-pill" id="reportUnitPill">单位：亿(报告币) / % / 币</span><span class="report-pill">数据源：OpenAPI / 公司财报</span></div>
+</div>
+<div class="report-scroll"><table class="report-table" id="financialReportTable"></table></div>
+</div>
+<p class="note" hidden="" id="annualReference"></p>
+<div class="insight good period-summary" data-needs="operational" id="rocaInsight"></div>
+<div class="grid2" data-needs="operational">
+<div class="box"><h3>客户资产单位经济学：ROCA / EOCA<span class="info" data-tip="含义：单位客户资产的创收与费用效率（对标富途投资者日 What's Unit Client Revenue 图）。
 
 【ROCA】英文全称：Revenue On Client Assets。
 中文：客户资产收入率（单位客户资产创收）。
@@ -218,7 +554,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 【bps】basis points，基点，1 bp = 0.01%。
 分母口径：期末客户资产(AUM)。富途原图用全年日均客户资产，故 bp 绝对值与原图略有差异，但趋势一致。
 解读：ROCA 减 EOCA 等于单位客户资产经营利润率。">?</span></h3><div class="cnote">柱为期末客户资产（亿），两条线为本期收入率和费用率（bps）。</div><div class="chart"><canvas id="cRoca"></canvas></div></div>
-        <div class="box"><h3>单位客户资产经营利润率（ROCA − EOCA）<span class="info" data-tip="本期经营利润 ÷ 期末客户资产。税后净利润 / AUM 单独计算。
+<div class="box"><h3>单位客户资产经营利润率（ROCA − EOCA）<span class="info" data-tip="本期经营利润 ÷ 期末客户资产。税后净利润 / AUM 单独计算。
 
 【ROCA】Revenue On Client Assets，客户资产收入率 = 总收入 ÷ 客户资产 × 10,000 (bps)。
 【EOCA】Expenses On Client Assets，客户资产费用率 = GAAP总费用 ÷ 客户资产 × 10,000 (bps)；GAAP总费用 = 总收入 − 经营利润。
@@ -226,199 +562,344 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 计算口径：净利差(bps) = ROCA − EOCA。
 【bps】basis points，基点，1 bp = 0.01%。
 解读：等价于'客户资产口径的经营净利率'，越高说明单位AUM变现能力越强、成本越省。">?</span></h3><div class="cnote">ROCA 与 EOCA 之差，直接看单位客户资产的净经营效率。</div><div class="chart"><canvas id="cRocaSpread"></canvas></div></div>
-      </div>
-      <div class="summary">
-        <div class="box">
-          <h3>当前公司比较好的地方</h3>
-          <ul>
-            <li>客户基础持续扩张，funded accounts 仍是第一先行指标。</li>
-            <li>Total AUM 已过万亿港元级别，是利息、财富管理、融资融券的底层资产池；Net New AUM 用于观察当期资产增量。</li>
-            <li>交易量与融资融券余额高增，客户活跃和杠杆使用强。</li>
-            <li>全球化开始兑现：马来西亚、新加坡、美国等市场贡献增长和客户质量提升。</li>
-            <li>收入结构更均衡，佣金、利息、其他收入共同驱动。</li>
-            <li>经营杠杆强，收入增长能转化为 operating margin / net margin。</li>
-          </ul>
-        </div>
-        <div class="box">
-          <h3>当前核心问题</h3>
-          <ul>
-            <li>CAC 抬升：要判断是短期监管扰动、品牌投入前置，还是获客效率恶化。</li>
-            <li>ARPU / AUM per funded account：验证新客质量，避免只看客户数。</li>
-            <li>Take rate 下滑：拆交易量增长与综合佣金率变化。</li>
-            <li>利息收入占比高：显性化利率周期与融资需求风险。</li>
-            <li>大陆监管影响：区分一次性罚没与持续性客户/资产/收入影响。</li>
-            <li>海外市场成熟阶段不同：不能一刀切看 CAC，要看 break-even 与经营杠杆。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>二、增长飞轮</h2></div>
-      <div class="note">管理层先讲客户，再讲资产，再讲交易和融资。这是经营飞轮的第一层。</div>
-      <div class="insight good period-summary" id="bossGrowthInsight"></div>
-      <div class="insight" id="noOpBanner" style="border-left-color:var(--yellow);background:rgba(255,209,102,.07)"><b>该公司未接入券商运营指标。</b> Funded Accounts / AUM / 交易量 / 融资融券余额不在 OpenAPI 标准财报中，且本地无该公司财报PDF，故飞轮相关图表隐藏；收入结构、利润率、成本、估值等 OpenAPI 权威数据正常展示。切换到<b>富途</b>可查看完整运营飞轮。</div>
-      <div class="grid2" data-needs="operational">
-        <div class="box"><h3>客户规模与净新增<span class="info" data-tip="含义：客户规模与净新增。
+</div>
+<div class="summary">
+<div class="box">
+<h3>当前公司比较好的地方</h3>
+<ul>
+<li>客户基础持续扩张，funded accounts 仍是第一先行指标。</li>
+<li>Total AUM 已过万亿港元级别，是利息、财富管理、融资融券的底层资产池；Net New AUM 用于观察当期资产增量。</li>
+<li>交易量与融资融券余额高增，客户活跃和杠杆使用强。</li>
+<li>全球化开始兑现：马来西亚、新加坡、美国等市场贡献增长和客户质量提升。</li>
+<li>收入结构更均衡，佣金、利息、其他收入共同驱动。</li>
+<li>经营杠杆强，收入增长能转化为 operating margin / net margin。</li>
+</ul>
+</div>
+<div class="box">
+<h3>当前核心问题</h3>
+<ul>
+<li>CAC 抬升：要判断是短期监管扰动、品牌投入前置，还是获客效率恶化。</li>
+<li>ARPU / AUM per funded account：验证新客质量，避免只看客户数。</li>
+<li>Take rate 下滑：拆交易量增长与综合佣金率变化。</li>
+<li>利息收入占比高：显性化利率周期与融资需求风险。</li>
+<li>大陆监管影响：区分一次性罚没与持续性客户/资产/收入影响。</li>
+<li>海外市场成熟阶段不同：不能一刀切看 CAC，要看 break-even 与经营杠杆。</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="section" id="growth">
+<div class="section-title"><h2>增长飞轮</h2></div>
+<div class="note">管理层先讲客户，再讲资产，再讲交易和融资。这是经营飞轮的第一层。</div>
+<div class="insight good period-summary" id="bossGrowthInsight"></div>
+<div class="insight" id="noOpBanner" style="border-left-color:var(--yellow);background:rgba(255,209,102,.07)"><b>该公司未接入券商运营指标。</b> Funded Accounts / AUM / 交易量 / 融资融券余额不在 OpenAPI 标准财报中，且本地无该公司财报PDF，故飞轮相关图表隐藏；收入结构、利润率、成本、估值等 OpenAPI 权威数据正常展示。切换到<b>富途</b>可查看完整运营飞轮。</div>
+<div class="grid2" data-needs="operational">
+<div class="box"><h3>客户规模与净新增<span class="info" data-tip="含义：客户规模与净新增。
 计算：Funded Accounts 为期末有资产客户；Net New 为本期新增有资产客户。
 数据源：财报PDF提取（OpenAPI 无此字段）。">?</span></h3><div class="cnote">年度看长期增长；季度看获客节奏和指引完成度。</div><div class="chart"><canvas id="cFunded"></canvas></div></div>
-        <div class="box"><h3>客户资产：总 AUM / 净增 AUM / 户均资产<span class="info" data-tip="含义：区分期末客户资产总量和当期净增客户资产。
+<div class="box"><h3>客户资产：总 AUM / 净增 AUM / 户均资产<span class="info" data-tip="含义：区分期末客户资产总量和当期净增客户资产。
 计算：Total AUM 为期末客户资产；Net New AUM 当前用本期 AUM - 上期 AUM 作为 proxy；AUM/PC = Total AUM / Funded Accounts。
 数据源：财报PDF提取。注意：Net New AUM proxy 包含市值涨跌，不等同于官方净入金。">?</span></h3><div class="cnote">Total AUM 是资产底座；Net New AUM proxy 看当期资产增量，但包含市值波动。</div><div class="chart"><canvas id="cAssets"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box" data-needs="operational"><h3>交易量与融资融券余额<span class="info" data-tip="含义：交易量与融资融券余额。
+</div>
+<div class="grid2">
+<div class="box" data-needs="operational"><h3>交易量与融资融券余额<span class="info" data-tip="含义：交易量与融资融券余额。
 计算：Trading Volume 为期内总交易额；Margin Balance 为期末融资融券及证券借贷余额。
 用途：判断佣金和利息收入弹性。">?</span></h3><div class="cnote">交易量驱动佣金收入，融资融券余额驱动利息收入。</div><div class="chart"><canvas id="cActivity"></canvas></div></div>
-        <div class="box"><h3>收入结构金额堆叠<span class="info" data-tip="含义：佣金、利息、其他收入的绝对金额。
+<div class="box"><h3>收入结构金额堆叠<span class="info" data-tip="含义：佣金、利息、其他收入的绝对金额。
 计算：各收入项目来自财报；单位为亿港元。
 用途：观察哪类收入贡献了增长。">?</span></h3><div class="cnote">金额视角：佣金、利息、其他收入共同驱动。</div><div class="chart"><canvas id="cMixAmount"></canvas></div></div>
 <div class="box"><h3>收入结构 100% 堆叠<span class="info" data-tip="含义：收入结构占比。
 计算：佣金/利息/其他收入占总收入比例。
 用途：判断收入是否多元、利息依赖是否过高。">?</span></h3><div class="cnote">占比视角：利息占比高时需关注利率周期。</div><div class="chart"><canvas id="cMix"></canvas></div></div>
-      </div>
-    </section>
+</div>
+</section>
+<section class="section" id="income">
+<div class="section-title"><h2>收入质量</h2></div>
+<div class="note">结合佣金、利息和其他收入的构成，判断单客收入变化。</div>
+<div class="grid2">
 
-    <section class="section">
-      <div class="section-title"><h2>三、收入质量</h2></div>
-      <div class="note"><b>Revenue = Funded Accounts × ARPU</b> 保留为收入诊断公式，但不是老板首页第一主线。</div>
-      <div class="grid2">
-        <div class="box"><h3>Revenue vs Funded Accounts vs ARPU<span class="info" data-tip="含义：收入 = 客户数 × 单客收入。
-计算：ARPU = Revenue / Funded Accounts；季度为单季收入/期末客户数 proxy。
-用途：诊断单客变现能力。">?</span></h3><div class="cnote">ARPU 是派生诊断指标；需要和 AUM/PC 一起看。</div><div class="chart"><canvas id="cRevArpu"></canvas></div></div>
-        <div class="box"><h3>ARPU 结构：佣金 / 利息 / 其他<span class="info" data-tip="含义：单客收入来自哪类业务。
+<div class="box"><h3>ARPU 结构：佣金 / 利息 / 其他<span class="info" data-tip="含义：单客收入来自哪类业务。
 计算：各类 ARPU = 对应收入 / Funded Accounts。
 用途：判断 ARPU 增长质量。">?</span></h3><div class="cnote">看单客收入来自交易、利息还是其他服务。</div><div class="chart"><canvas id="cArpuMix"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>佣金收入：Trading Volume × Take Rate<span class="info" data-tip="含义：这里的 Take Rate 是推算的综合佣金率 proxy，不是财报直接披露字段。
+</div>
+<div class="grid2">
+<div class="box"><h3>佣金收入：Trading Volume × Take Rate<span class="info" data-tip="含义：这里的 Take Rate 是推算的综合佣金率 proxy，不是财报直接披露字段。
 计算：Implied Take Rate = Brokerage Commission and Handling Charge Income / Total Trading Volume。
 单位：佣金收入（亿） ÷ 交易量（万亿）直接得到 bps。
 解释：综合费率会随价格、市场和产品的成交组合变化。
 用途：拆解佣金收入增长到底来自交易量，还是佣金率/交易结构变化。">?</span></h3><div class="cnote">区分交易量增长和 implied take rate 变化；单位为 bps，主要看趋势。</div><div class="chart"><canvas id="cTakeRate"></canvas></div></div>
-        <div class="box"><h3>利息收入与融资融券余额<span class="info" data-tip="含义：利息收入的资产底座。
+<div class="box"><h3>利息收入与融资融券余额<span class="info" data-tip="含义：利息收入的资产底座。
 计算：Interest Income 来自财报；Margin Balance 来自 Operational Highlights。
 用途：识别利率周期和融资需求风险。">?</span></h3><div class="cnote">看利息收入是否由融资融券、证券借贷和存款驱动。</div><div class="chart"><canvas id="cInterest"></canvas></div></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>四、成本纪律</h2></div>
-      <div class="note">成本端按 CFO waterfall 拆，CAC 上移为首页指标。</div>
-      <div class="grid2" data-needs="operational">
-        <div class="box"><h3>CAC 走势<span class="info" data-tip="销售费用 ÷ 净新增账户。此处为财报代理值，费用和账户定义随券商而异。">?</span></h3><div class="cnote">仅在销售费用和正净增均可取得时计算。</div><div class="chart"><canvas id="cCac"></canvas></div></div>
-        <div class="box"><h3>销售费用 vs 净新增客户<span class="info" data-tip="含义：CAC 的分子和分母。
-计算：S&M 费用来自利润表；Net New 来自披露或期末 PC 差分。
-用途：判断 CAC 上升来自费用还是新增客户放缓。">?</span></h3><div class="cnote">CAC 上升要拆分子 S&M 和分母 net new funded accounts。</div><div class="chart"><canvas id="cSellNet"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>成本费用金额堆叠<span class="info" data-tip="含义：各项成本费用的绝对金额。
-计算：Total Costs + R&D + S&M + G&A。
-用途：观察费用规模和经营杠杆。">?</span></h3><div class="cnote">保留金额视角：Total Costs、R&D、S&M、G&A 的绝对规模。</div><div class="chart"><canvas id="cCosts"></canvas></div></div>
+</div>
+</section>
+<section class="section" id="cost">
+<div class="section-title"><h2>成本纪律</h2></div>
+<div class="note">成本端按 CFO waterfall 拆，CAC 上移为首页指标。</div>
+<div class="grid2" data-needs="operational">
+<div class="box"><h3>CAC 走势<span class="info" data-tip="销售费用 ÷ 净新增账户。此处为财报代理值，费用和账户定义随券商而异。">?</span></h3><div class="cnote">仅在销售费用和正净增均可取得时计算。</div><div class="chart"><canvas id="cCac"></canvas></div></div>
+<div class="box"><h3>销售费用 vs 净新增客户<span class="info" data-tip="含义：CAC 的分子和分母。
+计算：S&amp;M 费用来自利润表；Net New 来自披露或期末 PC 差分。
+用途：判断 CAC 上升来自费用还是新增客户放缓。">?</span></h3><div class="cnote">CAC 上升要拆分子 S&amp;M 和分母 net new funded accounts。</div><div class="chart"><canvas id="cSellNet"></canvas></div></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>成本费用金额堆叠<span class="info" data-tip="含义：各项成本费用的绝对金额。
+计算：Total Costs + R&amp;D + S&amp;M + G&amp;A。
+用途：观察费用规模和经营杠杆。">?</span></h3><div class="cnote">保留金额视角：Total Costs、R&amp;D、S&amp;M、G&amp;A 的绝对规模。</div><div class="chart"><canvas id="cCosts"></canvas></div></div>
 <div class="box"><h3>成本结构 100% 堆叠<span class="info" data-tip="含义：各项成本费用占总成本费用的比例。
-计算：单项成本费用 /（Total Costs + R&D + S&M + G&A）。
+计算：单项成本费用 /（Total Costs + R&amp;D + S&amp;M + G&amp;A）。
 用途：观察成本结构变化。">?</span></h3><div class="cnote">百分比视角：看各类成本费用占比是否发生结构性变化。</div><div class="chart"><canvas id="cCostMixPct"></canvas></div></div>
-        <div class="box"><h3>经营杠杆：收入增速 vs 利润率<span class="info" data-tip="含义：收入增长是否沉淀为利润。
+<div class="box"><h3>经营杠杆：收入增速 vs 利润率<span class="info" data-tip="含义：收入增长是否沉淀为利润。
 计算：Operating Margin = Op Income / Revenue；Net Margin = Net Income / Revenue。
 用途：判断规模效应。">?</span></h3><div class="cnote">收入增长能否转化为 operating margin / net margin。</div><div class="chart"><canvas id="cLeverage"></canvas></div></div>
-      </div>
-      <div class="insight risk" id="bossRiskInsight"></div>
-    </section>
-
-    <section class="section" id="futuMarkets">
-      <div class="section-title"><h2>五、战略进展与市场成熟度</h2></div>
-      <div class="note" id="futuMarketPeriod"></div>
-      <div class="box">
-        <table>
-          <thead><tr><th>市场 / 业务<span class="info" data-tip="地区或战略业务线；不做无来源分地区收入估算。">?</span></th><th>当前状态<span class="info" data-tip="基于管理层原文披露的市场成熟阶段判断。">?</span></th><th>看板应跟踪<span class="info" data-tip="该市场/业务后续最应监控的经营指标。">?</span></th></tr></thead>
-          <tbody id="futuMarketRows"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>六、经营结论</h2></div>
-      <div class="insight good" id="bossFinalGood"></div>
-      <div class="insight risk" id="bossFinalRisk"></div>
-    </section>
-  </main>
-
-  <main id="compareView" class="hidden">
-    <section class="section">
-      <div class="section-title"><h2>同业对比 · 经营全景</h2></div>
-      <div class="insight" id="cmpInsightOverview"></div>
-      <div class="note">金额统一为 <b id="cmpCurLabel">HKD</b>。可选择五家公司均有营收和净利润的季度，季度同比使用去年同季。各家收入和账户口径见指标说明。</div>
-      <div class="badges" style="margin-bottom:6px">
-        <span class="badge">对比期间：
-          <select class="period-select" id="cmpYear" aria-label="同业对比期间" onchange="setComparePeriod(this.value)"></select>
-        </span>
-        <span class="badge"><span id="cmpPeriodBasis">完整财年</span> · 金额=亿<span id="cmpCur2">HKD</span> · 账户=万户 · ROCA/EOCA=bps</span>
-      </div>
-      <div class="box report-card">
-        <div class="report-head"><div><h3>综合计分表<span class="info" data-tip="每列一家公司，每行比较同一指标。金额按当前显示币种统一换算。EOCA、PE 和成本收入比以低值为优。">?</span></h3><div class="hint">绿=同业最优，红=最差；跟随顶部币种切换。</div></div></div>
-        <div class="report-scroll"><table class="report-table" id="cmpTable"></table></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>盈利与成本</h2></div>
-      <div class="insight" id="cmpInsightProfit"></div>
-      <div class="grid2">
-        <div class="box"><h3>利润率对比<span class="info" data-tip="毛利率 / 经营利润率 / 净利率（%）。">?</span></h3><div class="cnote">按所选期间计算。</div><div class="chart"><canvas id="cmpMargins"></canvas></div></div>
-        <div class="box"><h3>成本/费用率对比<span class="info" data-tip="成本收入比=总成本/营收；费用率=营业费用(R&D+S&M+G&A)/营收；净利率一并列出。越低说明单位收入耗费越少。">?</span></h3><div class="cnote">成本收入比、费用率（%），越低越省。</div><div class="chart"><canvas id="cmpCostRatio"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>费用结构对比（占营收%）<span class="info" data-tip="营业成本 / 研发 / 销售 / 管理 各占营收比重。看各家把钱花在哪、经营杠杆强弱。部分公司未单列 R&D/销售，缺则不显示该段。">?</span></h3><div class="cnote">各项支出占营收比重（%）。</div><div class="chart"><canvas id="cmpCostMix"></canvas></div></div>
-        <div class="box"><h3>规模：营收 vs 净利<span class="info" data-tip="营收与净利润绝对值（统一币种）。规模差异巨大属正常，用于看体量层级。">?</span></h3><div class="cnote">绝对规模（亿，当前币种）。</div><div class="chart"><canvas id="cmpScale"></canvas></div></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>成长与单位经济</h2></div>
-      <div class="insight" id="cmpInsightGrowth"></div>
-      <div class="grid2">
-        <div class="box"><h3>成长性对比（同比 YoY %）<span class="info" data-tip="营收、净利、客户资产和账户数的同比增速。">?</span></h3><div class="cnote">季度对比去年同季，年度对比上一财年。</div><div class="chart"><canvas id="cmpGrowth"></canvas></div></div>
-        <div class="box"><h3>可持续增速：近3年 CAGR %<span class="info" data-tip="近3年复合年增长率(CAGR)=（末期/起期）^(1/年数)−1。相比单年 YoY 更能反映可持续的增长斜率，平滑单年波动。起期数据不足则用窗口内最早可用年。">?</span></h3><div class="cnote">营收/客户资产/账户数 近3年 CAGR（%），看可持续斜率。</div><div class="chart"><canvas id="cmpCagr"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>单位经济：ARPU / 户均资产<span class="info" data-tip="ARPU=营收/账户数（当前币种）；户均资产=客户资产/账户数（万，当前币种）。双轴。">?</span></h3><div class="cnote">ARPU 与户均资产（当前币种）。</div><div class="chart"><canvas id="cmpUnit"></canvas></div></div>
-        <div class="box"><h3>客户资产单位经济：ROCA / EOCA（bps）<span class="info" data-tip="ROCA=营收/客户资产×10^4；EOCA=GAAP总费用/客户资产×10^4。两者之差=单位资产净利差。币种无关。">?</span></h3><div class="cnote">单位客户资产的创收与费用（bps）。</div><div class="chart"><canvas id="cmpRoca"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>收入结构对比（100%）<span class="info" data-tip="佣金/利息/其他收入占比。HOOD/SCHW 等 OpenAPI 无券商式拆分的公司留空。">?</span></h3><div class="cnote">佣金/利息/其他占比。</div><div class="chart"><canvas id="cmpMix"></canvas></div></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>估值对比</h2></div>
-      <div class="insight" id="cmpInsightVal"></div>
-      <div class="box"><h3>PE / PB / PS + 历史分位<span class="info" data-tip="当前 PE/PB/PS（Futu OpenAPI 近1年）。分位越低越接近区间低端。">?</span></h3><div class="cnote">当前估值倍数；分位见计分表。</div><div class="chart"><canvas id="cmpVal"></canvas></div></div>
-    </section>
-
-    <section class="section">
-      <div class="section-title"><h2>趋势对比（2019–至今）</h2></div>
-      <div class="insight" id="cmpInsightTrend"></div>
-      <p class="note" id="compareAnnualReference" hidden></p>
-      <div class="grid2">
-        <div class="box"><h3>营收趋势<span class="info" data-tip="各家营收（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendRev"></canvas></div></div>
-        <div class="box"><h3>客户资产趋势<span class="info" data-tip="各家客户资产（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendAum"></canvas></div></div>
-      </div>
-      <div class="grid2">
-        <div class="box"><h3>账户数趋势<span class="info" data-tip="各家账户数（万户）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendFunded"></canvas></div></div>
-        <div class="box"><h3>净利率趋势<span class="info" data-tip="各家净利率（%）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendNM"></canvas></div></div>
-      </div>
-    </section>
-  </main>
-
-
-  <div class="footer">
-    财报核对截至 2026 Q3。财务数据使用 OpenAPI 与发行人财报，运营指标按各公司公开披露。估值及换汇沿用 2026-08-31 快照。<a href="data/quality/2026Q3.json">本次财报核对记录</a>
-  </div>
 </div>
+<div class="insight risk" id="bossRiskInsight"></div>
+</section>
+<section class="section" id="futuMarkets">
+<div class="section-title"><h2>战略进展与市场成熟度</h2></div>
+<div class="note" id="futuMarketPeriod"></div>
+<div class="box market-box">
+<table>
+<thead><tr><th>市场 / 业务<span class="info" data-tip="地区或战略业务线；不做无来源分地区收入估算。">?</span></th><th>当前状态<span class="info" data-tip="基于管理层原文披露的市场成熟阶段判断。">?</span></th><th>看板应跟踪<span class="info" data-tip="该市场/业务后续最应监控的经营指标。">?</span></th></tr></thead>
+<tbody id="futuMarketRows"></tbody>
+</table>
+</div>
+</section>
+<section class="section" id="conclusion">
+<div class="section-title"><h2>经营结论</h2></div>
+<div class="insight good" id="bossFinalGood"></div>
+<div class="insight risk" id="bossFinalRisk"></div>
+</section>
+</main><main class="hidden" id="compareView">
+<section class="section" id="peer">
+<div class="section-title"><h2>同业经营全景</h2></div>
+<div class="insight" id="cmpInsightOverview"></div>
+<div class="note">金额统一为 <b id="cmpCurLabel">HKD</b>。可选择五家公司均有营收和净利润的季度，季度同比使用去年同季。各家收入和账户口径见指标说明。</div>
+<div class="badges" style="margin-bottom:6px">
+<span class="badge">对比期间：
+          <select aria-label="同业对比期间" class="period-select" id="cmpYear" onchange="setComparePeriod(this.value)"></select>
+</span>
+<div class="peer-basis">
+<span id="cmpPeriodBasis">完整财年</span>
+<span>金额单位为亿 <span id="cmpCur2">HKD</span>，账户单位为万户，ROCA / EOCA 单位为 bps。</span>
+</div>
+</div>
+<div class="box report-card">
+<div class="report-head"><div><h3>综合计分表<span class="info" data-tip="每列一家公司，每行比较同一指标。金额按当前显示币种统一换算。EOCA、PE 和成本收入比以低值为优。">?</span></h3><div class="hint">绿=同业最优，红=最差；跟随顶部币种切换。</div></div></div>
+<div class="report-scroll"><table class="report-table" id="cmpTable"></table></div>
+</div>
+</section>
+<section class="section" id="peer-margin">
+<div class="section-title"><h2>盈利与成本</h2></div>
+<div class="insight" id="cmpInsightProfit"></div>
+<div class="grid2">
+<div class="box"><h3>利润率对比<span class="info" data-tip="毛利率 / 经营利润率 / 净利率（%）。">?</span></h3><div class="cnote">按所选期间计算。</div><div class="chart"><canvas id="cmpMargins"></canvas></div></div>
+<div class="box"><h3>成本/费用率对比<span class="info" data-tip="成本收入比=总成本/营收；费用率=营业费用(R&amp;D+S&amp;M+G&amp;A)/营收；净利率一并列出。越低说明单位收入耗费越少。">?</span></h3><div class="cnote">成本收入比、费用率（%），越低越省。</div><div class="chart"><canvas id="cmpCostRatio"></canvas></div></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>费用结构对比（占营收%）<span class="info" data-tip="营业成本 / 研发 / 销售 / 管理 各占营收比重。看各家把钱花在哪、经营杠杆强弱。部分公司未单列 R&amp;D/销售，缺则不显示该段。">?</span></h3><div class="cnote">各项支出占营收比重（%）。</div><div class="chart"><canvas id="cmpCostMix"></canvas></div></div>
+<div class="box"><h3>规模：营收 vs 净利<span class="info" data-tip="营收与净利润绝对值（统一币种）。规模差异巨大属正常，用于看体量层级。">?</span></h3><div class="cnote">绝对规模（亿，当前币种）。</div><div class="chart"><canvas id="cmpScale"></canvas></div></div>
+</div>
+</section>
+<section class="section" id="peer-growth">
+<div class="section-title"><h2>成长与单位经济</h2></div>
+<div class="insight" id="cmpInsightGrowth"></div>
+<div class="grid2">
+<div class="box"><h3>成长性对比（同比 YoY %）<span class="info" data-tip="营收、净利、客户资产和账户数的同比增速。">?</span></h3><div class="cnote">季度对比去年同季，年度对比上一财年。</div><div class="chart"><canvas id="cmpGrowth"></canvas></div></div>
+<div class="box"><h3>可持续增速：近3年 CAGR %<span class="info" data-tip="近3年复合年增长率(CAGR)=（末期/起期）^(1/年数)−1。相比单年 YoY 更能反映可持续的增长斜率，平滑单年波动。起期数据不足则用窗口内最早可用年。">?</span></h3><div class="cnote">营收/客户资产/账户数 近3年 CAGR（%），看可持续斜率。</div><div class="chart"><canvas id="cmpCagr"></canvas></div></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>单位经济：ARPU / 户均资产<span class="info" data-tip="ARPU=营收/账户数（当前币种）；户均资产=客户资产/账户数（万，当前币种）。双轴。">?</span></h3><div class="cnote">ARPU 与户均资产（当前币种）。</div><div class="chart"><canvas id="cmpUnit"></canvas></div></div>
+<div class="box"><h3>客户资产单位经济：ROCA / EOCA（bps）<span class="info" data-tip="ROCA=营收/客户资产×10^4；EOCA=GAAP总费用/客户资产×10^4。两者之差=单位资产净利差。币种无关。">?</span></h3><div class="cnote">单位客户资产的创收与费用（bps）。</div><div class="chart"><canvas id="cmpRoca"></canvas></div></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>收入结构对比（100%）<span class="info" data-tip="佣金/利息/其他收入占比。HOOD/SCHW 等 OpenAPI 无券商式拆分的公司留空。">?</span></h3><div class="cnote">佣金/利息/其他占比。</div><div class="chart"><canvas id="cmpMix"></canvas></div></div>
+</div>
+</section>
+<section class="section" id="peer-valuation">
+<div class="section-title"><h2>估值对比</h2></div>
+<div class="insight" id="cmpInsightVal"></div>
+<div class="box"><h3>PE / PB / PS + 历史分位<span class="info" data-tip="当前 PE/PB/PS（Futu OpenAPI 近1年）。分位越低越接近区间低端。">?</span></h3><div class="cnote">当前估值倍数；分位见计分表。</div><div class="chart"><canvas id="cmpVal"></canvas></div></div>
+</section>
+<section class="section" id="peer-trends">
+<div class="section-title"><h2>趋势对比（2019–至今）</h2></div>
+<div class="insight" id="cmpInsightTrend"></div>
+<p class="note" hidden="" id="compareAnnualReference"></p>
+<div class="grid2">
+<div class="box"><h3>营收趋势<span class="info" data-tip="各家营收（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendRev"></canvas></div></div>
+<div class="box"><h3>客户资产趋势<span class="info" data-tip="各家客户资产（亿，当前币种）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendAum"></canvas></div></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>账户数趋势<span class="info" data-tip="各家账户数（万户）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendFunded"></canvas></div></div>
+<div class="box"><h3>净利率趋势<span class="info" data-tip="各家净利率（%）年度趋势。">?</span></h3><div class="chart"><canvas id="cmpTrendNM"></canvas></div></div>
+</div>
+</section>
+</main></div><div class="footer"><span class="footer-source" id="badgeSource"></span>
+    财报核对截至 2026 Q3。财务数据使用 OpenAPI 与发行人财报，运营指标按各公司公开披露。估值及换汇沿用 2026-08-31 快照。<a href="data/quality/2026Q3.json">本次财报核对记录</a>
+</div>
+</div>
+<script>function updatePreviewIdentity(meta) {
+  const code = document.createElement('small');
+  code.id = 'coTick';
+  code.textContent = meta.listing || meta.ticker;
+  document.getElementById('coTitle').replaceChildren(
+    document.createTextNode(meta.display + '经营看板'), code
+  );
+  const image = document.getElementById('currentIssuerMark');
+  if (image && PREVIEW_MARKS[meta.ticker]) {
+    image.src = PREVIEW_MARKS[meta.ticker];
+    image.hidden = false;
+  }
+}
 
-<script>
-const C={accent:'#f5a623',blue:'#5b9bff',green:'#4dd4ac',red:'#ff6b6b',purple:'#b18cff',cyan:'#50d5ff',yellow:'#ffd166',grid:'#26334f',muted:'#93a1ba',txt:'#e8eefb'};
-Chart.defaults.color=C.muted;Chart.defaults.font.family='-apple-system,"PingFang SC",sans-serif';Chart.defaults.font.size=12;
+function addPreviewTabs() {
+  const container = document.getElementById('companySeg');
+  container.replaceChildren();
+  for (const company of DB.index) {
+    const button = document.createElement('button');
+    const active = state.mode === 'single' && company.ticker === state.ticker;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+    const mark = PREVIEW_MARKS[company.ticker];
+    if (mark) {
+      const icon = document.createElement('img');
+      icon.className = 'issuer-mark';
+      icon.alt = '';
+      icon.src = mark;
+      button.append(icon);
+    }
+    button.append(document.createTextNode(company.display));
+    button.addEventListener('click', () => setCompany(company.ticker));
+    container.append(button);
+  }
+  const button = document.createElement('button');
+  button.className = 'peer-toggle';
+  button.classList.toggle('active', state.mode === 'compare');
+  button.setAttribute('aria-pressed', String(state.mode === 'compare'));
+  button.textContent = '同业对比';
+  button.addEventListener('click', setCompareMode);
+  container.append(button);
+  document.querySelector('.wrap').dataset.mode = state.mode;
+  const mobile = document.getElementById('mobileCompany');
+  mobile.replaceChildren(new Option('选择券商', ''));
+  for (const company of DB.index) mobile.add(new Option(company.display, company.ticker));
+  mobile.value = state.mode === 'single' ? state.ticker : '';
+  const peer = document.getElementById('mobilePeer');
+  peer.classList.toggle('active', state.mode === 'compare');
+  peer.setAttribute('aria-pressed', String(state.mode === 'compare'));
+  updatePreviewNav();
+  if (state.mode === 'compare') {
+    document.getElementById('coTitle').textContent = '券商同业对比';
+    const image = document.getElementById('currentIssuerMark');
+    if (image) image.hidden = true;
+  }
+}
+
+function renderPreviewLead() {
+  const row = currentRow();
+  const currency = cur();
+  const quarterlyView = state.period === 'quarterly';
+  document.getElementById('reviewPeriod').textContent =
+    periodLabel(row.p) + (quarterlyView ? ' 单季' : ' 完整财年');
+  document.getElementById('leadRevenue').innerHTML = fmtCell(row.revenue, 2);
+  document.getElementById('leadAccounts').innerHTML = fmtCell(row.funded, 2);
+  document.getElementById('leadArpu').innerHTML = fmtCell(arpu(row), 2);
+  document.getElementById('leadRevenueUnit').textContent = '亿 ' + currency;
+  document.getElementById('leadArpuUnit').textContent = currency + '/户';
+  document.getElementById('leadPeriodGrowth').textContent =
+    '营收同比 ' + fmtGrowth(growthFor('revenue').yoy);
+}
+
+function updatePreviewNav() {
+  for (const nav of document.querySelectorAll('.section-links')) {
+    const links = [...nav.querySelectorAll('a')];
+    const active = links.find(link => link.hash === location.hash) || links[0];
+    for (const link of links) {
+      if (link === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+}
+
+const METRIC_LABELS = {
+  'Funded Accounts（PC）': '期末账户数', 'Total AUM': '客户资产', Revenue: '营业收入',
+  'Net Income': '净利润', 'Trading Volume': '成交额', 'Margin Balance': '期末融资余额',
+  'Operating Margin': '经营利润率', 'Net Margin': '净利率'
+};
+function previewMetricLabel(metric) { return METRIC_LABELS[metric] || metric; }
+
+function orderPreviewMetrics(items) {
+  const ids = ['Net Income', 'Total AUM', 'CAC', 'Net Margin'];
+  return [...ids.map(id => items.find(item => item.k === id)),
+    ...items.filter(item => !ids.includes(item.k))].filter(Boolean);
+}
+
+function stylePreviewChart(id, config) {
+  if (id !== 'cRevArpu') return;
+  const labels = ['营业收入', '客户账户', 'ARPU'];
+  config.data.datasets.forEach((series, index) => {
+    series.label = labels[index];
+    series.pointStyle = series.type === 'bar' ? 'rectRounded' : 'circle';
+  });
+  const oldX = config.options.scales.x;
+  config.options = {...config.options, scales:{...config.options.scales,
+    x: {...oldX, grid:{...oldX.grid, display:false}}
+  }};
+
+  if (document.documentElement.dataset.direction !== 'terminal') return;
+  const [revenue, accounts, arpu] = config.data.datasets;
+  revenue.order = 1;
+  revenue.borderWidth = 0;
+  revenue.borderRadius = 2;
+  const regularFill = revenue.backgroundColor;
+  const selectedIndex = config.data.labels.indexOf(state.quarter);
+  if (state.period === 'quarterly' && selectedIndex >= 0) {
+    const selectedFill = CHART_TOKENS.getPropertyValue('--chart-selection').trim();
+    revenue.backgroundColor = ({dataIndex}) => dataIndex === selectedIndex ? selectedFill : regularFill;
+  }
+  for (const line of [accounts, arpu]) {
+    line.borderWidth = 2;
+    line.pointRadius = 1.8;
+    line.pointBackgroundColor = line.borderColor;
+  }
+  const {legend, tooltip} = config.options.plugins;
+  config.options.plugins = {
+    ...config.options.plugins,
+    legend: {
+      ...legend,
+      labels: {
+        ...legend.labels,
+        boxHeight: 8,
+        pointStyleWidth: 12,
+        sort: (a, b) => a.datasetIndex - b.datasetIndex,
+        generateLabels(chart) {
+          return Chart.defaults.plugins.legend.labels.generateLabels(chart).map(label => ({
+            ...label,
+            fillStyle: label.datasetIndex === 0 ? regularFill : label.fillStyle,
+            pointStyle: label.datasetIndex === 0 ? 'rectRounded' : 'line'
+          }));
+        }
+      }
+    },
+    tooltip: {...tooltip, itemSort: (a, b) => a.datasetIndex - b.datasetIndex}
+  };
+}
+
+window.addEventListener('hashchange', updatePreviewNav);
+
+
+
+const PREVIEW_MARKS = {};
+
+const CHART_TOKENS = getComputedStyle(document.documentElement);
+const C = Object.fromEntries(
+  ['accent','blue','green','red','purple','cyan','yellow','grid','muted','txt']
+    .map(name => [name, CHART_TOKENS.getPropertyValue('--chart-'+(name==='txt'?'text':name)).trim()])
+);
+Chart.defaults.color = C.muted;
+Chart.defaults.font.family = '"Instrument Sans", "PingFang SC", sans-serif';
+Chart.defaults.font.size = 12;
+
 const axis={grid:{color:C.grid},ticks:{color:C.muted}};
 const legend={labels:{color:C.txt,usePointStyle:true,pointStyleWidth:12,padding:14}};
 const params=new URLSearchParams(location.search);
@@ -465,13 +946,13 @@ function setCurrency(c){state.displayCur=c;['HKD','USD','CNY'].forEach(x=>docume
 function refresh(){ if(state.mode==='compare') renderCompare(); else render(); }
 function applyCompanyChrome(){
   const m=CO.meta||{};
-  document.getElementById('coTitle').innerHTML=`${m.display||''} <span class="tick" id="coTick">${m.listing||m.ticker}</span> · 经营看板`;
+  updatePreviewIdentity(m);
   let src = '财务来源：OpenAPI / 公司财报';
-  if(reportCur()!==state.displayCur) src+=` · ${DB.release.marketSnapshotDate} 汇率快照`;
+  if(reportCur()!==state.displayCur) src+=`（汇率快照 ${DB.release.marketSnapshotDate}）`;
   document.getElementById('badgeSource').textContent = src;
   const q = quarterly.length?quarterly[quarterly.length-1].p:'—';
   document.getElementById('badgeLatest').textContent='最新季度：'+periodLabel(q);
-  const bu=document.getElementById('badgeUpdated'); if(bu) bu.textContent='V2 · '+DB.release.date;
+  const bu=document.getElementById('badgeUpdated'); if(bu) bu.textContent='V2 / '+DB.release.date;
   document.body.dataset.industry = m.industry||'';
   document.body.dataset.hasOperational = m.has_operational?'1':'0';
 }
@@ -615,7 +1096,7 @@ function styleAnnualReference(config){
   config.options={
     ...config.options,
     plugins:{...plugins,tooltip:{...tooltip,callbacks:{...tooltip.callbacks,
-      footer:items=>items[0]?.dataIndex===last?'年内参考 · 累计值未年化，余额取季末':''
+      footer:items=>items[0]?.dataIndex===last?'年内参考值使用累计发生额和季末余额':''
     }}}
   };
 }
@@ -632,6 +1113,7 @@ function chart(id,config,emptyMsg){
     el.after(message);
     return;
   }
+  stylePreviewChart(id,config);
   styleAnnualReference(config);
   if(state.mode==='single'&&state.period==='quarterly'){
     const index=config.data.labels.indexOf(state.quarter);
@@ -683,7 +1165,7 @@ function escTip(s){return String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quo
 function infoTip(key){const t=METRIC_TIPS[key]||key;return `<span class="info" data-tip="${escTip(t)}">?</span>`}
 function fmtGrowth(v){if(v==null||!Number.isFinite(v))return '—'; const sign=v>0?'+':''; return sign+v.toFixed(1)+'%'}
 function growthCls(v,lowerBetter=false){if(!Number.isFinite(v))return 'warn';return (lowerBetter?v<=0:v>=0)?'up':'down'}
-function kpiHtml(items){const tag=periodTag(currentRow());return items.map(x=>`<div class="kpi"><div class="k"><span class="left"><span>${x.k}</span>${infoTip(x.tip||x.k)}</span><span>${x.periodTag||tag}</span></div><div class="v ${x.cls||''}">${x.v}</div><div class="d ${x.dcls||''}">${x.d}</div><div class="growths"><span class="growth ${growthCls(x.pop,x.k==='CAC')}">环比 ${fmtGrowth(x.pop)}</span><span class="growth ${growthCls(x.yoy,x.k==='CAC')}">同比 ${fmtGrowth(x.yoy)}</span></div></div>`).join('')}
+function kpiHtml(items){const tag=periodTag(currentRow());return items.map(x=>`<div class="kpi"><div class="k"><span class="left"><span>${previewMetricLabel(x.k)}</span>${infoTip(x.tip||x.k)}</span><span>${x.periodTag||tag}</span></div><div class="v ${x.cls||''}">${x.v}</div><div class="d ${x.dcls||''}">${x.d}</div><div class="growths"><span class="growth ${growthCls(x.pop,x.k==='CAC')}">环比 ${fmtGrowth(x.pop)}</span><span class="growth ${growthCls(x.yoy,x.k==='CAC')}">同比 ${fmtGrowth(x.yoy)}</span></div></div>`).join('')}
 function fmtCell(v,digits=1,suffix=''){if(v==null||!Number.isFinite(v))return '<span class="muted">—</span>';return Number(v).toLocaleString('zh-CN',{maximumFractionDigits:digits,minimumFractionDigits:digits})+suffix}
 function periodHeading(r,focus){
   const selected=r.p===focus?' class="period-focus" aria-current="true"':'';
@@ -759,12 +1241,12 @@ function renderQuarterUpdate(){
  const published=metadata?.p===r.p?metadata:null;
  const filing=filingLink(r.sourceUrl||published?.source);
  const date=r.reportedOn||published?.released;
- const disclosure=[date?`业绩发布 ${escTip(date)}`:'',filing].filter(Boolean).join(' · ');
+ const disclosure=[date?`<span>业绩发布 ${escTip(date)}</span>`:'',filing].filter(Boolean).join('');
  const yoy=key=>reportYoY(quarterly,quarterly.indexOf(r),key);
  const amount=v=>fmtCell(v,2,' 亿'+cur());
  const items=[
-  ['营业总收入',amount(r.revenue)+'（同比 '+fmtGrowth(yoy('revenue'))+'）'],
-  ['集团净利润（GAAP）',amount(r.net)+'（同比 '+fmtGrowth(yoy('net'))+'）'],
+  ['营业总收入',amount(r.revenue),fmtGrowth(yoy('revenue'))],
+  ['集团净利润（GAAP）',amount(r.net),fmtGrowth(yoy('net'))],
   ['客户账户规模',fmtCell(r.funded,2,' 万户')],
   ['期末客户资产',amount(r.assets)]
  ];
@@ -783,10 +1265,10 @@ function renderQuarterUpdate(){
      ['客户资产环比',r.assetQoqPct,fmtGrowth(r.assetQoqPct)],
      ['交易量同比',r.tradingYoyPct,fmtGrowth(r.tradingYoyPct)]
    ].filter(([,value])=>Number.isFinite(value));
-   if(changes.length) overview=`<p class="cnote">${changes.map(([label,,value])=>`${label} ${value}`).join(' · ')}</p>`;
+   if(changes.length) overview=`<p class="cnote">${changes.map(([label,,value])=>`${label} ${value}`).join('，')}。</p>`;
  }
- el.innerHTML=`<h3>${periodLabel(r.p)} 财报快照</h3>${disclosure?`<p class="cnote">${disclosure}</p>`:''}
-   <p>${items.map(([label,value])=>`<span style="display:inline-block;margin:3px 18px 6px 0">${label} <strong>${value}</strong></span>`).join('')}</p>
+ el.innerHTML=`<h3>${periodLabel(r.p)} 财报快照</h3>${disclosure?`<p class="snapshot-disclosure">${disclosure}</p>`:''}
+   <p class="snapshot-metrics">${items.map(([label,value,growth])=>`<span class="snapshot-stat">${label}<span class="snapshot-value"><strong>${value}</strong>${growth?`<span class="snapshot-change">同比 ${growth}</span>`:''}</span></span>`).join('')}</p>
    ${overview}${published?.basis?`<p class="cnote">${escTip(published.basis)}</p>`:''}`;
 }
 function filingLink(url){
@@ -849,7 +1331,7 @@ function renderFinancialReportTable(){
  revealPeriodColumn(el);
 }
 function renderKpis(){const r=currentRow();const revenueYoy=growthFor('revenue').yoy;const arpuNow=arpu(r);const CU=cur();const items=[
- {k:'Funded Accounts（PC）',tip:'Funded Accounts（PC）',v:fmt(r.funded,' 万'),d:'口径：'+periodNote(r)+(r.netNew?' · 净新增 '+fmt(r.netNew,' 万'):''),cls:'blue',dcls:'up',...growthFor('funded')},
+ {k:'Funded Accounts（PC）',tip:'Funded Accounts（PC）',v:fmt(r.funded,' 万'),d:'口径：'+periodNote(r)+(r.netNew?'，净新增 '+fmt(r.netNew,' 万'):''),cls:'blue',dcls:'up',...growthFor('funded')},
  {k:'Total AUM',tip:'Client Assets（AUM）',v:fmt(r.assets,' 亿'+CU),d:'期末客户资产总量',cls:'blue',dcls:'up',...growthFor('assets')},
  {k:'户均资产',tip:'AUM per Funded Account',v:fmt(assetsPer(r),' 万'+CU),d:'客户资产 / 账户数（AUM per PC）',cls:'blue',dcls:'up',...growthFor('assetsPer')},
  {k:r.assetFlowLabel||'公开披露的资产净流量',tip:'各公司按其披露口径。',v:fmt(officialFlow(r),' 亿'+CU),d:'期末 AUM 变化 '+fmt(aumDelta(r),' 亿'+CU),cls:officialFlow(r)>0?'green':'',pop:null,yoy:null},
@@ -862,7 +1344,7 @@ function renderKpis(){const r=currentRow();const revenueYoy=growthFor('revenue')
  {k:'Operating Margin',tip:'Operating Margin',v:fmt(r.opMargin,'%'),d:'经营杠杆结果',cls:'green',...growthFor('opMargin')},
  {k:'Net Margin',tip:'Net Margin',v:fmt(r.netMargin,'%'),d:r.p==='26Q1'?'受一次性罚没影响':'盈利质量',cls:r.netMargin<25?'down':'green',...growthFor('netMargin')}
 ];
- document.getElementById('bossKpis').innerHTML=kpiHtml(items);
+ document.getElementById('bossKpis').innerHTML=kpiHtml(orderPreviewMetrics(items));
 }
 function renderCharts(){
  const reference=state.period==='annual'&&YTD_LABEL&&CO.ytd?convertRow(CO.ytd):null;
@@ -917,13 +1399,13 @@ function renderInsights(){
  const cac=metricVal(r,'cac');
  const change=growthFor('cac').pop;
  const cacText=Number.isFinite(change)?`${fmtCell(cac,0,' '+cu+'/户')}（环比 ${fmtGrowth(change)}）`:fmtCell(cac,0,' '+cu+'/户');
- document.getElementById('bossRiskInsight').innerHTML=`<b>${label} 获客</b> · CAC ${cacText} · 销售费用 ${fmtCell(r.sell,2,' 亿'+cu)} · 净新增账户 ${fmtCell(r.netNew,2,' 万户')}`;
+ document.getElementById('bossRiskInsight').innerHTML=`<b>${label} 获客</b><p>CAC ${cacText}，销售费用 ${fmtCell(r.sell,2,' 亿'+cu)}，净新增账户 ${fmtCell(r.netNew,2,' 万户')}。</p>`;
  const performance=[
    ['营收同比',growthFor('revenue').yoy,fmtGrowth],
    ['净利率',r.netMargin,value=>fmtCell(value,1,'%')],
    ['客户资产环比',growthFor('assets').pop,fmtGrowth]
  ].filter(([,value])=>Number.isFinite(value));
- document.getElementById('bossFinalGood').innerHTML=`<b>${label} 经营表现</b>${performance.map(([name,value,format])=>` · ${name} ${format(value)}`).join('')}`;
+ document.getElementById('bossFinalGood').innerHTML=`<b>${label} 经营表现</b><p>${performance.map(([name,value,format])=>`${name} ${format(value)}`).join('，')}。</p>`;
  const risk=document.getElementById('bossFinalRisk');
  const basis=CO.meta.quarterUpdate?.p===r.p?CO.meta.quarterUpdate.basis:'';
  risk.hidden=!isFutu&&!basis;
@@ -947,7 +1429,7 @@ function renderFutuMarkets(){
  const report=state.period==='quarterly'?selectedQuarter():quarterly.at(-1);
  const markets=FUTU_MARKET_DISCLOSURES[report?.p];
  const filing=markets?filingLink(report.sourceUrl):'';
- document.getElementById('futuMarketPeriod').innerHTML=report?`${periodLabel(report.p)}${filing?` · ${filing}`:''}`:'';
+ document.getElementById('futuMarketPeriod').innerHTML=report?`<span>${periodLabel(report.p)}</span> ${filing}`:'';
  document.getElementById('futuMarketRows').innerHTML=markets
    ?markets.map(cells=>`<tr>${cells.map(text=>`<td>${text}</td>`).join('')}</tr>`).join('')
    :'<tr><td colspan="3">该期暂无可核对的市场进展明细。</td></tr>';
@@ -966,7 +1448,7 @@ function renderValuation(){const el=document.getElementById('valuationBox');if(!
  for(const k of ['pe','pb','ps']){const d=v[k];if(!d||d.current==null)continue;
    const pct=d.percentile!=null?d.percentile.toFixed(1)+'%':'—';
    const cls=d.percentile!=null?(d.percentile<30?'up':d.percentile>70?'down':'warn'):'';
-   cards.push(`<div class="kpi"><div class="k"><span class="left"><span>${meta[k]}</span></span><span>近1年</span></div><div class="v ${cls}">${d.current.toFixed(2)}</div><div class="d">均值 ${d.average!=null?d.average.toFixed(2):'—'} · 分位 <b class="${cls}">${pct}</b></div><div class="growths"><span class="growth">-1σ ${d.minus1sd!=null?d.minus1sd.toFixed(1):'—'}</span><span class="growth">+1σ ${d.plus1sd!=null?d.plus1sd.toFixed(1):'—'}</span><span class="growth">预测 ${d.forward!=null?d.forward.toFixed(1):'—'}</span></div></div>`);
+   cards.push(`<div class="kpi"><div class="k"><span class="left"><span>${meta[k]}</span></span><span>近1年</span></div><div class="v ${cls}">${d.current.toFixed(2)}</div><div class="d">均值 ${d.average!=null?d.average.toFixed(2):'—'}，分位 <b class="${cls}">${pct}</b></div><div class="growths"><span class="growth">-1σ ${d.minus1sd!=null?d.minus1sd.toFixed(1):'—'}</span><span class="growth">+1σ ${d.plus1sd!=null?d.plus1sd.toFixed(1):'—'}</span><span class="growth">预测 ${d.forward!=null?d.forward.toFixed(1):'—'}</span></div></div>`);
  }
  el.innerHTML = cards.length?`<p class="cnote">估值快照 ${DB.release.marketSnapshotDate}</p><div class="kpis" style="grid-template-columns:1fr">${cards.join('')}</div>`:'<div class="empty">该标的暂无估值数据</div>';
 }
@@ -1008,7 +1490,7 @@ function renderRocaInsight(){
    return Number.isFinite(value)&&Number.isFinite(base)?[[label,value-base]]:[];
  });
  const text=amount.length?`<p><b>${periodLabel(r.p)}</b> 每 1 亿${cur()}期末客户资产对应${amount.map(([label,value])=>`${label} ${fmtCell(value,1,' 万'+cur())}`).join('、')}。</p>`:'';
- const changeNote=changes.length?`<p>较 ${periodLabel(previous.p)} ${changes.map(([label,value])=>`${label} ${value>0?'+':''}${fmtCell(value,1,' bps')}`).join(' · ')}</p>`:'';
+ const changeNote=changes.length?`<p>较 ${periodLabel(previous.p)} ${changes.map(([label,value])=>`${label} ${value>0?'+':''}${fmtCell(value,1,' bps')}`).join('，')}。</p>`:'';
  renderPeriodSummary('rocaInsight',`ROCA / EOCA 盘点（${period}）`,r,metrics,
    `${text}${changeNote}<p class="cnote">以期末客户资产为分母。${period==='季度'?'按实际单季计算。':'按完整财年计算。'}</p>`);
 }
@@ -1058,7 +1540,7 @@ function renderCompare(preferredQuarter){
   const CU=cur(); document.getElementById('cmpCurLabel').textContent=CU; document.getElementById('cmpCur2').textContent=CU;
   const {year,list}=cmpAssemble();
   const isQuarter=year.includes('Q');
-  document.getElementById('cmpPeriodBasis').textContent=isQuarter?`单季 · CAGR 截至 ${DB.release.annualThrough} 全年`:'完整财年';
+  document.getElementById('cmpPeriodBasis').textContent=isQuarter?`单季数据，CAGR 按 ${DB.release.annualThrough} 完整财年计算`:'完整财年';
   const yr=Number(isQuarter?DB.release.annualThrough:year);
   // 近 n 年 CAGR（起期不足则取窗口内最早可用年）
   const cagrOf=(d,field,n=3)=>{const m={};(d.series||[]).forEach(r=>{if(/^\d{4}$/.test(r.p))m[+r.p]=r[field];});
@@ -1169,7 +1651,7 @@ function renderCompareInsights(list, year, CU, fns){
 
   // 1) 总览
   const revL=top('rev'), nmL=top('nm'), rocaL=top('roca'), scaleGap=(()=>{const a=has('rev');if(a.length<2)return null;const mx=Math.max(...a.map(m=>m.rev)),mn=Math.min(...a.map(m=>m.rev));return mn?(mx/mn):null;})();
-  set('cmpInsightOverview', `<b>${periodLabel(year)} 同业对比</b> · ${revL?B(revL.name)+`报表口径营收最高（${f1(revL.rev)}亿${CU}）`:''}，${nmL?B(nmL.name)+`报表口径净利率最高（${f1(nmL.nm)}%）`:''}，${rocaL?B(rocaL.name)+`ROCA 最高（${f0(rocaL.roca)}bps）`:''}。`+
+  set('cmpInsightOverview', `<b>${periodLabel(year)} 同业对比</b><br>${revL?B(revL.name)+`报表口径营收最高（${f1(revL.rev)}亿${CU}）`:''}，${nmL?B(nmL.name)+`报表口径净利率最高（${f1(nmL.nm)}%）`:''}，${rocaL?B(rocaL.name)+`ROCA 最高（${f0(rocaL.roca)}bps）`:''}。`+
     (scaleGap?`同业营收体量最高与最低相差约 ${scaleGap.toFixed(0)} 倍，处于不同量级。`:'')+
     (light.length&&heavy.length?`<br><b>两类模型</b>：${light.join('、')} 属<b>高变现活跃交易/融资</b>模型（单位资产 take 高）；${heavy.join('、')} 更偏<b>资产托管/银行</b>模型（规模大、单位资产变现薄）——横比时“大而薄”与“小而厚”不可混为一谈。`:''));
 
@@ -1196,13 +1678,10 @@ function renderCompareInsights(list, year, CU, fns){
   set('cmpInsightTrend', `<b>【趋势】</b>用完整财年观察营收、客户资产和账户数的相对增速，以及净利率的变化。`+
     (aumG?`${B(aumG.name)}资产增速最快，若持续将逐步改变同业资产格局；`:'')+`关注是否有公司“账户增速快但 ARPU/净利率走弱”——那是以量换质的信号。`);
 }
-function render(){syncPeriodControls();renderQuarterUpdate();renderKpis();renderFinancialReportTable();renderCharts();renderInsights();renderRocaInsight();renderFutuMarkets();renderValuation();applyIndustryVisibility();setupTooltips()}
+function render(){syncPeriodControls();renderQuarterUpdate();renderKpis();renderPreviewLead();renderFinancialReportTable();renderCharts();renderInsights();renderRocaInsight();renderFutuMarkets();renderValuation();applyIndustryVisibility();setupTooltips()}
 function setCompany(t){state.mode='single';document.getElementById('bossView').classList.remove('hidden');document.getElementById('compareView').classList.add('hidden');loadCompany(t);buildCompanySeg();render();updateCompanyUrl();}
 function setCompareMode(){state.mode='compare';document.getElementById('bossView').classList.add('hidden');document.getElementById('compareView').classList.remove('hidden');buildCompanySeg();syncPeriodControls();renderCompare(state.period==='quarterly'?state.quarter:null);}
-function buildCompanySeg(){const seg=document.getElementById('companySeg');if(!seg)return;
-  const btns=(DB.index||[]).map(c=>`<button class="${state.mode==='single'&&c.ticker===state.ticker?'active':''}" onclick="setCompany('${c.ticker}')" title="${c.listing||''}">${c.display}</button>`).join('');
-  seg.innerHTML=btns+`<button class="${state.mode==='compare'?'active':''}" onclick="setCompareMode()" title="同业横向对比" style="border-left:1px solid var(--line)">📊 同业对比</button>`;
-}
+function buildCompanySeg(){addPreviewTabs()}
 // 行业自适应：无运营指标(同业券商)时隐藏依赖运营指标的模块，避免空图/误导
 function applyIndustryVisibility(){
   const hasOp = document.body.dataset.hasOperational==='1';
@@ -1217,6 +1696,14 @@ loadCompany(startTicker);
 buildCompanySeg();
 render();
 setupFinancialReportStickyHeader();
+
+
+const previewHeader = document.querySelector('.app-header');
+const writeHeaderHeight = () => document.documentElement.style.setProperty(
+  '--page-header-h', previewHeader.getBoundingClientRect().height + 'px'
+);
+new ResizeObserver(writeHeaderHeight).observe(previewHeader);
+writeHeaderHeight();
 </script>
 </body>
 </html>

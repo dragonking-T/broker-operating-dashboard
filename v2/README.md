@@ -6,10 +6,13 @@
 
 ## 2026 Q3 发布
 
+- 经营终端使用墨蓝配色与香槟金报告期标记。首屏将营业收入、期末账户数和 ARPU 并列展示，趋势图和财报表随报告期切换。
 - 五家券商季度数据截至 2026 Q3，最新完整财年为 2025。年度趋势含 2026 Q1–Q3 实际累计参考点。
 - 选择「季度 → 报告期」可查看 2026 Q2。财报快照、总览、ROCA／EOCA 和增长飞轮随所选报告期更新，同业对比沿用所选季度。
 
 [打开看板](index.html?ticker=US.FUTU&quarter=2026Q2) · [数据核对记录](data/quality/2026Q3.json)
+
+页面随站点提供 Instrument Sans 和 IBM Plex Mono，两种字体均采用 SIL Open Font License 1.1。 [Instrument Sans 许可](vendor/fonts/instrument-sans.woff2.license.txt) · [IBM Plex Mono 许可](vendor/fonts/ibm-plex-mono.woff2.license.txt)
 
 ## 历史数据构建
 
@@ -64,7 +67,7 @@ v2/
 经营纪律：CAC → Expense Ratio → Operating Leverage → Net Margin
 ```
 
-`Revenue = PC × ARPU` 仍保留，但作为“收入质量拆解”模块，而不是老板视角首页第一主线。
+`Revenue = PC × ARPU` 在经营总览首屏拆解营收，收入质量模块继续查看各项收入的构成。
 
 ## 当前最值得突出的好事
 
