@@ -4,7 +4,14 @@
 > 改为 **Futu OpenAPI 优先 + 财报PDF兜底 + 双校验** 的可扩展多公司架构。
 > 诊断与方案见 `docs/REBUILD-PLAN.md`，数据管线见 `build/README.md`。
 
-## 快速开始
+## 2026 Q3 发布
+
+- 五家券商季度数据截至 2026 Q3，最新完整财年为 2025。年度趋势含 2026 Q1–Q3 实际累计参考点。
+- 选择「季度 → 报告期」可查看 2026 Q2。财报快照、总览、ROCA／EOCA 和增长飞轮随所选报告期更新，同业对比沿用所选季度。
+
+[打开看板](index.html?ticker=US.FUTU&quarter=2026Q2) · [数据核对记录](data/quality/2026Q3.json)
+
+## 历史数据构建
 
 ```bash
 python3 build/fetch_openapi.py    # 拉 OpenAPI（需 OpenD 在 127.0.0.1:11111）

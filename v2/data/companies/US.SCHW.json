@@ -8,13 +8,19 @@
   "hk_listing": null,
   "currency": "USD",
   "unit_note": "利润表金额=亿(报告币); AUM=亿; 交易量=万亿; 融资余额=亿; funded=万户; CAC=报告币/户",
-  "generated_at": "2026-08-31T16:33:07+08:00",
+  "generated_at": "2026-08-31T17:45:40+08:00",
   "sources": [
    "futu_openapi",
    "SEC EDGAR 8-K exhibit 99.1"
   ],
   "has_operational": true,
-  "operational_source": "SEC EDGAR 8-K exhibit 99.1"
+  "operational_source": "SEC EDGAR 8-K exhibit 99.1",
+  "quarterUpdate": {
+   "p": "26Q3",
+   "released": "2026-10-15",
+   "source": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+   "basis": "营收为净营收，收入拆分使用交易收入、净利息收入和其他收入。账户数为活跃经纪账户，客户总资产含托管业务。"
+  }
  },
  "annual": [
   {
@@ -754,15 +760,25 @@
    "epsDiluted": 2.67,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 34.55,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 107.21
+   "commissionRevenue": 7.52,
+   "interestIncome": 65.16,
+   "otherIncome": 34.53,
+   "mix": {
+    "comm": 7.014271056804403,
+    "int": 60.77791250816155,
+    "oth": 32.20781643503405
+   }
   },
   {
    "p": "2020",
@@ -778,15 +794,25 @@
    "epsDiluted": 2.12,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 28.22,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 116.91
+   "commissionRevenue": 14.16,
+   "interestIncome": 61.13,
+   "otherIncome": 41.62,
+   "mix": {
+    "comm": 12.111880934051834,
+    "int": 52.288084851595244,
+    "oth": 35.600034214352924
+   }
   },
   {
    "p": "2021",
@@ -802,23 +828,33 @@
    "epsDiluted": 2.83,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 31.61,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 185.2,
+   "commissionRevenue": 41.52,
+   "interestIncome": 80.3,
+   "otherIncome": 63.38,
    "funded": 3316.5,
    "netNew": null,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt",
+   "mix": {
+    "comm": 22.41900647948164,
+    "int": 43.3585313174946,
+    "oth": 34.22246220302376
+   }
   },
   {
    "p": "2022",
@@ -834,15 +870,25 @@
    "epsDiluted": 3.5,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 34.6,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 207.62
+   "commissionRevenue": 36.73,
+   "interestIncome": 106.82,
+   "otherIncome": 64.07,
+   "mix": {
+    "comm": 17.690973894615162,
+    "int": 51.44976399190829,
+    "oth": 30.859262113476543
+   }
   },
   {
    "p": "2023",
@@ -858,15 +904,25 @@
    "epsDiluted": 2.54,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 26.9,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 188.37
+   "commissionRevenue": 32.3,
+   "interestIncome": 94.27,
+   "otherIncome": 61.8,
+   "mix": {
+    "comm": 17.147104103625843,
+    "int": 50.04512395816744,
+    "oth": 32.80777193820672
+   }
   },
   {
    "p": "2024",
@@ -882,15 +938,25 @@
    "epsDiluted": 2.99,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 30.31,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 196.06
+   "commissionRevenue": 32.64,
+   "interestIncome": 91.44,
+   "otherIncome": 71.98,
+   "mix": {
+    "comm": 16.647964908701418,
+    "int": 46.63878404570029,
+    "oth": 36.71325104559829
+   }
   },
   {
    "p": "2025",
@@ -906,23 +972,33 @@
    "epsDiluted": 4.65,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 37.01,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 239.21,
+   "commissionRevenue": 39.21,
+   "interestIncome": 117.5,
+   "otherIncome": 82.5,
    "funded": 3850.6,
    "netNew": null,
    "assets": 119000.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt",
+   "mix": {
+    "comm": 16.391455206722128,
+    "int": 49.12002006605075,
+    "oth": 34.48852472722712
+   }
   }
  ],
  "quarterly": [
@@ -2707,12 +2783,25 @@
    "epsDiluted": 0.69,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
-   "netMargin": 35.4
+   "netMargin": 35.4,
+   "commissionRevenue": 2.17,
+   "interestIncome": 16.81,
+   "otherIncome": 8.25,
+   "mix": {
+    "comm": 7.969151670951156,
+    "int": 61.733382298935005,
+    "oth": 30.297466030113846
+   }
   },
   {
    "p": "19Q2",
@@ -2728,12 +2817,25 @@
    "epsDiluted": 0.66,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
-   "netMargin": 34.95
+   "netMargin": 34.95,
+   "commissionRevenue": 2.07,
+   "interestIncome": 16.09,
+   "otherIncome": 8.65,
+   "mix": {
+    "comm": 7.720999627004849,
+    "int": 60.01491980604252,
+    "oth": 32.26408056695263
+   }
   },
   {
    "p": "19Q3",
@@ -2749,12 +2851,25 @@
    "epsDiluted": 0.7,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
-   "netMargin": 35.08
+   "netMargin": 35.08,
+   "commissionRevenue": 2.06,
+   "interestIncome": 16.31,
+   "otherIncome": 8.74,
+   "mix": {
+    "comm": 7.598672076724455,
+    "int": 60.162301733677616,
+    "oth": 32.239026189597936
+   }
   },
   {
    "p": "19Q4",
@@ -2770,12 +2885,25 @@
    "epsDiluted": 0.62,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
-   "netMargin": 32.69
+   "netMargin": 32.69,
+   "commissionRevenue": 1.22,
+   "interestIncome": 15.95,
+   "otherIncome": 8.89,
+   "mix": {
+    "comm": 4.681504221028396,
+    "int": 61.20491174213354,
+    "oth": 34.11358403683807
+   }
   },
   {
    "p": "20Q1",
@@ -2791,12 +2919,25 @@
    "epsDiluted": 0.58,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
-   "netMargin": 30.38
+   "netMargin": 30.38,
+   "commissionRevenue": 1.88,
+   "interestIncome": 15.72,
+   "otherIncome": 8.57,
+   "mix": {
+    "comm": 7.1837982422621325,
+    "int": 60.068781047000385,
+    "oth": 32.74742071073749
+   }
   },
   {
    "p": "20Q2",
@@ -2812,15 +2953,25 @@
    "epsDiluted": 0.48,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 27.39,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 24.5
+   "commissionRevenue": 1.93,
+   "interestIncome": 13.89,
+   "otherIncome": 8.68,
+   "mix": {
+    "comm": 7.877551020408164,
+    "int": 56.693877551020414,
+    "oth": 35.42857142857142
+   }
   },
   {
    "p": "20Q3",
@@ -2836,15 +2987,25 @@
    "epsDiluted": 0.48,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 28.51,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 24.48
+   "commissionRevenue": 1.81,
+   "interestIncome": 13.43,
+   "otherIncome": 9.24,
+   "mix": {
+    "comm": 7.393790849673203,
+    "int": 54.861111111111114,
+    "oth": 37.745098039215684
+   }
   },
   {
    "p": "20Q4",
@@ -2860,15 +3021,25 @@
    "epsDiluted": 0.57,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 27.18,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 41.76
+   "commissionRevenue": 8.54,
+   "interestIncome": 18.09,
+   "otherIncome": 15.13,
+   "mix": {
+    "comm": 20.450191570881227,
+    "int": 43.31896551724138,
+    "oth": 36.23084291187739
+   }
   },
   {
    "p": "21Q1",
@@ -2884,15 +3055,25 @@
    "epsDiluted": 0.73,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 31.47,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 47.15
+   "commissionRevenue": 12.16,
+   "interestIncome": 19.11,
+   "otherIncome": 15.88,
+   "mix": {
+    "comm": 25.790031813361615,
+    "int": 40.53022269353128,
+    "oth": 33.679745493107106
+   }
   },
   {
    "p": "21Q2",
@@ -2908,23 +3089,33 @@
    "epsDiluted": 0.59,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 27.94,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 45.27,
+   "commissionRevenue": 9.55,
+   "interestIncome": 19.47,
+   "otherIncome": 16.25,
    "funded": 3226.5,
    "netNew": null,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000057/0000316709-21-000057.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000057/0000316709-21-000057.txt",
+   "mix": {
+    "comm": 21.09564833222885,
+    "int": 43.00861497680583,
+    "oth": 35.89573669096532
+   }
   },
   {
    "p": "21Q3",
@@ -2940,23 +3131,33 @@
    "epsDiluted": 0.74,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 33.39,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 45.7,
+   "commissionRevenue": 9.64,
+   "interestIncome": 20.3,
+   "otherIncome": 15.76,
    "funded": 3267.5,
    "netNew": 41.0,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000072/0000316709-21-000072.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670921000072/0000316709-21-000072.txt",
+   "mix": {
+    "comm": 21.094091903719914,
+    "int": 44.42013129102845,
+    "oth": 34.48577680525164
+   }
   },
   {
    "p": "21Q4",
@@ -2972,23 +3173,33 @@
    "epsDiluted": 0.76,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 33.56,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 47.08,
+   "commissionRevenue": 10.17,
+   "interestIncome": 21.42,
+   "otherIncome": 15.49,
    "funded": 3316.5,
    "netNew": 49.0,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000005/0000316709-22-000005.txt",
+   "mix": {
+    "comm": 21.601529311809685,
+    "int": 45.49702633814783,
+    "oth": 32.90144435004248
+   }
   },
   {
    "p": "22Q1",
@@ -3004,23 +3215,33 @@
    "epsDiluted": 0.67,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 30.01,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 46.72,
+   "commissionRevenue": 9.63,
+   "interestIncome": 21.83,
+   "otherIncome": 15.26,
    "funded": 3389.6,
    "netNew": 73.1,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000025/0000316709-22-000025.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000025/0000316709-22-000025.txt",
+   "mix": {
+    "comm": 20.612157534246574,
+    "int": 46.72517123287671,
+    "oth": 32.66267123287671
+   }
   },
   {
    "p": "22Q2",
@@ -3036,23 +3257,33 @@
    "epsDiluted": 0.87,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 35.21,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 50.93,
+   "commissionRevenue": 8.85,
+   "interestIncome": 25.44,
+   "otherIncome": 16.64,
    "funded": null,
    "netNew": null,
    "assets": 66000.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000032/0000316709-22-000032.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000032/0000316709-22-000032.txt",
+   "mix": {
+    "comm": 17.37679167484783,
+    "int": 49.95091301786766,
+    "oth": 32.67229530728451
+   }
   },
   {
    "p": "22Q3",
@@ -3068,15 +3299,25 @@
    "epsDiluted": 0.99,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 36.73,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 55.0
+   "commissionRevenue": 9.3,
+   "interestIncome": 29.26,
+   "otherIncome": 16.44,
+   "mix": {
+    "comm": 16.90909090909091,
+    "int": 53.2,
+    "oth": 29.89090909090909
+   }
   },
   {
    "p": "22Q4",
@@ -3092,15 +3333,25 @@
    "epsDiluted": 0.97,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 35.8,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 54.97
+   "commissionRevenue": 8.95,
+   "interestIncome": 30.29,
+   "otherIncome": 15.73,
+   "mix": {
+    "comm": 16.281608149899945,
+    "int": 55.10278333636529,
+    "oth": 28.615608513734763
+   }
   },
   {
    "p": "23Q1",
@@ -3116,23 +3367,33 @@
    "epsDiluted": 0.83,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 31.33,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 51.16,
+   "commissionRevenue": 8.92,
+   "interestIncome": 27.7,
+   "otherIncome": 14.54,
    "funded": 3412.0,
    "netNew": null,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000022/0000316709-23-000022.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000022/0000316709-23-000022.txt",
+   "mix": {
+    "comm": 17.43549648162627,
+    "int": 54.143862392494135,
+    "oth": 28.42064112587959
+   }
   },
   {
    "p": "23Q2",
@@ -3148,23 +3409,33 @@
    "epsDiluted": 0.64,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 27.79,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 46.56,
+   "commissionRevenue": 8.03,
+   "interestIncome": 22.9,
+   "otherIncome": 15.63,
    "funded": 3438.2,
    "netNew": 26.2,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000033/0000316709-23-000033.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000033/0000316709-23-000033.txt",
+   "mix": {
+    "comm": 17.24656357388316,
+    "int": 49.18384879725085,
+    "oth": 33.569587628865975
+   }
   },
   {
    "p": "23Q3",
@@ -3180,23 +3451,33 @@
    "epsDiluted": 0.56,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 24.42,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 46.06,
+   "commissionRevenue": 7.68,
+   "interestIncome": 22.37,
+   "otherIncome": 16.01,
    "funded": 3483.8,
    "netNew": 45.6,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000011/0000316709-24-000011.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000011/0000316709-24-000011.txt",
+   "mix": {
+    "comm": 16.673903603994788,
+    "int": 48.567086409031695,
+    "oth": 34.75900998697351
+   }
   },
   {
    "p": "23Q4",
@@ -3212,15 +3493,25 @@
    "epsDiluted": 0.51,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 23.44,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 44.59
+   "commissionRevenue": 7.67,
+   "interestIncome": 21.3,
+   "otherIncome": 15.62,
+   "mix": {
+    "comm": 17.20116618075802,
+    "int": 47.768557972639606,
+    "oth": 35.03027584660238
+   }
   },
   {
    "p": "24Q1",
@@ -3236,23 +3527,33 @@
    "epsDiluted": 0.68,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 28.71,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 47.4,
+   "commissionRevenue": 8.17,
+   "interestIncome": 22.37,
+   "otherIncome": 16.9,
    "funded": 3561.2,
    "netNew": null,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000056/0000316709-24-000056.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000056/0000316709-24-000056.txt",
+   "mix": {
+    "comm": 17.22175379426644,
+    "int": 47.154300168634066,
+    "oth": 35.62394603709949
+   }
   },
   {
    "p": "24Q2",
@@ -3268,23 +3569,33 @@
    "epsDiluted": 0.66,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 28.4,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 46.9,
+   "commissionRevenue": 7.77,
+   "interestIncome": 21.58,
+   "otherIncome": 17.55,
    "funded": 3598.2,
    "netNew": 37.0,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000066/0000316709-24-000066.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000066/0000316709-24-000066.txt",
+   "mix": {
+    "comm": 16.567164179104477,
+    "int": 46.01279317697228,
+    "oth": 37.42004264392324
+   }
   },
   {
    "p": "24Q3",
@@ -3300,23 +3611,33 @@
    "epsDiluted": 0.71,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 29.05,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 48.47,
+   "commissionRevenue": 7.97,
+   "interestIncome": 22.22,
+   "otherIncome": 18.28,
    "funded": 3645.6,
    "netNew": 47.4,
    "assets": null,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/0000316709-25-000005.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/0000316709-25-000005.txt",
+   "mix": {
+    "comm": 16.443160717969878,
+    "int": 45.84278935423974,
+    "oth": 37.71404992779039
+   }
   },
   {
    "p": "24Q4",
@@ -3332,15 +3653,25 @@
    "epsDiluted": 0.94,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
-    "income": "openapi"
+    "income": "openapi",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 34.53,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 53.29
+   "commissionRevenue": 8.73,
+   "interestIncome": 25.31,
+   "otherIncome": 19.25,
+   "mix": {
+    "comm": 16.382060424094576,
+    "int": 47.49483955714018,
+    "oth": 36.12310001876525
+   }
   },
   {
    "p": "25Q1",
@@ -3356,16 +3687,21 @@
    "epsDiluted": 0.99,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 34.1,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 55.99,
+   "commissionRevenue": 9.08,
+   "interestIncome": 27.06,
+   "otherIncome": 19.85,
    "funded": 3701.1,
    "netNew": null,
    "assets": null,
@@ -3374,7 +3710,12 @@
    "margin": null,
    "netNewAum": 1377.0,
    "netNewAumOfficial": true,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000019/0000316709-25-000019.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000019/0000316709-25-000019.txt",
+   "mix": {
+    "comm": 16.217181639578495,
+    "int": 48.33005893909627,
+    "oth": 35.45275942132523
+   }
   },
   {
    "p": "25Q2",
@@ -3390,16 +3731,21 @@
    "epsDiluted": 1.08,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 36.34,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 58.51,
+   "commissionRevenue": 9.52,
+   "interestIncome": 28.22,
+   "otherIncome": 20.77,
    "funded": 3747.6,
    "netNew": 46.5,
    "assets": 107600.0,
@@ -3408,7 +3754,12 @@
    "margin": null,
    "netNewAum": 803.0,
    "netNewAumOfficial": true,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000033/0000316709-25-000033.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000033/0000316709-25-000033.txt",
+   "mix": {
+    "comm": 16.27072295334131,
+    "int": 48.231071611690304,
+    "oth": 35.49820543496838
+   }
   },
   {
    "p": "25Q3",
@@ -3424,16 +3775,21 @@
    "epsDiluted": 1.26,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 38.44,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 61.35,
+   "commissionRevenue": 9.95,
+   "interestIncome": 30.5,
+   "otherIncome": 20.9,
    "funded": 3796.3,
    "netNew": 48.7,
    "assets": 115900.0,
@@ -3442,7 +3798,12 @@
    "margin": null,
    "netNewAum": 1375.0,
    "netNewAumOfficial": true,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000046/0000316709-25-000046.txt"
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000046/0000316709-25-000046.txt",
+   "mix": {
+    "comm": 16.21841890790546,
+    "int": 49.71475142624287,
+    "oth": 34.06682966585167
+   }
   },
   {
    "p": "25Q4",
@@ -3458,16 +3819,21 @@
    "epsDiluted": 1.33,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 38.81,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 63.36,
+   "commissionRevenue": 10.66,
+   "interestIncome": 31.72,
+   "otherIncome": 20.98,
    "funded": 3850.6,
    "netNew": 54.3,
    "assets": 119000.0,
@@ -3475,7 +3841,12 @@
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000004/0000316709-26-000004.txt",
-   "netNewAum": 3100.0
+   "netNewAum": 3100.0,
+   "mix": {
+    "comm": 16.82449494949495,
+    "int": 50.063131313131315,
+    "oth": 33.11237373737374
+   }
   },
   {
    "p": "26Q1",
@@ -3491,24 +3862,34 @@
    "epsDiluted": 1.37,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "operational": "disclosure",
+    "mix": "openapi_income_statement"
    },
    "netMargin": 38.24,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 64.82,
+   "commissionRevenue": 10.89,
+   "interestIncome": 31.44,
+   "otherIncome": 22.49,
    "funded": 3909.9,
    "netNew": 59.3,
-   "assets": 117700.0,
+   "assets": 117679.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
    "margin": null,
    "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000016/0000316709-26-000016.txt",
-   "netNewAum": -1300.0
+   "netNewAum": -1300.0,
+   "mix": {
+    "comm": 16.8003702560938,
+    "int": 48.503548287565565,
+    "oth": 34.696081456340636
+   }
   },
   {
    "p": "26Q2",
@@ -3518,30 +3899,113 @@
    "op": null,
    "net": 28.0,
    "rd": null,
-   "sell": null,
+   "sell": 1.11,
    "admin": null,
    "epsBasic": 1.55,
    "epsDiluted": 1.54,
-   "totalAssets": null,
-   "totalEquity": null,
-   "operatingCf": null,
-   "freeCf": null,
+   "totalAssets": 5172.66,
+   "totalEquity": 501.47,
+   "totalLiab": 4671.19,
+   "cash": 405.8,
+   "currentLiab": null,
+   "shortDebt": 144.45,
+   "operatingCf": 43.0,
+   "freeCf": 41.15,
    "_src": {
     "income": "openapi",
-    "operational": "disclosure"
+    "balance": "openapi",
+    "mix": "issuer_filing",
+    "operational": "issuer_filing",
+    "cashflow": "issuer_ytd_difference_cross_checked"
    },
-   "netMargin": 39.59,
-   "commissionRevenue": 0.0,
-   "interestIncome": 0.0,
-   "otherIncome": 70.72,
+   "netMargin": 39.59276018099548,
+   "commissionRevenue": 12.15,
+   "interestIncome": 33.57,
+   "otherIncome": 25.0,
    "funded": 3980.2,
    "netNew": 70.3,
-   "assets": 130800.0,
+   "assets": 130849.0,
    "assetsBasis": "total_client_assets",
    "trading": null,
-   "margin": null,
-   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000027/0000316709-26-000027.txt",
-   "netNewAum": 13100.0
+   "margin": 1651.0,
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000031/schw-20260630.htm",
+   "netNewAum": 1198.0,
+   "mix": {
+    "comm": 17.180429864253394,
+    "int": 47.46889140271493,
+    "oth": 35.35067873303168
+   },
+   "periodNote": "2026 Q2 单季",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000031/schw-20260630.htm",
+   "reportedOn": "2026-07-21",
+   "opex": 34.03,
+   "compensationBenefits": 17.9,
+   "pretax": 36.69,
+   "netParent": 28.0,
+   "netCommon": 26.81,
+   "opexReported": 34.03,
+   "assetFlow": 1198.0,
+   "assetFlowLabel": "核心净新增资产",
+   "netNewAumOfficial": true,
+   "grossNewAccounts": 1388000
+  },
+  {
+   "p": "26Q3",
+   "periodNote": "2026 Q3 单季",
+   "_src": {
+    "income": "openapi",
+    "balance": "openapi",
+    "mix": "issuer_filing",
+    "operational": "issuer_filing",
+    "cashflow": "issuer_ytd_difference_cross_checked"
+   },
+   "_opsrc": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+   "reportedOn": "2026-10-15",
+   "revenue": 71.71,
+   "opex": 33.94,
+   "sell": 1.14,
+   "compensationBenefits": 17.56,
+   "pretax": 37.77,
+   "net": 29.06,
+   "netParent": 29.06,
+   "epsBasic": 1.63,
+   "epsDiluted": 1.62,
+   "totalAssets": 5206.74,
+   "cash": 366.57,
+   "totalLiab": 4692.28,
+   "shortDebt": 162.13,
+   "totalEquity": 514.46,
+   "netCommon": 28.11,
+   "opexReported": 33.94,
+   "marketingReported": 1.14,
+   "cost": null,
+   "gp": null,
+   "op": null,
+   "rd": null,
+   "admin": null,
+   "netMargin": 40.5243341235532,
+   "commissionRevenue": 11.58,
+   "interestIncome": 34.76,
+   "otherIncome": 25.37,
+   "mix": {
+    "comm": 16.148375400920372,
+    "int": 48.47301631571608,
+    "oth": 35.37860828336355
+   },
+   "operatingCf": 16.14,
+   "freeCf": 13.0,
+   "funded": 4026.0,
+   "netNew": 45.8,
+   "assets": 133332.0,
+   "assetsBasis": "total_client_assets",
+   "trading": null,
+   "margin": 1879.0,
+   "assetFlow": 1904.0,
+   "assetFlowLabel": "核心净新增资产",
+   "netNewAum": 1904.0,
+   "netNewAumOfficial": true,
+   "grossNewAccounts": 1243000
   },
   {
    "p": "87Q1",
@@ -3557,6 +4021,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3577,6 +4045,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3597,6 +4069,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3617,6 +4093,10 @@
    "epsDiluted": null,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3637,6 +4117,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3657,6 +4141,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3677,6 +4165,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3697,6 +4189,10 @@
    "epsDiluted": null,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3717,6 +4213,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3737,6 +4237,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3757,6 +4261,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3778,6 +4286,10 @@
    "epsDiluted": 0.005305,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3799,6 +4311,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3820,6 +4336,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3841,6 +4361,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3862,6 +4386,10 @@
    "epsDiluted": 0.0,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3883,6 +4411,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3904,6 +4436,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3925,6 +4461,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3946,6 +4486,10 @@
    "epsDiluted": 0.02,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3967,6 +4511,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -3988,6 +4536,10 @@
    "epsDiluted": 0.02,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4009,6 +4561,10 @@
    "epsDiluted": 0.01,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4030,6 +4586,10 @@
    "epsDiluted": 0.02,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4051,6 +4611,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4072,6 +4636,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4093,6 +4661,10 @@
    "epsDiluted": 0.02,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4114,6 +4686,10 @@
    "epsDiluted": 0.02,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4135,6 +4711,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4156,6 +4736,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4177,6 +4761,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4198,6 +4786,10 @@
    "epsDiluted": 0.029345,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4219,6 +4811,10 @@
    "epsDiluted": 0.03,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4240,6 +4836,10 @@
    "epsDiluted": 0.04,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4261,6 +4861,10 @@
    "epsDiluted": 0.04,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4282,6 +4886,10 @@
    "epsDiluted": 0.033704,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4303,6 +4911,10 @@
    "epsDiluted": 0.04,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4324,6 +4936,10 @@
    "epsDiluted": 0.06,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4345,6 +4961,10 @@
    "epsDiluted": 0.05,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4366,6 +4986,10 @@
    "epsDiluted": 0.04,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4387,6 +5011,10 @@
    "epsDiluted": 0.06,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4408,6 +5036,10 @@
    "epsDiluted": 0.05,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4429,6 +5061,10 @@
    "epsDiluted": 0.07,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4450,6 +5086,10 @@
    "epsDiluted": 0.05,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4471,6 +5111,10 @@
    "epsDiluted": 0.06,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4492,6 +5136,10 @@
    "epsDiluted": 0.07,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4513,6 +5161,10 @@
    "epsDiluted": 0.08,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4534,6 +5186,10 @@
    "epsDiluted": 0.08,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4554,6 +5210,10 @@
    "epsDiluted": 0.11,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4575,6 +5235,10 @@
    "epsDiluted": 0.12,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4596,6 +5260,10 @@
    "epsDiluted": 0.1,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -4617,6 +5285,10 @@
    "epsDiluted": 0.16,
    "totalAssets": null,
    "totalEquity": null,
+   "totalLiab": null,
+   "cash": null,
+   "currentLiab": null,
+   "shortDebt": null,
    "operatingCf": null,
    "freeCf": null,
    "_src": {
@@ -8630,5 +9302,28 @@
    "incomePerCapita": 128111.1111,
    "netProfitPerCapita": 7000.0
   }
- ]
+ ],
+ "ytd": {
+  "p": "2026",
+  "throughQuarter": "26Q3",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+  "revenue": 207.25,
+  "net": 81.85,
+  "commissionRevenue": 34.62,
+  "interestIncome": 99.77,
+  "otherIncome": 72.86,
+  "opex": 100.91,
+  "funded": 4026.0,
+  "assets": 133332.0,
+  "assetsBasis": "total_client_assets",
+  "margin": 1879.0,
+  "netNew": 175.4,
+  "assetFlow": 4502.0,
+  "mix": {
+   "comm": 16.704463208685162,
+   "int": 48.13992762364294,
+   "oth": 35.15560916767189
+  },
+  "netMargin": 39.49336550060313
+ }
 }
